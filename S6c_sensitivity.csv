@@ -1,5 +1,5 @@
 Clock and resource constraints,Feasible architecture or outcome,Basis
-f_req ≤ 153.87 MHz,Parallel-combinational,"319 LE, 128 registers; both resource counts below sequential."
-153.87 < f_req ≤ 183.52 MHz,Sequential,"347 LE, 293 registers."
-f_req > 183.52 MHz,No feasible reported alternative,Pipelined design exceeds the fixed resource budgets.
+f_req ≤ 153.87 MHz; LE ≤ 350; registers ≤ 300,Parallel-combinational,"319 LE, 128 registers; both resource counts below sequential."
+153.87 < f_req ≤ 183.52 MHz; LE ≤ 350; registers ≤ 300,Sequential,"347 LE, 293 registers."
+f_req > 183.52 MHz; LE ≤ 350; registers ≤ 300,No feasible reported alternative,Pipelined design exceeds the fixed resource budgets.
 Relaxed budget ≥ 626 LE and ≥ 608 registers,Pipelined design becomes feasible up to 218.39 MHz,Clock frontier extends to the reported maximum.

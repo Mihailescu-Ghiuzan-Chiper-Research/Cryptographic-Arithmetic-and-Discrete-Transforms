@@ -110,55 +110,55 @@ ID / ref.,Literature source,Bibliographic record,Persistent locator,Evidence sco
 "I07
 [70]",Targeted literature search,"Merdaci, W.; Azzaz, M.S.; Kifouche, A.; Kaibou, R.; Bouhdjeur, A. (2026). Real-Time FPGA Implementation of a Blind Audio Watermarking Scheme Based on Discrete Cosine Transform and Improved Spread Spectrum. Integration 109, 102743.",10.1016/j.vlsi.2026.102743,"Fixed-point CORDIC-DCT, parallel spread-spectrum projection and blind audio embedding/extraction. Evidence scope: Artix-7 XC7A100T, 44.1 kHz audio in 256-sample frames. Source: publisher abstract and publication metadata."
 "R01
-[19]",Prior research bibliography: I:11,"Antão, S.; Sousa, L. An RNS-based architecture targeting hardware accelerators for modular arithmetic. ICASSP 2013, 2572–2576.",10.1109/icassp.2013.6638120,Source: institutional publication abstract and metadata.
+[19]",Established bibliographic collection,"Antão, S.; Sousa, L. An RNS-based architecture targeting hardware accelerators for modular arithmetic. ICASSP 2013, 2572–2576.",10.1109/icassp.2013.6638120,Source: institutional publication abstract and metadata.
 "R02
-[20]",Prior research bibliography: I:17,"Azarderakhsh, R.; Mozaffari-Kermani, M. High-Performance Two-Dimensional Finite Field Multiplication and Exponentiation for Cryptographic Applications. IEEE Trans. CAD Integr. Circuits Syst. 2015, 34, 1569–1576.",10.1109/tcad.2015.2424928,Source: author repository abstract and publication metadata.
+[20]",Established bibliographic collection,"Azarderakhsh, R.; Mozaffari-Kermani, M. High-Performance Two-Dimensional Finite Field Multiplication and Exponentiation for Cryptographic Applications. IEEE Trans. CAD Integr. Circuits Syst. 2015, 34, 1569–1576.",10.1109/tcad.2015.2424928,Source: author repository abstract and publication metadata.
 "R03
-[22]",Prior research bibliography: I:35; II:11,"Canto, A.; Mozaffari-Kermani, M.; Azarderakhsh, R. Reliable CRC-Based Error Detection Constructions for Finite Field Multipliers With Applications in Cryptography. IEEE Trans. VLSI Syst. 2021, 29, 232–236.",10.1109/tvlsi.2020.3031170,Source: publisher abstract.
+[22]",Established bibliographic collection,"Canto, A.; Mozaffari-Kermani, M.; Azarderakhsh, R. Reliable CRC-Based Error Detection Constructions for Finite Field Multipliers With Applications in Cryptography. IEEE Trans. VLSI Syst. 2021, 29, 232–236.",10.1109/tvlsi.2020.3031170,Source: publisher abstract.
 "R04
-[21]",Prior research bibliography: I:80,"Van der Hoeven, J.; Lecerf, G.; Quintin, G. Modular SIMD Arithmetic in Mathemagix. ACM Trans. Math. Softw. 2016, 43(1), Article 5.",10.1145/2876503,Source: author preprint and institutional publication metadata; year of journal publication.
+[21]",Established bibliographic collection,"Van der Hoeven, J.; Lecerf, G.; Quintin, G. Modular SIMD Arithmetic in Mathemagix. ACM Trans. Math. Softw. 2016, 43(1), Article 5.",10.1145/2876503,Source: author preprint and institutional publication metadata; year of journal publication.
 "R05
-[24]",Prior research bibliography: I:94,"Kim, S.; Kim, T.; Han, D.; Hong, S. An efficient CRT-RSA algorithm secure against power and fault attacks. J. Syst. Softw. 2011, 84, 1660–1669.",10.1016/j.jss.2011.04.026,Source: publisher abstract. Evidence scope: security properties of the proposed algorithms.
+[24]",Established bibliographic collection,"Kim, S.; Kim, T.; Han, D.; Hong, S. An efficient CRT-RSA algorithm secure against power and fault attacks. J. Syst. Softw. 2011, 84, 1660–1669.",10.1016/j.jss.2011.04.026,Source: publisher abstract. Evidence scope: security properties of the proposed algorithms.
 "R06
-[3]",Prior research bibliography: I:142,"Savaş, E.; Koç, Ç. K. Finite Field Arithmetic for Cryptography. IEEE Circuits Syst. Mag. 2010, 10(2), 40–56.",10.1109/mcas.2010.936785,Source: author copy and bibliographic metadata. Evidence scope: survey of finite-field arithmetic.
+[3]",Established bibliographic collection,"Savaş, E.; Koç, Ç. K. Finite Field Arithmetic for Cryptography. IEEE Circuits Syst. Mag. 2010, 10(2), 40–56.",10.1109/mcas.2010.936785,Source: author copy and bibliographic metadata. Evidence scope: survey of finite-field arithmetic.
 "R07
-[39]",Prior research bibliography: I:2,"Acar, A.; Aksu, H.; Uluagac, A. S.; Conti, M. A Survey on Homomorphic Encryption Schemes: Theory and Implementation. ACM Comput. Surv. 2018, 51.",10.1145/3214303,Source: author preprint abstract and publication DOI.
+[39]",Established bibliographic collection,"Acar, A.; Aksu, H.; Uluagac, A. S.; Conti, M. A Survey on Homomorphic Encryption Schemes: Theory and Implementation. ACM Comput. Surv. 2018, 51.",10.1145/3214303,Source: author preprint abstract and publication DOI.
 "R08
-[42]",Prior research bibliography: I:28; II:5,"Borges, F.; Reis, P. R.; Pereira, D. A Comparison of Security and Its Performance for Key Agreements in Post-Quantum Cryptography. IEEE Access 2020, 8, 142413–142422.",10.1109/access.2020.3013250,Source: published-paper copy and abstract; historical Round 2 comparison.
+[42]",Established bibliographic collection,"Borges, F.; Reis, P. R.; Pereira, D. A Comparison of Security and Its Performance for Key Agreements in Post-Quantum Cryptography. IEEE Access 2020, 8, 142413–142422.",10.1109/access.2020.3013250,Source: published-paper copy and abstract; historical Round 2 comparison.
 "R09
-[14]",Prior research bibliography: I:48; II:19,"Contini, S.; Koç, Ç. K.; Walter, C. D. Modular Arithmetic. In Encyclopedia of Cryptography and Security; Springer, 2005; pp. 391–394.",10.1007/0-387-23483-7_259,Source: publisher bibliographic entry.
+[14]",Established bibliographic collection,"Contini, S.; Koç, Ç. K.; Walter, C. D. Modular Arithmetic. In Encyclopedia of Cryptography and Security; Springer, 2005; pp. 391–394.",10.1007/0-387-23483-7_259,Source: publisher bibliographic entry.
 "R10
-[26]",Prior research bibliography: I:50; II:20,"Dabra, V.; Bala, A.; Kumari, S. Reconciliation based key exchange schemes using lattices: a review. Telecommun. Syst. 2021, 77, 413–434.",10.1007/s11235-021-00759-0,Source: bibliographic-index abstract. Evidence scope: protocol-level evidence.
+[26]",Established bibliographic collection,"Dabra, V.; Bala, A.; Kumari, S. Reconciliation based key exchange schemes using lattices: a review. Telecommun. Syst. 2021, 77, 413–434.",10.1007/s11235-021-00759-0,Source: bibliographic-index abstract. Evidence scope: protocol-level evidence.
 "R11
-—",Prior research bibliography: I:75,"Halevi, S. Homomorphic Encryption. In Tutorials on the Foundations of Cryptography; Lindell, Y., Ed.; Springer, 2017; pp. 219–276.",10.1007/978-3-319-57048-8_5,Foundational FHE tutorial covering construction and algebraic context. Source: publisher book contents and chapter abstract.
+—",Established bibliographic collection,"Halevi, S. Homomorphic Encryption. In Tutorials on the Foundations of Cryptography; Lindell, Y., Ed.; Springer, 2017; pp. 219–276.",10.1007/978-3-319-57048-8_5,Foundational FHE tutorial covering construction and algebraic context. Source: publisher book contents and chapter abstract.
 "R12
-—",Prior research bibliography: I:99; II:42,"Lara-Nino, C.A.; Díaz-Pérez, A.; Morales-Sandoval, M. Elliptic Curve Lightweight Cryptography: A Survey. IEEE Access 2018, 6, 72514–72550.",10.1109/access.2018.2881444,"Survey of lightweight ECC, arithmetic, implementation strategies and attack models. Source: article abstract and author-accessible publication."
+—",Established bibliographic collection,"Lara-Nino, C.A.; Díaz-Pérez, A.; Morales-Sandoval, M. Elliptic Curve Lightweight Cryptography: A Survey. IEEE Access 2018, 6, 72514–72550.",10.1109/access.2018.2881444,"Survey of lightweight ECC, arithmetic, implementation strategies and attack models. Source: article abstract and author-accessible publication."
 "R13
-[7]",Prior research bibliography: I:113,"Martins, P.; Sousa, L.; Mariano, A. A Survey on Fully Homomorphic Encryption: An Engineering Perspective. ACM Comput. Surv. 2017, 50(6), Article 83.",10.1145/3124441,Source: institutional publication record.
+[7]",Established bibliographic collection,"Martins, P.; Sousa, L.; Mariano, A. A Survey on Fully Homomorphic Encryption: An Engineering Perspective. ACM Comput. Surv. 2017, 50(6), Article 83.",10.1145/3124441,Source: institutional publication record.
 "R14
-[6]",Prior research bibliography: I:122; II:52,"Nejatollahi, H.; Dutt, N.; Ray, S.; Regazzoni, F.; Banerjee, I.; Cammarota, R. Post-Quantum Lattice-Based Cryptography Implementations: A Survey. ACM Comput. Surv. 2019, 51(6), Article 129.",10.1145/3292548,Source: publisher metadata. Evidence scope: implementation survey.
+[6]",Established bibliographic collection,"Nejatollahi, H.; Dutt, N.; Ray, S.; Regazzoni, F.; Banerjee, I.; Cammarota, R. Post-Quantum Lattice-Based Cryptography Implementations: A Survey. ACM Comput. Surv. 2019, 51(6), Article 129.",10.1145/3292548,Source: publisher metadata. Evidence scope: implementation survey.
 "R15
-[27]",Prior research bibliography: I:132; II:56,"Ravi, P.; Howe, J.; Chattopadhyay, A.; Bhasin, S. Lattice-Based Key Sharing Schemes: A Survey. ACM Comput. Surv. 2021, 54.",10.1145/3422178,Source: author preprint and publication DOI.
+[27]",Established bibliographic collection,"Ravi, P.; Howe, J.; Chattopadhyay, A.; Bhasin, S. Lattice-Based Key Sharing Schemes: A Survey. ACM Comput. Surv. 2021, 54.",10.1145/3422178,Source: author preprint and publication DOI.
 "R16
-—",Prior research bibliography: I:156,"Smart, N.P. Modular Arithmetic, Groups, Finite Fields and Probability. In Cryptography Made Simple; Springer, 2016; pp. 3–25.",10.1007/978-3-319-21936-3_1,"Textbook chapter on modular arithmetic, finite fields and basic algorithms. Source: publisher table of contents and chapter material."
+—",Established bibliographic collection,"Smart, N.P. Modular Arithmetic, Groups, Finite Fields and Probability. In Cryptography Made Simple; Springer, 2016; pp. 3–25.",10.1007/978-3-319-21936-3_1,"Textbook chapter on modular arithmetic, finite fields and basic algorithms. Source: publisher table of contents and chapter material."
 "R17
-[43]",Prior research bibliography: I:43; II:16,"Chen, M.-S.; Chou, T. Classic McEliece on the ARM Cortex-M4. IACR Trans. Cryptogr. Hardw. Embed. Syst. 2021(3), 125–148.",10.46586/tches.v2021.i3.125-148,Source: institutional abstract and NIST presentation. Evidence scope: scheme-level timing.
+[43]",Established bibliographic collection,"Chen, M.-S.; Chou, T. Classic McEliece on the ARM Cortex-M4. IACR Trans. Cryptogr. Hardw. Embed. Syst. 2021(3), 125–148.",10.46586/tches.v2021.i3.125-148,Source: institutional abstract and NIST presentation. Evidence scope: scheme-level timing.
 "R18
-[44]",Prior research bibliography: I:82; II:34,"Hu, J.; Wang, W.; Gaj, K.; Wang, L.; Wang, H. Engineering Practical Rank-Code-Based Cryptographic Schemes on Embedded Hardware. A Case Study on ROLLO. IEEE Trans. Comput. 2023, 72(7), 2094–2110.",10.1109/tc.2022.3225080,Source: DBLP metadata and abstract. Evidence scope: complementary rank-code comparison.
+[44]",Established bibliographic collection,"Hu, J.; Wang, W.; Gaj, K.; Wang, L.; Wang, H. Engineering Practical Rank-Code-Based Cryptographic Schemes on Embedded Hardware. A Case Study on ROLLO. IEEE Trans. Comput. 2023, 72(7), 2094–2110.",10.1109/tc.2022.3225080,Source: DBLP metadata and abstract. Evidence scope: complementary rank-code comparison.
 "R19
-[72]",Prior research bibliography: I:36; II:12,"Carenzo, M.; Polak, M. Accelerating Multivariate Cryptography with Constructive Affine Stream Transformations. FedCSIS 2019, 221–225.",10.15439/2019f277,Source: proceedings publisher abstract. Evidence scope: complementary cryptographic technique.
+[72]",Established bibliographic collection,"Carenzo, M.; Polak, M. Accelerating Multivariate Cryptography with Constructive Affine Stream Transformations. FedCSIS 2019, 221–225.",10.15439/2019f277,Source: proceedings publisher abstract. Evidence scope: complementary cryptographic technique.
 "R20
-[73]",Prior research bibliography: I:100; II:43,"Lee, S.; Jho, N.-S.; Kim, M. On the Linear Transformation in White-Box Cryptography. IEEE Access 2020, 8, 51684–51691.",10.1109/access.2020.2980594,Source: institutional author copy and abstract. Evidence scope: security properties of linear maps.
+[73]",Established bibliographic collection,"Lee, S.; Jho, N.-S.; Kim, M. On the Linear Transformation in White-Box Cryptography. IEEE Access 2020, 8, 51684–51691.",10.1109/access.2020.2980594,Source: institutional author copy and abstract. Evidence scope: security properties of linear maps.
 "Q01
-[47]","Prior research citations (II), WHT comparison","Reynoso-Godinez, R.; Rodriguez-Donate, C.; Lopez-Ramirez, M.; Garcia-Guevara, F. M. FPGA-based parallel process for Walsh–Hadamard transform. Electron. Lett. 2020, 56(20), 1039–1041.",10.1049/el.2020.1773,"Source: publisher full text, Table 2 and Results."
+[47]",Additional bibliographic citations,"Reynoso-Godinez, R.; Rodriguez-Donate, C.; Lopez-Ramirez, M.; Garcia-Guevara, F. M. FPGA-based parallel process for Walsh–Hadamard transform. Electron. Lett. 2020, 56(20), 1039–1041.",10.1049/el.2020.1773,"Source: publisher full text, Table 2 and Results."
 "Q02
-[51]","Prior research citations (II), WHT applications","Kasim, Ö. Secure medical image encryption with Walsh-Hadamard transform and lightweight cryptography algorithm. Med. Biol. Eng. Comput. 2022, 60, 1585–1594.",10.1007/s11517-022-02565-5,Source: PubMed abstract and publication metadata.
+[51]",Additional bibliographic citations,"Kasim, Ö. Secure medical image encryption with Walsh-Hadamard transform and lightweight cryptography algorithm. Med. Biol. Eng. Comput. 2022, 60, 1585–1594.",10.1007/s11517-022-02565-5,Source: PubMed abstract and publication metadata.
 "Q03
-[49]","Prior research citations (II), BooLSPLG mention","Bikov, D.; Bouyukliev, I.; Dzhumalieva-Stoeva, M. BooLSPLG: A Library with Parallel Algorithms for Boolean Functions and S-Boxes for GPU. Mathematics 2023, 11, 1864.",10.3390/math11081864,Source: publisher article and CPU/GPU performance tables.
+[49]",Additional bibliographic citations,"Bikov, D.; Bouyukliev, I.; Dzhumalieva-Stoeva, M. BooLSPLG: A Library with Parallel Algorithms for Boolean Functions and S-Boxes for GPU. Mathematics 2023, 11, 1864.",10.3390/math11081864,Source: publisher article and CPU/GPU performance tables.
 "Q04
-[65]","Prior research citations (II), DCT-CryptoNets mention","Roy, A.; Roy, K. DCT-CryptoNets: Scaling Private Inference in the Frequency Domain. ICLR 2025.",https://proceedings.iclr.cc/paper_files/paper/2025/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html,Source: official conference abstract (2024 preprint). Evidence scope: end-to-end private inference; ImageNet inference times of 12.5 and 2.5 h.
+[65]",Additional bibliographic citations,"Roy, A.; Roy, K. DCT-CryptoNets: Scaling Private Inference in the Frequency Domain. ICLR 2025.",https://proceedings.iclr.cc/paper_files/paper/2025/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html,Source: official conference abstract (2024 preprint). Evidence scope: end-to-end private inference; ImageNet inference times of 12.5 and 2.5 h.
 "Q05
-[15]","Prior research citations (I), mathematical foundations","Boneh, D.; Shoup, V. A Graduate Course in Applied Cryptography. Version 0.6, 2023.",https://crypto.stanford.edu/~dabo/cryptobook/,Source: author-hosted book and table of contents.
+[15]",Additional bibliographic citations,"Boneh, D.; Shoup, V. A Graduate Course in Applied Cryptography. Version 0.6, 2023.",https://crypto.stanford.edu/~dabo/cryptobook/,Source: author-hosted book and table of contents.
 "U01
 [59]",Focused search: reversible integer DCT,"Suzuki, T.; Ikehara, M. Integer DCT based on direct-lifting of DCT-IDCT for lossless-to-lossy image coding. IEEE Trans. Image Process. 2010, 19, 2958–2965.",10.1109/tip.2010.2051867,Source: PubMed abstract. Evidence scope: foundational reversible-integer transform technique.
 "U02

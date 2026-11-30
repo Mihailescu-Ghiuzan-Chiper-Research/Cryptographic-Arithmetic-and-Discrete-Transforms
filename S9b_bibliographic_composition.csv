@@ -1,9 +1,9 @@
 Bibliographic source / measure,Records,Definition
-Prior research bibliographies,188 (I); 79 (II),Entries in the two antecedent bibliographic inventories (I and II); all 79 entries in II occur in I.
-Distinct records in prior bibliographies,184,Four repeated entries within inventory I; 20 distinct records contribute to the analytical corpus.
+Established bibliographic collection (before reconciliation),267,Entries in the combined bibliographic collection before reconciliation by publication identity.
+Distinct records in established bibliographic collection,184,Reconciliation of 83 repeated entries yielded 184 distinct records.
 Targeted literature search,55,Distinct records identified through thematic discovery.
-Prior research bibliographies,20,Distinct records selected for operator-level or contextual relevance.
-Citations in prior research,5,Additional bibliographic records identified in prior analytical text.
+Established bibliographic collection,20,Distinct records selected for operator-level or contextual relevance.
+Additional bibliographic citations,5,Additional publications identified through bibliographic citations.
 Focused thematic searches,4,"Records addressing reversible integer DCT, WHT architecture, WHT watermarking and RNS implementation security."
 Distinct bibliographic records,84,55 + 20 + 5 + 4.
 Reporting guides / technical and normative records,2 / 82,Distinct evidence categories.

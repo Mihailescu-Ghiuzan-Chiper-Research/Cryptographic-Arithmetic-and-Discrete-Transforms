@@ -1381,7 +1381,7 @@
   {
     "id": "R01",
     "reference": 19,
-    "provenance": "Prior research bibliography: I:11",
+    "provenance": "Established bibliographic collection",
     "citation": "Antão, S.; Sousa, L. An RNS-based architecture targeting hardware accelerators for modular arithmetic. ICASSP 2013, 2572–2576.",
     "locator": "10.1109/icassp.2013.6638120",
     "scope": "Source: institutional publication abstract and metadata.",
@@ -1407,7 +1407,7 @@
   {
     "id": "R02",
     "reference": 20,
-    "provenance": "Prior research bibliography: I:17",
+    "provenance": "Established bibliographic collection",
     "citation": "Azarderakhsh, R.; Mozaffari-Kermani, M. High-Performance Two-Dimensional Finite Field Multiplication and Exponentiation for Cryptographic Applications. IEEE Trans. CAD Integr. Circuits Syst. 2015, 34, 1569–1576.",
     "locator": "10.1109/tcad.2015.2424928",
     "scope": "Source: author repository abstract and publication metadata.",
@@ -1433,7 +1433,7 @@
   {
     "id": "R03",
     "reference": 22,
-    "provenance": "Prior research bibliography: I:35; II:11",
+    "provenance": "Established bibliographic collection",
     "citation": "Canto, A.; Mozaffari-Kermani, M.; Azarderakhsh, R. Reliable CRC-Based Error Detection Constructions for Finite Field Multipliers With Applications in Cryptography. IEEE Trans. VLSI Syst. 2021, 29, 232–236.",
     "locator": "10.1109/tvlsi.2020.3031170",
     "scope": "Source: publisher abstract.",
@@ -1458,7 +1458,7 @@
   {
     "id": "R04",
     "reference": 21,
-    "provenance": "Prior research bibliography: I:80",
+    "provenance": "Established bibliographic collection",
     "citation": "Van der Hoeven, J.; Lecerf, G.; Quintin, G. Modular SIMD Arithmetic in Mathemagix. ACM Trans. Math. Softw. 2016, 43(1), Article 5.",
     "locator": "10.1145/2876503",
     "scope": "Source: author preprint and institutional publication metadata; year of journal publication.",
@@ -1484,7 +1484,7 @@
   {
     "id": "R05",
     "reference": 24,
-    "provenance": "Prior research bibliography: I:94",
+    "provenance": "Established bibliographic collection",
     "citation": "Kim, S.; Kim, T.; Han, D.; Hong, S. An efficient CRT-RSA algorithm secure against power and fault attacks. J. Syst. Softw. 2011, 84, 1660–1669.",
     "locator": "10.1016/j.jss.2011.04.026",
     "scope": "Source: publisher abstract. Evidence scope: security properties of the proposed algorithms.",
@@ -1509,7 +1509,7 @@
   {
     "id": "R06",
     "reference": 3,
-    "provenance": "Prior research bibliography: I:142",
+    "provenance": "Established bibliographic collection",
     "citation": "Savaş, E.; Koç, Ç. K. Finite Field Arithmetic for Cryptography. IEEE Circuits Syst. Mag. 2010, 10(2), 40–56.",
     "locator": "10.1109/mcas.2010.936785",
     "scope": "Source: author copy and bibliographic metadata. Evidence scope: survey of finite-field arithmetic.",
@@ -1535,7 +1535,7 @@
   {
     "id": "R07",
     "reference": 39,
-    "provenance": "Prior research bibliography: I:2",
+    "provenance": "Established bibliographic collection",
     "citation": "Acar, A.; Aksu, H.; Uluagac, A. S.; Conti, M. A Survey on Homomorphic Encryption Schemes: Theory and Implementation. ACM Comput. Surv. 2018, 51.",
     "locator": "10.1145/3214303",
     "scope": "Source: author preprint abstract and publication DOI.",
@@ -1560,7 +1560,7 @@
   {
     "id": "R08",
     "reference": 42,
-    "provenance": "Prior research bibliography: I:28; II:5",
+    "provenance": "Established bibliographic collection",
     "citation": "Borges, F.; Reis, P. R.; Pereira, D. A Comparison of Security and Its Performance for Key Agreements in Post-Quantum Cryptography. IEEE Access 2020, 8, 142413–142422.",
     "locator": "10.1109/access.2020.3013250",
     "scope": "Source: published-paper copy and abstract; historical Round 2 comparison.",
@@ -1585,7 +1585,7 @@
   {
     "id": "R09",
     "reference": 14,
-    "provenance": "Prior research bibliography: I:48; II:19",
+    "provenance": "Established bibliographic collection",
     "citation": "Contini, S.; Koç, Ç. K.; Walter, C. D. Modular Arithmetic. In Encyclopedia of Cryptography and Security; Springer, 2005; pp. 391–394.",
     "locator": "10.1007/0-387-23483-7_259",
     "scope": "Source: publisher bibliographic entry.",
@@ -1609,7 +1609,7 @@
   {
     "id": "R10",
     "reference": 26,
-    "provenance": "Prior research bibliography: I:50; II:20",
+    "provenance": "Established bibliographic collection",
     "citation": "Dabra, V.; Bala, A.; Kumari, S. Reconciliation based key exchange schemes using lattices: a review. Telecommun. Syst. 2021, 77, 413–434.",
     "locator": "10.1007/s11235-021-00759-0",
     "scope": "Source: bibliographic-index abstract. Evidence scope: protocol-level evidence.",
@@ -1634,7 +1634,7 @@
   {
     "id": "R11",
     "reference": null,
-    "provenance": "Prior research bibliography: I:75",
+    "provenance": "Established bibliographic collection",
     "citation": "Halevi, S. Homomorphic Encryption. In Tutorials on the Foundations of Cryptography; Lindell, Y., Ed.; Springer, 2017; pp. 219–276.",
     "locator": "10.1007/978-3-319-57048-8_5",
     "scope": "Foundational FHE tutorial covering construction and algebraic context. Source: publisher book contents and chapter abstract.",
@@ -1655,7 +1655,7 @@
   {
     "id": "R12",
     "reference": null,
-    "provenance": "Prior research bibliography: I:99; II:42",
+    "provenance": "Established bibliographic collection",
     "citation": "Lara-Nino, C.A.; Díaz-Pérez, A.; Morales-Sandoval, M. Elliptic Curve Lightweight Cryptography: A Survey. IEEE Access 2018, 6, 72514–72550.",
     "locator": "10.1109/access.2018.2881444",
     "scope": "Survey of lightweight ECC, arithmetic, implementation strategies and attack models. Source: article abstract and author-accessible publication.",
@@ -1676,7 +1676,7 @@
   {
     "id": "R13",
     "reference": 7,
-    "provenance": "Prior research bibliography: I:113",
+    "provenance": "Established bibliographic collection",
     "citation": "Martins, P.; Sousa, L.; Mariano, A. A Survey on Fully Homomorphic Encryption: An Engineering Perspective. ACM Comput. Surv. 2017, 50(6), Article 83.",
     "locator": "10.1145/3124441",
     "scope": "Source: institutional publication record.",
@@ -1702,7 +1702,7 @@
   {
     "id": "R14",
     "reference": 6,
-    "provenance": "Prior research bibliography: I:122; II:52",
+    "provenance": "Established bibliographic collection",
     "citation": "Nejatollahi, H.; Dutt, N.; Ray, S.; Regazzoni, F.; Banerjee, I.; Cammarota, R. Post-Quantum Lattice-Based Cryptography Implementations: A Survey. ACM Comput. Surv. 2019, 51(6), Article 129.",
     "locator": "10.1145/3292548",
     "scope": "Source: publisher metadata. Evidence scope: implementation survey.",
@@ -1729,7 +1729,7 @@
   {
     "id": "R15",
     "reference": 27,
-    "provenance": "Prior research bibliography: I:132; II:56",
+    "provenance": "Established bibliographic collection",
     "citation": "Ravi, P.; Howe, J.; Chattopadhyay, A.; Bhasin, S. Lattice-Based Key Sharing Schemes: A Survey. ACM Comput. Surv. 2021, 54.",
     "locator": "10.1145/3422178",
     "scope": "Source: author preprint and publication DOI.",
@@ -1754,7 +1754,7 @@
   {
     "id": "R16",
     "reference": null,
-    "provenance": "Prior research bibliography: I:156",
+    "provenance": "Established bibliographic collection",
     "citation": "Smart, N.P. Modular Arithmetic, Groups, Finite Fields and Probability. In Cryptography Made Simple; Springer, 2016; pp. 3–25.",
     "locator": "10.1007/978-3-319-21936-3_1",
     "scope": "Textbook chapter on modular arithmetic, finite fields and basic algorithms. Source: publisher table of contents and chapter material.",
@@ -1775,7 +1775,7 @@
   {
     "id": "R17",
     "reference": 43,
-    "provenance": "Prior research bibliography: I:43; II:16",
+    "provenance": "Established bibliographic collection",
     "citation": "Chen, M.-S.; Chou, T. Classic McEliece on the ARM Cortex-M4. IACR Trans. Cryptogr. Hardw. Embed. Syst. 2021(3), 125–148.",
     "locator": "10.46586/tches.v2021.i3.125-148",
     "scope": "Source: institutional abstract and NIST presentation. Evidence scope: scheme-level timing.",
@@ -1801,7 +1801,7 @@
   {
     "id": "R18",
     "reference": 44,
-    "provenance": "Prior research bibliography: I:82; II:34",
+    "provenance": "Established bibliographic collection",
     "citation": "Hu, J.; Wang, W.; Gaj, K.; Wang, L.; Wang, H. Engineering Practical Rank-Code-Based Cryptographic Schemes on Embedded Hardware. A Case Study on ROLLO. IEEE Trans. Comput. 2023, 72(7), 2094–2110.",
     "locator": "10.1109/tc.2022.3225080",
     "scope": "Source: DBLP metadata and abstract. Evidence scope: complementary rank-code comparison.",
@@ -1826,7 +1826,7 @@
   {
     "id": "R19",
     "reference": 72,
-    "provenance": "Prior research bibliography: I:36; II:12",
+    "provenance": "Established bibliographic collection",
     "citation": "Carenzo, M.; Polak, M. Accelerating Multivariate Cryptography with Constructive Affine Stream Transformations. FedCSIS 2019, 221–225.",
     "locator": "10.15439/2019f277",
     "scope": "Source: proceedings publisher abstract. Evidence scope: complementary cryptographic technique.",
@@ -1852,7 +1852,7 @@
   {
     "id": "R20",
     "reference": 73,
-    "provenance": "Prior research bibliography: I:100; II:43",
+    "provenance": "Established bibliographic collection",
     "citation": "Lee, S.; Jho, N.-S.; Kim, M. On the Linear Transformation in White-Box Cryptography. IEEE Access 2020, 8, 51684–51691.",
     "locator": "10.1109/access.2020.2980594",
     "scope": "Source: institutional author copy and abstract. Evidence scope: security properties of linear maps.",
@@ -1875,7 +1875,7 @@
   {
     "id": "Q01",
     "reference": 47,
-    "provenance": "Prior research citations (II), WHT comparison",
+    "provenance": "Additional bibliographic citations",
     "citation": "Reynoso-Godinez, R.; Rodriguez-Donate, C.; Lopez-Ramirez, M.; Garcia-Guevara, F. M. FPGA-based parallel process for Walsh–Hadamard transform. Electron. Lett. 2020, 56(20), 1039–1041.",
     "locator": "10.1049/el.2020.1773",
     "scope": "Source: publisher full text, Table 2 and Results.",
@@ -1899,7 +1899,7 @@
   {
     "id": "Q02",
     "reference": 51,
-    "provenance": "Prior research citations (II), WHT applications",
+    "provenance": "Additional bibliographic citations",
     "citation": "Kasim, Ö. Secure medical image encryption with Walsh-Hadamard transform and lightweight cryptography algorithm. Med. Biol. Eng. Comput. 2022, 60, 1585–1594.",
     "locator": "10.1007/s11517-022-02565-5",
     "scope": "Source: PubMed abstract and publication metadata.",
@@ -1925,7 +1925,7 @@
   {
     "id": "Q03",
     "reference": 49,
-    "provenance": "Prior research citations (II), BooLSPLG mention",
+    "provenance": "Additional bibliographic citations",
     "citation": "Bikov, D.; Bouyukliev, I.; Dzhumalieva-Stoeva, M. BooLSPLG: A Library with Parallel Algorithms for Boolean Functions and S-Boxes for GPU. Mathematics 2023, 11, 1864.",
     "locator": "10.3390/math11081864",
     "scope": "Source: publisher article and CPU/GPU performance tables.",
@@ -1950,7 +1950,7 @@
   {
     "id": "Q04",
     "reference": 65,
-    "provenance": "Prior research citations (II), DCT-CryptoNets mention",
+    "provenance": "Additional bibliographic citations",
     "citation": "Roy, A.; Roy, K. DCT-CryptoNets: Scaling Private Inference in the Frequency Domain. ICLR 2025.",
     "locator": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html",
     "scope": "Source: official conference abstract (2024 preprint). Evidence scope: end-to-end private inference; ImageNet inference times of 12.5 and 2.5 h.",
@@ -1977,7 +1977,7 @@
   {
     "id": "Q05",
     "reference": 15,
-    "provenance": "Prior research citations (I), mathematical foundations",
+    "provenance": "Additional bibliographic citations",
     "citation": "Boneh, D.; Shoup, V. A Graduate Course in Applied Cryptography. Version 0.6, 2023.",
     "locator": "https://crypto.stanford.edu/~dabo/cryptobook/",
     "scope": "Source: author-hosted book and table of contents.",

@@ -1,4 +1,4 @@
-Clock requirement (same resource budgets),Feasible choice minimizing both resources,Basis
+Clock and resource constraints,Feasible architecture or outcome,Basis
 f_req ≤ 153.87 MHz,Parallel-combinational,"319 LE, 128 registers; both resource counts below sequential."
 153.87 < f_req ≤ 183.52 MHz,Sequential,"347 LE, 293 registers."
 f_req > 183.52 MHz,No feasible reported alternative,Pipelined design exceeds the fixed resource budgets.

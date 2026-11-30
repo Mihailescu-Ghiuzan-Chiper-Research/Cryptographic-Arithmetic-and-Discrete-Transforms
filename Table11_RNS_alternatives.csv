@@ -1,3 +1,3 @@
 Alternative,Resource and nominal timing evidence,Selection under the stated requirements
 Earlier RNS product,590 LUT; 671 FF; 7.5 BRAM; 342 MHz; 4.98 μs,Resource and time gates satisfied; corresponding leakage-evidence gate unestablished in the cited comparison.
-Protected RNS product,571 LUT; 485 FF; 19 BRAM; 236 MHz; 7.21 μs,Resource and time gates satisfied; the specified first-order TVLA evidence is reported for its test configuration. Selected under the stated analytical criteria.
+Protected RNS product,571 LUT; 485 FF; 19 BRAM; 236 MHz; 7.21 μs,Resource and time gates satisfied; the specified first-order TVLA evidence is reported for its test configuration. Selected for further implementation evaluation.

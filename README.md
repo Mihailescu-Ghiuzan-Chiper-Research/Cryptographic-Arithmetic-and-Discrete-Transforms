@@ -32,7 +32,8 @@ python verify_evidence_traceability.py
 | `coverage_assessment.json`, `coverage_source_manifest.json`, `coverage_relation_summary.csv` | Publication-level coverage assessments, persistent identifiers, verification expressions and relation frequencies. |
 | `S4a_representative_mechanisms.csv`–`S4c_relation_distribution.csv` | Representative mechanisms, source-to-relation assignments and relation distribution. |
 | `S5_quantitative_inputs.csv`, `quantitative_inputs.json` | Published values, evaluation conditions, calculations and source references for comparisons C01–C13. |
-| `S6a_constraints.csv`–`S8c_feasibility.csv` | Analytical design scenarios A–C: constraints, alternatives, scheduling and feasibility. |
+| `S6a_constraints.csv`–`S6c_sensitivity.csv`, `S7_schedule.csv`, `S8a_constraints.csv`, `S8b_feasibility.csv` | Supplementary analytical design scenarios A–C: constraints, scheduling and feasibility. |
+| `Table10_lane_bounds.csv`, `Table11_RNS_alternatives.csv` | Machine-readable data for manuscript Tables 10 and 11. |
 | `S9a_PRISMA2020.csv`, `S9b_bibliographic_composition.csv`, `S9c_PRISMA_ScR.csv` | Reporting crosswalks and corpus composition. |
 | `S10_claim_appraisal.csv`, `S11_synthesis_traceability.csv` | Ten focal propositions with evidence-strength grades and inference boundaries; source-to-contribution traceability. |
 | `results/` | Reproduced corpus queries, relation counts, numerical comparisons, scenario outputs and focal-appraisal summary. |

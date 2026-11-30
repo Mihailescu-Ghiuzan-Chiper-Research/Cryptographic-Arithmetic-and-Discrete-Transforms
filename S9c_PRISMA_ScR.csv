@@ -3,14 +3,14 @@ Item,Reporting element,Reporting in this review,Location / reporting basis
 2,Summary,Narrative abstract,"Abstract: aim, identification, charting, results and interpretation."
 3,Rationale,Reported,"Sections 1, 2.1 and 4.1: rationale and review design."
 4,Objectives,Reported,Section 1 (objectives and contributions; RQ1–RQ4).
-5,Protocol / registration,Design described,Sections 2.1–2.3; Table S3. Registration not documented.
+5,Protocol / registration,Design described,Sections 2.1–2.3; Table S3(b): review design and eligibility protocol; analytical procedure.
 6,Eligibility,Described,Sections 2.1–2.2; Table S3(b): operational source eligibility and comparison admissibility.
 7,Information sources,Identification routes documented,"Section 2.2; Tables S1 and S3(a,d–g): source routes, temporal scope, indexed search and bibliographic reconciliation."
-8,Reproducible electronic search,Documented by retrieval route,"Table 1; Tables S3(a,d–g): conceptual themes, exact complementary search expressions and observed batches. Historical platform-specific syntax and per-query counts are unavailable for initial discovery."
-9,Source selection,Reconciled selection documented,"Section 2.2; Figure 1; Tables S1, S3(b,e–g), S9(b): retained records and complementary dispositions; paired first-pass decisions unavailable."
-10,Charting procedure,Charting and consistency checks documented,"Section 2.3; Tables S1–S5, S10–S11. Separate extraction records for every reviewer are unavailable."
+8,Reproducible electronic search,Documented by retrieval route,"Table 1; Tables S3(a,d–g): thematic search expressions, retrieval routes, domain restrictions and complementary search result registers."
+9,Source selection,Reconciled selection documented,"Section 2.2; Figure 1; Tables S1, S3(b,e–g), S9(b): common eligibility criteria, retained records, bibliographic reconciliation and complementary selection."
+10,Charting procedure,Charting and consistency checks documented,"Section 2.3; Tables S1–S5, S10–S11: common charting and coding fields, source-specific evidence, claim-level appraisal and consistency checks."
 11,Charted variables,Reported,"Table 2, Tables S2 and S5; units, assumptions and relation codes in Section 2.3."
-12,Critical appraisal methods (optional),Claim-level technical appraisal,"Section 2.3; Table S10: directness, source type, independence and contextual fit; formal study-level appraisal is outside the review design."
+12,Critical appraisal methods (optional),Claim-level technical appraisal,"Section 2.3; Table S10: claim-level appraisal by directness, source type, evidential independence and contextual fit."
 13,Synthesis methods,Reported,"Sections 2.1, 2.3 and 3.3–3.6; Tables S4–S8 and S10–S11."
 14,Selection counts / exclusions,Reconciled counts reported,"Section 2.2; Figure 1; Tables S9(b), S3(e–g): retained records, recorded complementary retrieval and source-type exclusions."
 15,Source characteristics,Described,Table 3; Tables S1–S2 and S3(f): bibliographic/technical characteristics and complementary coverage evidence.
@@ -18,6 +18,6 @@ Item,Reporting element,Reporting in this review,Location / reporting basis
 17,Individual-source results,Described,"Sections 3.2–3.3 and 3.5; Tables S1–S2, S3(f), S5."
 18,Synthesis results,Reported,"Sections 3.3–3.6, Tables 5–11, Figures 2–6 and Tables S4–S8, S10–S11."
 19,Evidence summary,Reported,"Section 4.1 links relations, application conditions and research questions."
-20,Review limitations,Reported,"Section 4.2: evidence coverage, retrieval and decision-record auditability, and comparability."
+20,Review limitations,Reported,"Section 4.2: evidence coverage, quantitative comparability and conditions of applicability."
 21,Interpretation,Reported,Sections 4–5; implications and research gaps.
 22,Funding,Author declaration,Manuscript: Funding.

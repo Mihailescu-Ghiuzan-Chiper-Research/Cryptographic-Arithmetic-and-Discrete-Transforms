@@ -3,28 +3,28 @@ PRISMA item,Reporting subject,Reporting in this review,Location / reporting basi
 2,Abstract,Reported for review,"Abstract: scope, source identification, coding, results and interpretation; journal narrative format."
 3,Rationale,Reported,"Sections 1 and 2.1: rationale, integrative review design and its suitability for heterogeneous technical evidence."
 4,Objectives,Reported,Section 1 (objectives and contributions); RQ1–RQ4.
-5,Eligibility criteria,Described,Section 2.1; Table S3(b): scope and eligibility criteria.
-6,Information sources,Reported for literature routes,"Section 2.2; Tables S1 and S3(a,d–f): bibliographic provenance, dated indexed search, exact expressions, domain restrictions, result-page reconciliation and source assessment."
-7,Search strategy,Targeted search documented,"Table 1; Tables S3(a,d–f) and electronic register: exact indexed-search expressions, requested domains, retrieved result pages and source-level decisions. Persistent identifiers and titles link the analytical corpus to the original publications."
-8,Selection process,Reported for review design,"Section 2.2; Figure 1; Tables S3(b,e,f), S9(b): eligibility rules, analytical corpus composition and separate coverage assessment."
-9,Data collection process,Extraction procedure described (partial),Section 2.3; Tables S1–S5: classification and extraction.
+5,Eligibility criteria,Described,"Sections 2.1–2.2; Table S3(b): operational source eligibility, comparison admissibility and scope of inference."
+6,Information sources,Identification routes documented,"Section 2.2; Tables S1 and S3(a,d–g): routes, temporal scope, source locators, indexed-page retrieval and record reconciliation."
+7,Search strategy,Documented by retrieval route,"Table 1; Tables S3(a,d–g): conceptual themes, exact complementary search expressions and observed batches. Historical per-query counts and platform-specific syntax are unavailable for the initial discovery."
+8,Selection process,Reconciled selection documented,"Section 2.2; Figure 1; Tables S1, S3(b,e–g) and S9(b): criteria, retained corpus, recorded complementary dispositions and identifier checks; paired first-pass decisions are unavailable."
+9,Data collection process,Extraction and consistency checks documented,"Section 2.3; Tables S1–S5, S10–S11: data fields, evidence basis and source-linked consistency checks. Separate extraction records for every reviewer are unavailable."
 10a–b,Data items,Reported,"Section 2.3, Table 2 and Tables S2, S5 specify extracted attributes and outcome contexts."
-11,Study risk of bias assessment,Outside design,Section 2.3: technical evidence is assessed by source type and comparability; formal study-level risk-of-bias scoring is outside the review design.
+11,Study risk of bias assessment,Claim-level technical appraisal,"Section 2.3; Table S10: claim-level strength, evidence basis and scope. Formal study-level risk-of-bias assessment is outside the review design."
 12,Effect measures,Reported (technical adaptation),"Section 2.3 and S5 specify source-matched ratios, cost changes, energy and time."
-13a–d,Synthesis methods,Reported,"Sections 2.1, 2.3 and 3.3–3.6; Tables 5–11, Figures 2–6 and Tables S4–S8 document the integrative synthesis, grouping, calculations and presentation."
+13a–d,Synthesis methods,Reported,"Sections 2.1, 2.3 and 3.3–3.6; Tables 5–11, Figures 2–6 and Tables S4–S8, S10–S11: integrative synthesis, numerical comparisons and traceability."
 13e–f,Heterogeneity and sensitivity,Analytical sensitivity,Section 2.3; Section 3.6 (Studies A and C): configuration sensitivity.
 14,Reporting bias assessment,Outside design,Qualitative and analytical synthesis.
-15,Certainty assessment,Outside design,Source-specific evidential scope.
-16a,Study selection results,Reported for review design,"Section 2.2; Figure 1; Tables S9(b), S3(e,f): bibliographic composition and observed retrieval dispositions."
-16b,Studies excluded after full-text assessment,Source-level dispositions,"Table S3(e) and its electronic register: duplicates, navigation pages, reporting resources and source-type exclusions; Table S3(f): coverage-source assessments."
+15,Certainty assessment,Claim-level appraisal,"Sections 2.3 and 3.4; Table S10: ten focal propositions appraised by directness, source type, evidential independence and contextual fit."
+16a,Study selection results,Reconciled counts reported,"Section 2.2; Figure 1; Tables S9(b), S3(e–g): corpus composition and observed complementary retrieval dispositions."
+16b,Studies excluded after full-text assessment,Observed result-page dispositions,"Table S3(e): duplicate pages, reporting resources, navigation pages and source-type exclusions; Table S3(f): eligible additional publications. Historical exclusion logs are unavailable."
 17,Study characteristics,Described,Table 3; Tables S1–S2 and S3(f): bibliographic/technical characteristics and complementary coverage evidence.
-18,Risk of bias in studies,Outside design,Section 2.3: technical evidence type and comparability. Formal study-level risk-of-bias assessment is outside the review design.
+18,Risk of bias in studies,Claim-level technical appraisal,Sections 2.3 and 3.4; Table S10. Appraisal addresses evidential scope and applicability at claim level.
 19,Individual study results,Described,"Sections 3.2–3.3 and 3.5; Tables S1–S2, S3(f), S5."
 20a–d,Results of syntheses,Reported (qualitative and analytical),"Sections 3.3–3.6, Tables 5–11, Figures 2–6 and Tables S4–S8 present the qualitative and analytical synthesis of source-matched configurations."
 21,Reporting biases,Outside design,Qualitative and analytical synthesis.
-22,Certainty of evidence,Outside design,Source-specific evidential scope.
-23a–d,Discussion,Reported,"Sections 4–5 discuss interpretation, evidence and review-process limitations, and implications."
+22,Certainty of evidence,Claim-level evidence strength,"Section 3.4 and Table S10: three Strong, five Moderate and two Limited focal propositions; counts describe the ten selected propositions."
+23a–d,Discussion,Reported,"Sections 4–5: findings, evidence coverage, retrieval and decision-record auditability, comparability and implications."
 24a–c,Registration and protocol,Design described,Sections 2.1–2.3; Table S3. Registration not documented.
 25,Support,Author declaration,Manuscript: Funding.
 26,Competing interests,Author declaration,Manuscript: Conflicts of Interest.
-27,"Availability of data, code and materials",Provided,"Tables S1–S9, Listing S1, Supplementary File S1 and accompanying data and code; persistent publication locators and search-result archive."
+27,"Availability of data, code and materials",Provided,"Tables S1–S11, Listing S1, Supplementary File S1 and public Git repository; persistent publication locators, search records, classifications, appraisal and executable analyses."

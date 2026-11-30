@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-25",
+  "year": "2026",
   "route": "Targeted indexed literature searches of scholarly publication, bibliographic and reporting-resource pages",
   "selection": "All result pages observed in each returned batch were recorded; equivalent publications reconciled using DOI, corpus ID or normalized title. Journal/conference candidates assessed for topic relevance using available metadata or abstracts. Reporting resources, navigation pages and other source types accounted for separately.",
-  "ranking": "Relevance-ranked indexed-page searches. The recorded date, expressions, requested domains and observed result batches define the retrieved set; result ordering and index coverage may vary over time.",
+  "ranking": "Relevance-ranked indexed-page searches. The search expressions, requested domains and observed result batches define the retrieved set; result ordering and index coverage may vary over time.",
   "queries": [
     {
       "batch": "A",
       "query_id": "T01",
       "query": "modular arithmetic cryptography Montgomery multiplication FPGA ASIC implementation",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -20,10 +20,10 @@
       "query_id": "T02",
       "query": "GF(2^m) multiplier FPGA AES composite field S-box hardware",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -31,10 +31,10 @@
       "query_id": "T03",
       "query": "NTT FPGA Kyber ML-KEM number theoretic transform accelerator",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -42,10 +42,10 @@
       "query_id": "T04",
       "query": "Dilithium ML-DSA polynomial NTT FPGA memory architecture",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -53,10 +53,10 @@
       "query_id": "T05",
       "query": "homomorphic encryption NTT FPGA ASIC accelerator HEAX F1",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -64,10 +64,10 @@
       "query_id": "T06",
       "query": "conflict free memory NTT FPGA pipelined multi butterfly",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -75,10 +75,10 @@
       "query_id": "T07",
       "query": "Walsh Hadamard FPGA ASIC Boolean S-box spectral cryptography",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -86,10 +86,10 @@
       "query_id": "T08",
       "query": "DCT fast algorithm Loeffler Arai Chen FPGA multiplierless",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -97,10 +97,10 @@
       "query_id": "T09",
       "query": "finite field cosine transform FFT VHDL GF(2^8) hardware",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -108,10 +108,10 @@
       "query_id": "T10",
       "query": "DCT DWT watermarking FPGA real time audio video",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -119,10 +119,10 @@
       "query_id": "T11",
       "query": "PRISMA 2020 PRISMA ScR checklist systematic scoping review",
       "requested_domains": "bmj.com; acpjournals.org; prisma-statement.org",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -130,10 +130,10 @@
       "query_id": "T12",
       "query": "FFT hardware architecture pipelined radix memory FPGA fast Fourier transform",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -141,10 +141,10 @@
       "query_id": "T13",
       "query": "reversible integer discrete cosine transform lifting cryptography encrypted computation",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -152,10 +152,10 @@
       "query_id": "T14",
       "query": "fast Walsh Hadamard transform watermarking FPGA digital image watermark",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -163,10 +163,10 @@
       "query_id": "T15",
       "query": "residue number system NTT polynomial multiplication ML-KEM side channel countermeasure FPGA",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -174,10 +174,10 @@
       "query_id": "T15",
       "query": "residue number system NTT polynomial multiplication ML-KEM side channel countermeasure FPGA",
       "requested_domains": "ieeexplore.ieee.org; dl.acm.org; link.springer.com; sciencedirect.com; mdpi.com",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     },
     {
@@ -185,10 +185,10 @@
       "query_id": "T16",
       "query": "number theoretic transform hardware Kyber ML-KEM FPGA accelerator",
       "requested_domains": "dblp.org",
-      "search_date": "2026-11-25",
+      "search_year": "2026",
       "fields": "Indexed page text/metadata; relevance-ranked",
       "language": "No explicit language filter",
-      "publication_cutoff": "2026-11-25 (eligibility criterion; no lower year limit)",
+      "publication_scope": "Publications identified through 2026; no lower year limit",
       "per_query_count": "Batch-level result set"
     }
   ],

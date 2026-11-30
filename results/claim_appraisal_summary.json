@@ -1,0 +1,19 @@
+{
+  "analytical_records": 84,
+  "focal_propositions": 10,
+  "evidence_strength": {
+    "Limited": 2,
+    "Moderate": 5,
+    "Strong": 3
+  },
+  "relations_represented": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+  ],
+  "traceability_entries": 5
+}

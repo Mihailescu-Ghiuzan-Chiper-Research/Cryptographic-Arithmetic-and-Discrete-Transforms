@@ -1,0 +1,23 @@
+{
+  "result_pages": 49,
+  "unique_result_entities": 45,
+  "decisions": {
+    "Retained for coverage assessment": 26,
+    "Reidentified corpus record": 9,
+    "Reporting resource": 4,
+    "Duplicate result": 4,
+    "Source type outside eligibility": 2,
+    "Navigation page": 4
+  },
+  "matched_corpus_ids": [
+    "I07",
+    "M01",
+    "N10",
+    "N13",
+    "N15",
+    "N16",
+    "N17",
+    "U03",
+    "W05"
+  ]
+}

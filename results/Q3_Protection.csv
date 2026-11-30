@@ -1,0 +1,10 @@
+id,citation
+I01,"Cox, I. J.; Kilian, J.; Leighton, F. T.; Shamoon, T. (1997). Secure Spread Spectrum Watermarking for Multimedia. IEEE Transactions on Image Processing 6(12), 1673-1687."
+I02,"Barni, M.; Bartolini, F.; Piva, A. (2001). Improved Wavelet-Based Watermarking through Pixel-Wise Masking. IEEE Transactions on Image Processing 10(5), 783-791."
+I03,"Cintra, R. J.; Dimitrov, V. S.; de Oliveira, H. M.; Campello de Souza, R. M. (2009). Fragile Watermarking Using Finite Field Trigonometrical Transforms. Signal Processing: Image Communication 24(7), 587-597."
+I04,"Lima, J. B.; Lima, E. A. O.; Madeiro, F. (2013). Image Encryption Based on the Finite Field Cosine Transform. Signal Processing: Image Communication 28(10), 1537-1547."
+I05,"Patil, A. N.; Ingale, V. V.; Dalal, F. A.; Agarwal, V. (2024). Implementation of Robust and Secure Watermarking Algorithm on FPGA Using DCT. WSEAS Transactions on Signal Processing 20, 54-59."
+I06,"Aissaoui, N. E.; Azzaz, M. S.; Kaibou, R. (2026). FPGA Implementation of a Real-Time Spread Spectrum-Based Video Watermarking System Using Chaotic PRNG. Integration 109, 102735."
+I07,"Merdaci, W.; Azzaz, M.S.; Kifouche, A.; Kaibou, R.; Bouhdjeur, A. (2026). Real-Time FPGA Implementation of a Blind Audio Watermarking Scheme Based on Discrete Cosine Transform and Improved Spread Spectrum. Integration 109, 102743."
+Q02,"Kasim, Ö. Secure medical image encryption with Walsh-Hadamard transform and lightweight cryptography algorithm. Med. Biol. Eng. Comput. 2022, 60, 1585–1594."
+U04,"Ghosh, S.; Biswas, A.; Maity, S. P.; Rahaman, H. Design of a Low Complexity and Fast Hardware Architecture for Digital Image Watermarking in FWHT Domain on FPGA. ISED 2014, 68–72."

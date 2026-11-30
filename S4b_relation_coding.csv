@@ -1,0 +1,169 @@
+Record / group,D: mechanism,C: context,Source-based rationale
+"M01 [12]
+Reporting",—,—,Methodological reporting guidance; outside operator-level relational analysis.
+"M02 [13]
+Reporting",—,—,Scoping-review reporting guidance; outside operator-level relational analysis.
+"S01 [4]
+Standard",R1,R6,R1: ML-KEM fixes modular polynomial operations and transform-domain representation. R6: standard defines functional correctness criteria.
+"S02 [25]
+Standard",R1,R6,R1: ML-DSA fixes module-lattice arithmetic and parameters. R6: standard defines functional correctness criteria.
+"A01 [1]
+Arithmetic","R1, R2",—,R1/R2: Montgomery residues and REDC preserve the modular result while replacing trial division with radix-dependent arithmetic.
+"A02 [16]
+Arithmetic","R2, R4",—,R2/R4: operand-scanning alternatives change intermediate storage and processing schedule; reported space/time trade-offs.
+"A03 [2]
+Arithmetic","R1, R2, R3",—,"R1/R2/R3: field isomorphism preserves the AES S-box mapping, simplifies inversion and determines the logic decomposition."
+"A04 [17]
+Arithmetic",R2,"R6, R7",R2: prime-field arithmetic optimized for Curve25519. R7: constant-time design orientation. R6: timing-oriented assurance context.
+"A05 [23]
+Arithmetic","R2, R7",R6,R2: RNS Montgomery arithmetic restructures modular computation. R7: error checks add protection cost. R6: fault-detection criterion.
+"A06 [18]
+Arithmetic",R2,R5,R2: field-specific arithmetic kernels alter the cost of 256-bit prime-field computation. R5: ECC application context; the kernel and complete scheme are distinct evaluation scopes.
+"A07 —
+Arithmetic","R2, R3",—,R2/R3: GF(2^m) multiplier organization targets area and latency through field-specific datapath design.
+"N01 [28]
+Fourier/NTT",R3,R1,R3: DFT factorization produces recursively reusable subcomputations; R1: complex-domain transform contract.
+"N02 [29]
+Fourier/NTT","R3, R4",R1,R3/R4: FFTW chooses decompositions and plans matched to SIMD and memory locality; R1: floating-point DFT context.
+"N03 [40]
+Fourier/NTT","R2, R4","R1, R5",R2/R4: residue-domain arithmetic and parallel NTT acceleration. R5: FHE workload latency and speedup. R1: FHE arithmetic constraints.
+"N04 [41]
+Fourier/NTT",R4,"R2, R5",R4: programmable vector arithmetic and explicit data movement. R5: FHE program latency in evaluated simulation; R2: residue-domain arithmetic context.
+"N05 [30]
+Fourier/NTT","R2, R4",R3,R2: modular multiplier design; R4: ping-pong memory increases available operand supply; R3: butterfly context.
+"N06 —
+Fourier/NTT","R3, R4","R1, R5",R3/R4: radix-4 decomposition and banked memory mapping; R5: signing and verification scope. R1: pre-standard Dilithium parameters.
+"N07 [31]
+Fourier/NTT",R3,R1,R3: split-radix factorization leads to a compact NTT realization; R1: Kyber-specific functional domain.
+"N08 [32]
+Fourier/NTT",R4,"R2, R5",R4: common ALUs and unified memory serve NTT/INTT and products; R5: host-specific kernel evaluation context; R2: modular arithmetic context.
+"N09 —
+Fourier/NTT","R2, R3",R4,R2/R3: DSP-based modular butterflies combine arithmetic and structural decomposition; R4: latency/resource evaluation context.
+"N10 —
+Fourier/NTT",R4,R3,R4: parallel modular multiplication targets transform latency; R3: NTT/INTT dependency context.
+"N11 [33]
+Fourier/NTT","R3, R4",R2,"R3/R4: configurable transform, twiddle reuse and conflict-free memory mapping; R2: RNS-dependent moduli."
+"N12 —
+Fourier/NTT","R3, R4","R1, R5",R3/R4: configurable reordering and four parallel radix-2 butterflies. R1/R5: scheme-dependent transform parameters and distinct kernel scopes.
+"N13 [34]
+Fourier/NTT","R2, R3, R4",—,"R2: multiplierless reduction; R3/R4: single-path delay feedback, pipeline and conflict-free dataflow; resource sharing affects area-time."
+"N14 —
+Fourier/NTT",R4,"R1, R5",R4: shared polynomial arithmetic and memory management; R5: architecture for the ML-KEM workload. R1: standard compatibility.
+"N15 [35]
+Fourier/NTT","R2, R4",R3,R2: Montgomery arithmetic; R4: parallel products and hybrid LUTRAM/BRAM storage determine implementation costs; R3: butterfly context.
+"N16 [5]
+Fourier/NTT","R4, R5",—,R4: scratchpad reuse and host transfers determine service cost. R5: separate kernel and full-system speedup.
+"N17 —
+Fourier/NTT","R3, R4",—,R3/R4: dependency-aware overlap and FIFO-based staging change latency and initiation interval.
+"N18 —
+Fourier/NTT","R2, R4",R5,R2: packed coefficients and modular instructions; R4: reduced memory transactions; R5: processor-integrated acceleration scope.
+"N19 [37]
+Fourier/NTT","R3, R4, R5",—,R3/R4: fused NTT/product/INTT stages reuse intermediates and reduce logical accesses; R5: complete polynomial-product cost.
+"N20 —
+Fourier/NTT",R4,"R1, R5",R4: parallel memory access and shared arithmetic; R5: complete KEM timing. R1: ML-KEM context.
+"N21 [36]
+Fourier/NTT",R4,"R3, R5",R4: dedicated coprocessor and host interface; R5: kernel speedup in RISC-V system context; R3: NTT/INTT dataflow context.
+"W01 [45]
+WHT",R6,R1,R6: Walsh spectra characterize Boolean nonlinearity and correlation properties; R1: Boolean-function domain and analysis role.
+"W02 [46]
+WHT","R3, R4",—,R3/R4: systolic and distributed-arithmetic WHT realizations organize structured dependencies and compare resource/time cost.
+"W03 —
+WHT",R6,R1,R6: spectral properties support nonlinearity analysis; R1: Boolean-function domain.
+"W04 —
+WHT","R3, R4",—,R3/R4: Kronecker decomposition and parallel systolic realization of WHT; coded evidence is hardware cost/timing context.
+"W05 [50]
+WHT","R2, R5, R6",—,R2: compact S-box logic; R5/R6: WHT-assisted design-time characterization and runtime S-box cost are separate functional objects; nonlinearity concerns the S-box.
+"D01 [52]
+Cosine",R3,—,R3: fast cosine-transform factorization changes the arithmetic dependency structure and operation count.
+"D02 [55]
+Cosine","R1, R2, R5",—,R1: scaled DCT is admissible within the stated quantization contract; R2/R5: scaling work is absorbed by the adjacent quantization stage.
+"D03 [53]
+Cosine",R3,R2,R3: 8-point DCT butterfly factorization; R2: arithmetic-operation count.
+"D04 [54]
+Cosine",R3,R2,R3: multidimensional DCT and inverse-transform factorization; R2: arithmetic-count context.
+"D05 [60]
+Cosine",R1,—,R1: construction of the cosine transform over a prime finite field fixes the algebraic domain and admissible exact operation.
+"D06 [61]
+Cosine",R3,R1,R3: recursive radix factorization of a cosine number transform; R1: field-specific domain.
+"D07 [62]
+Cosine",R1,R5,R1: exact finite-field transform for symmetric convolution; R5: convolution workload cost.
+"D08 [63]
+Cosine","R1, R2, R3, R4",—,"R1: exact GF(2^8) transform definition; R2/R3: constant field multipliers and decomposition; R4: alternative architectures trade logic, registers and frequency."
+"D09 [56]
+Cosine","R1, R2",—,R1: image-compression distortion budget admits approximate arithmetic; R2: multiplierless approximate transform and inexact adders trade LUT use against PSNR.
+"D10 [57]
+Cosine","R2, R3",R4,R2/R3: shift/add approximation and pipelined 2D-DCT/IDCT; R4: reported area/latency context.
+"D11 [58]
+Cosine","R3, R4",R5,R3/R4: reusable datapath across VVC transform types and corresponding throughput/power context; R5: codec workload boundary.
+"I01 [8]
+Protection",R6,R1,R6: spread-spectrum watermark robustness and perceptual quality specify the protection assessment; R1: spectral embedding contract.
+"I02 [66]
+Protection",R6,R1,R6: local masking and wavelet subband embedding evaluated through robustness and image quality; R1: subband embedding context.
+"I03 [67]
+Protection","R1, R6",—,R1: exact finite-field trigonometric transforms in fragile watermarking; R6: tamper detection is the assessment objective.
+"I04 [64]
+Protection","R1, R6",—,R1: exact field block transforms and keyed permutation in image encryption; R6: protection must be assessed at the scheme boundary.
+"I05 [68]
+Protection",R6,"R3, R5","R5/R6: hardware implementation of transform-domain embedding, assessed with timing/resource and watermark robustness/quality; R3: DCT context."
+"I06 [71]
+Protection","R4, R6",R5,R4: Haar-DWT spread-spectrum video pipeline; R5: video frame-rate/power workload; R6: watermark robustness criterion.
+"I07 [70]
+Protection","R2, R4, R6",R5,"R2: fixed-point CORDIC-DCT; R4: parallel projection; R5: audio frame timing; R6: recovery, payload and robustness/quality criteria."
+"R01 [19]
+Arithmetic","R2, R4",R5,R2/R4: RNS channels reorganize modular arithmetic and expose parallel mapping; R5: exponentiation/ECC workload context.
+"R02 [20]
+Arithmetic","R2, R3",R4,R2/R3: Gaussian normal basis and digit-level two-dimensional systolic decomposition; R4: area/delay context.
+"R03 [22]
+Arithmetic",R7,R6,R7: CRC-based finite-field multiplier checks modify the datapath and introduce error-coverage/overhead considerations; R6: fault-detection criterion.
+"R04 [21]
+Arithmetic","R2, R4",R3,R2/R4: word-size modular residues and SIMD map modular operations to vector lanes; R3: Fourier/polynomial dependency context.
+"R05 [24]
+Arithmetic",R7,R6,R7: power/fault countermeasures change CRT-RSA exponentiation and recombination; R6: attack model and resistance criterion.
+"R06 [3]
+Arithmetic",—,"R1, R2, R3, R4","Survey of field representation, multiplication/inversion, architecture and area-time relationships."
+"R07 [39]
+Fourier/NTT",—,"R1, R5, R6","Survey contextualizes HE scheme families, computation boundaries, security and implementation cost; secondary evidence."
+"R08 [42]
+Fourier/NTT",R6,R5,R5/R6: key-agreement comparison at scheme/security-level scope; simulation and asymptotic costs are tied to candidate families and parameters.
+"R09 [14]
+Arithmetic",—,"R1, R2",Modular-arithmetic foundation defines rings and residue operations; conceptual basis for admissibility and representation.
+"R10 [26]
+Fourier/NTT",—,"R1, R5, R6","Reconciliation survey connects lattice protocol context, performance and security; secondary evidence."
+"R11 —
+Fourier/NTT",—,—,Foundational tutorial on FHE constructions and algebraic properties.
+"R12 —
+Arithmetic",—,—,Broad secondary background; the analytical matrix uses the selected operator-specific primary evidence for mechanism associations.
+"R13 [7]
+Fourier/NTT",—,"R1, R2, R5, R6","FHE engineering survey relates schemes, arithmetic, implementation costs and security; secondary synthesis."
+"R14 [6]
+Fourier/NTT",—,"R1, R3, R4, R5, R6","Lattice implementation survey relates scheme mathematics, computation and hardware/software trade-offs; secondary synthesis."
+"R15 [27]
+Fourier/NTT",—,"R1, R5, R6","Key-sharing survey provides scheme, cost and security context; secondary synthesis."
+"R16 —
+Arithmetic",—,—,Mathematical foundations of modular arithmetic and finite fields.
+"R17 [43]
+Complementary",R7,"R5, R6",R5: complete KEM operation scope on Cortex-M4; R7: constant-time implementation constrains access and computation. R6: specified assurance objective.
+"R18 [44]
+Complementary",—,"R1, R5, R6",R5: ROLLO implementation evaluated at scheme-level scope; R1/R6: historical candidate parameters and correctness/security context.
+"R19 [72]
+Complementary",R2,"R1, R5",R2/R5: constructive affine stream transformations change composition cost and scaling in multivariate computation; R1: finite-field functional context.
+"R20 [73]
+Complementary",R6,—,R6: linear diffusion and statistical leakage in white-box cryptography are evaluated at the enclosing construction.
+"Q01 [47]
+WHT","R3, R4",—,R3/R4: iterative WHT and Gray-code ordering map stages to parallel cores; resource/time trade-offs depend on reuse and signal size.
+"Q02 [51]
+Protection",R6,"R1, R5",R6: medical image encryption evaluated using image statistics; R1/R5: WHT forms one part of the enclosing encryption workload.
+"Q03 [49]
+WHT","R4, R5, R6",—,R4: CPU/GPU parallel Boolean-function analysis varies with workload size; R5/R6: computed nonlinearity/spectral properties and analysis latency concern the characterized function.
+"Q04 [65]
+Cosine","R1, R2, R5",R6,R1: application contract permits frequency-domain inference; R2/R5: reformulation reduces costly homomorphic operations and changes whole-inference time; R6: HE context and model accuracy.
+"Q05 [15]
+Arithmetic",—,"R1, R6","Cryptographic mathematical foundations, correctness and security definitions; conceptual context."
+"U01 [59]
+Cosine","R1, R2",R3,R1/R2: direct lifting gives integer-to-integer mapping and reconstruction with stated side information; R3: reuse of DCT/IDCT blocks.
+"U02 [48]
+WHT","R3, R4",—,"R3/R4: smaller WHT blocks reused with feedback, with area, power and critical-path trade-offs."
+"U03 [38]
+Fourier/NTT","R1, R2, R4, R7","R5, R6",R1: ML-KEM product over specified ring; R2/R4: residue tables and configurable butterflies alter arithmetic/storage costs; R5: complete product cost; R7: protection-specific implementation and experimental TVLA; R6: tested leakage criterion.
+"U04 [69]
+Protection",R6,"R3, R5",R5/R6: FWHT-based watermark hardware evaluated with timing and recovery at application boundary; R3: FWHT dependency context.

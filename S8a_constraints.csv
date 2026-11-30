@@ -1,0 +1,5 @@
+Parameter,Constraint / value,Interpretation
+Functional contract,Complete ML-KEM polynomial product; 1702 cycles in each reported design.,R1 and R5: same specified computation.
+Resources,LUT ≤ 600; FF ≤ 700; BRAM ≤ 20.,Evaluate each resource independently.
+Nominal time,"T ≤ 8 μs, with T = cycles / f_max in MHz.",Requires f_max ≥ 212.75 MHz.
+Assurance gate,"Reported first-order TVLA for NTT, INTT and base-case multiplication; ±4.5 threshold.","R6–R7: evidence criterion for initial selection; reported CW305 Artix-7 at 5 MHz, 1000 traces per tested operation."

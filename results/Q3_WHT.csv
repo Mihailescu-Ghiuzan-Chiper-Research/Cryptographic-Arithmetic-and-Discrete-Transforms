@@ -1,0 +1,9 @@
+id,citation
+Q01,"Reynoso-Godinez, R.; Rodriguez-Donate, C.; Lopez-Ramirez, M.; Garcia-Guevara, F. M. FPGA-based parallel process for Walsh–Hadamard transform. Electron. Lett. 2020, 56(20), 1039–1041."
+Q03,"Bikov, D.; Bouyukliev, I.; Dzhumalieva-Stoeva, M. BooLSPLG: A Library with Parallel Algorithms for Boolean Functions and S-Boxes for GPU. Mathematics 2023, 11, 1864."
+U02,"Mazumder, P.; Bhattacharyya, K.; Das, A.; Biswas, R. N.; Naskar, M. K. A Scalable Parallel Architecture for Fast Walsh Hadamard Transform. Circuits Syst. Signal Process. 2026."
+W01,"Carlet, C. (2021). Boolean Functions for Cryptography and Coding Theory. Cambridge University Press."
+W02,"Amira, A.; Bouridane, A.; Milligan, P.; Roula, M. A. (2001). An FPGA Implementation of Walsh-Hadamard Transforms for Signal Processing. ICASSP 2001, 1105-1108."
+W03,"Zhdanov, O. N.; Sokolov, A. V. (2019). Spectral and Nonlinear Properties of the Sum of Boolean Functions. Journal of Telecommunication, Electronic and Computer Engineering 11(2), 31-35."
+W04,"Mazumder, P. et al. (2022). Parallel Hardware Implementation of Walsh Hadamard Transform. Journal of Scientific and Industrial Research 81(7), 748-753."
+W05,"Tariq, O.; Dastagir, M. B. A.; Han, D. (2024). Compact Walsh-Hadamard Transform-Driven S-Box Design for ASIC Implementations. Electronics 13(16), 3148."

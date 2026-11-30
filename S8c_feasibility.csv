@@ -1,0 +1,6 @@
+Derived quantity,Calculation,Consequence
+Protected resource margins,600−571 = 29 LUT; 700−485 = 215 FF; 20−19 = 1 BRAM.,Meets all resource gates.
+Protected timing margin,236−1702/8 = 23.25 MHz; 8−1702/236 = 0.7881 μs.,Meets nominal time requirement.
+Tightened time requirement,1702/6 = 283.67 MHz.,6 μs requires a clock above the protected reported f_max.
+Protected feasibility region,BRAM budget ≥ 19; time budget ≥ 1702/236 = 7.2119 μs (approximately 7.21 μs).,"With fixed LUT/FF budgets and reported assurance evidence, the protected configuration satisfies the stated analytical selection criteria."
+Qualification boundary,Leakage experiment: 5 MHz; cost comparison: reported maximum post-route clock.,Qualification at intended combined operating conditions remains an evidence requirement.

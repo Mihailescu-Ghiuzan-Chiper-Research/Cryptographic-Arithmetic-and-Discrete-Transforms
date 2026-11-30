@@ -1,1 +1,44 @@
-# Cryptographic-Arithmetic-and-Discrete-Transforms
+# Efficient Building Blocks for Cryptography and Data Security
+
+Computational research artifacts for *Efficient Building Blocks for Cryptography and Data Security: A Comprehensive Review of Arithmetic Operators and Discrete Transforms*, by Eduard Mihăilescu, Mihai Ghiuzan and Doru-Florin Chiper.
+
+## Analytical scope
+
+The repository provides the bibliographic evidence register, source-level classifications, relation coding, numerical inputs, executable analysis and reference outputs supporting the review. The analytical corpus comprises 84 distinct records, including 82 technical or normative sources and two reporting guides. The manuscript cites 70 of these records and three additional review-design references. The coverage assessment of 26 additional publications constitutes a separate evidence set.
+
+The seven classification dimensions are mathematical (M), functional (F), algorithmic (A), numerical (N), architectural (H), performance (P) and security (S). Relation codes R1–R7 represent functional admissibility, cost redistribution, dependency conservation, resource-limited concurrency, cost composition, application-specific security and security-conditioned implementation. D denotes a source-documented mechanism or requirement; C denotes contextual evidence. The coding basis and scope of each record are specified in the data tables.
+
+## Reproduction
+
+Requirements: Python 3.9 or later; standard library only. Run the following commands from the repository root:
+
+```sh
+python reproduce.py
+python verify_search_snapshot.py
+python verify_coverage_assessment.py
+```
+
+`reproduce.py` reconstructs the SQLite corpus and relation tables in memory, checks the citation crosswalk, reproduces the relation counts and 13 quantitative comparisons, evaluates design scenarios A and C, and invokes `verify_transform_schedule.py` for scenario B. The search and coverage verification scripts reconcile the 49 observed result pages and verify the identity, selection and relation mappings of the 26 coverage publications. The scripts generate the reference outputs in `results/`. `SHA256SUMS.txt` records the SHA-256 digest of each supplied artifact; the original publications are identified by their persistent locators.
+
+## Data and file organization
+
+| File or group | Scientific content |
+| --- | --- |
+| `corpus.json`, `S1_bibliography.csv`, `S2_dimensions.csv` | Bibliographic identity, provenance, source basis and seven-dimensional classification. |
+| `methodology_references.json` | Three review-design references, separate from the analytical corpus. |
+| `S3a_search_themes.csv`–`S3f_coverage_assessment.csv` | Search themes, eligibility rules, corpus queries, executed search expressions, observed result pages and additional-publication assessments. |
+| `literature_search_observations.json`, `literature_search_snapshot.json` | Observed search records and reconciled bibliographic dispositions. |
+| `coverage_assessment.json`, `coverage_source_manifest.json`, `coverage_relation_summary.csv` | Publication-level coverage assessments, persistent identifiers, verification expressions and relation frequencies. |
+| `S4a_representative_mechanisms.csv`–`S4c_relation_distribution.csv` | Representative mechanisms, source-to-relation assignments and relation distribution. |
+| `S5_quantitative_inputs.csv`, `quantitative_inputs.json` | Published values, evaluation conditions, calculations and source references for comparisons C01–C13. |
+| `S6a_constraints.csv`–`S8c_feasibility.csv` | Analytical design scenarios A–C: constraints, alternatives, scheduling and feasibility. |
+| `S9a_PRISMA2020.csv`, `S9b_bibliographic_composition.csv`, `S9c_PRISMA_ScR.csv` | Reporting crosswalks and corpus composition. |
+| `results/` | Reproduced corpus queries, relation counts, numerical comparisons and scenario outputs. |
+
+Provenance identifiers I and II refer to antecedent bibliographic inventories. A suffix such as `I:11` identifies the entry within the corresponding inventory. Persistent publication identifiers in S1 and `results/Q6_source_locators.csv` provide direct access to the primary bibliographic records. The dated complementary search records describe relevance-ranked indexed publication pages, including the observed result batches, domain restrictions, and DOI/title reconciliation. These archived observations define the search evidence used for the coverage analysis; index coverage and ranking may change over time.
+
+## Analytical verification and interpretation
+
+The WHT–NTT analysis enumerates 256-point stage schedules and verifies bank assignment, index coverage and equality of conventional and reordered outputs on all 256 coordinate basis vectors for each transform. The computed issue-cycle bounds apply to the stated memory-service and arithmetic-capacity assumptions; physical pipeline and stage-transition latency are separate quantities.
+
+The numerical comparisons use the published configurations and inputs listed in S5. Source-reported measurements and values derived by the review are identified separately. Figures 3, 5 and 6 of the manuscript correspond to Tables S4(c), S5 (C06) and S7, respectively. The review design is described in Section 2.1 of the manuscript; the reporting crosswalks correspond to Supplementary File S1.

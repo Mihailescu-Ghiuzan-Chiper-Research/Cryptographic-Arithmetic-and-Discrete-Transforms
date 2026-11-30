@@ -1,0 +1,253 @@
+Record / type,Mathematical (M),Functional (F),Algorithmic (A),Numerical (N),Architectural (H),Performance (P),Security (S)
+"M01
+Reporting guidance
+[12]",—,Review reporting,PRISMA 2020,—,—,—,—
+"M02
+Reporting guidance
+[13]",—,Scoping-review reporting,PRISMA-ScR,—,—,—,—
+"S01
+Standard
+[4]",Polynomial ring modulo q,ML-KEM,NTT and polynomial products,Exact modular coefficients,Implementation-independent,—,Normative correctness and parameter sets
+"S02
+Standard
+[25]",Module-lattice ring arithmetic,ML-DSA,NTT and polynomial products,Exact modular coefficients,Implementation-independent,—,Normative correctness and parameter sets
+"A01
+Foundation
+[1]",Modular products,Public-key arithmetic,Montgomery REDC,Montgomery residues,—,Division-free algorithm,Exact modular result
+"A02
+Implementation
+[16]",Modular products,Cryptographic arithmetic,Operand scanning variants,Montgomery residues,CPU; operand and memory layout,Execution time and storage tradeoffs,—
+"A03
+Implementation
+[2]",Composite-field inversion,AES S-box,Field isomorphism; inversion simplification,GF(2^8) composite basis,ASIC logic,Gate-area comparison,Exact S-box mapping
+"A04
+Implementation
+[17]",Prime-field EC operations,ECDH,Curve-specific arithmetic,Prime-field residues,CPU,Processor cycle counts,Constant-time design orientation
+"A05
+Implementation
+[23]",Modular multiplication,Cryptographic arithmetic,RNS Montgomery; fault checks,Residue number system,Hardware datapath,Fault-check overhead,Fault detection
+"A06
+Implementation
+[18]",Prime-field ECC arithmetic,ECC,Optimized field kernels,256-bit prime fields,CPU,Software execution time,—
+"A07
+Implementation
+Supplementary reference",Binary field multiplication,Transferable crypto kernel,Multiplier design,GF(2^m),FPGA,Area and latency,—
+"N01
+Foundation
+[28]",Complex DFT,Transferable FFT kernel,Divide-and-conquer FFT,Complex coefficients,—,Arithmetic operation count,—
+"N02
+Implementation
+[29]",DFT and FFT,Transferable software kernel,Adaptive decomposition; planning,Floating-point coefficients,CPU; SIMD; memory locality,Runtime benchmarks,Numerical accuracy context
+"N03
+Implementation
+[40]",Modular polynomial arithmetic,FHE computation,Parallel RNS/NTT kernels,Modular residues,FPGA accelerator,Application latency; speedup,Functional encrypted computation
+"N04
+Implementation
+[41]",Modular vector arithmetic; NTT,FHE computation,Programmable vector operations,Modular residues,ASIC-oriented synthesis and simulation,Workload latency; bandwidth,Functional encrypted computation
+"N05
+Implementation
+[30]",NTT over modular ring,Kyber polynomial products,Modular butterflies,Exact modular coefficients,Artix-7; ping-pong memory,Cycles; LUT/FF/DSP,—
+"N06
+Implementation
+Supplementary reference",NTT and polynomial arithmetic,Dilithium signatures,Radix-4; unified modules,Exact modular coefficients,FPGA SoC; memory banks,Sign/verify timing and area,Pre-standard scheme correctness
+"N07
+Implementation
+[31]",NTT,Kyber,Split-radix decomposition,Exact modular coefficients,Compact hardware,Resources; cycles,—
+"N08
+Implementation
+[32]",NTT/INTT and pointwise products,CRYSTALS schemes,Unified arithmetic units,Exact modular coefficients,RISC-V SoC; unified memory,Kernel versus software speedup,—
+"N09
+Implementation
+Supplementary reference",NTT polynomial products,Kyber and Dilithium,Modular butterflies; DSP,Exact modular coefficients,FPGA,Latency and resources,—
+"N10
+Implementation
+Supplementary reference",NTT/INTT,Kyber,Parallel modular multiplication,Exact modular coefficients,Artix-7 FPGA,Transform latency,—
+"N11
+Implementation
+[33]",NTT,Homomorphic encryption,Configurable transform; twiddle reuse,RNS-dependent moduli,Hardware; conflict-free memory,Area and storage costs,—
+"N12
+Implementation
+Supplementary reference",NTT/INTT/PWM,Multiple PQC schemes,Parallel radix-2 butterflies,Scheme-dependent moduli,RISC-V SoC; reordering,Cycles by scheme and kernel,—
+"N13
+Implementation
+[34]",NTT,Kyber,Pipeline; resource sharing; reduction,Exact modular coefficients,FPGA; conflict-free dataflow,Resources; area-time,—
+"N14
+Implementation
+Supplementary reference",Polynomial arithmetic,ML-KEM,Unified polynomial operations,Exact modular coefficients,FPGA and ASIC (separate),Resources; frequency,Standard algorithm compatibility
+"N15
+Implementation
+[35]",NTT/INTT,ML-KEM,Parallel Montgomery products; source reports eight stages (FIPS 203 uses seven).,256-point modular NTT,Zynq FPGA; LUTRAM/BRAM,Cycles; LUT/FF/DSP/BRAM,—
+"N16
+Implementation
+[5]",Polynomial ring arithmetic,ML-KEM,NTT core; intermediate reuse,Exact modular coefficients,Chipyard RISC-V; Kintex-7,Kernel and system speedup,Standard algorithm compatibility
+"N17
+Implementation
+Supplementary reference",NTT,ML-KEM,Stage overlap; dependency handling,256-point modular NTT,Artix-7; FIFO; no BRAM,Latency; initiation interval,—
+"N18
+Implementation
+Supplementary reference",Modular reduction and NTT,ML-KEM on IoT cores,Custom arithmetic instructions,Packed coefficients,RISC-V; Artix-7,Memory traffic; cycle speedup,—
+"N19
+Implementation
+[37]",Polynomial multiplication,ML-KEM,Fused NTT/PWM/INTT,Exact modular coefficients,Artix-7; local intermediate reuse,Cycles; logical memory accesses,—
+"N20
+Implementation
+Supplementary reference",NTT and polynomial arithmetic,ML-KEM,Parallel access; shared arithmetic,Exact modular coefficients,Virtex-7 FPGA,KEM timing and LUT/DSP,Standard algorithm compatibility
+"N21
+Implementation
+[36]",NTT/INTT,ML-KEM,Dedicated coprocessor,Exact modular coefficients,RISC-V SoC; 180 nm,Kernel speedup; gate equivalents,—
+"W01
+Foundation
+[45]",Boolean functions; Walsh spectra,Boolean cryptographic analysis,Spectral characterization,Binary inputs; signed spectra,—,—,Nonlinearity and correlation properties
+"W02
+Implementation
+[46]",Walsh-Hadamard transform,Transferable DSP kernel,Systolic / distributed arithmetic,Signed additions/subtractions,FPGA,Resources and timing,—
+"W03
+Foundation
+Supplementary reference",Walsh spectra of Boolean sums,S-box and Boolean analysis,Spectral properties,Binary functions,—,—,Nonlinearity
+"W04
+Implementation
+Supplementary reference",WHT,Transferable transform kernel,Kronecker/parallel fast transform,Add/subtract datapath,FPGA-oriented,Hardware cost; timing,—
+"W05
+Implementation
+[50]",Walsh-based Boolean analysis,S-box design,Spectral design and compact logic,Binary S-box,65 nm ASIC evaluation,"Area, delay, power of S-box",Boolean nonlinearity; distinct from runtime WHT
+"D01
+Foundation
+[52]",Real DCT,Transferable DCT kernel,Fast factorization,Real coefficients,—,Operation count,—
+"D02
+Foundation
+[55]",Scaled DCT,Image compression; transferable,Fused quantization and scaling,Scaled coefficients,—,Multiplication count,—
+"D03
+Foundation
+[53]",8-point DCT,Transferable DCT kernel,Butterfly factorization,Real/scaled coefficients,—,Multiplications and additions,—
+"D04
+Foundation
+[54]",DCT and inverse DCT,Transferable transform kernel,Fast multidimensional algorithms,Real coefficients,—,Arithmetic complexity,—
+"D05
+Foundation
+[60]",Cosine transform over prime fields,Transferable exact transform,Algebraic transform construction,GF(p),—,—,Algebraic transform properties
+"D06
+Foundation
+[61]",Cosine number transform,Transferable exact transform,Recursive radix factorization,Finite-field coefficients,VLSI-oriented,Arithmetic operation reduction,—
+"D07
+Implementation
+[62]",Finite-field DCT,Symmetric convolution,Algebraic convolution,GF(127),VHDL hardware,Convolution timing,Exact finite-field convolution
+"D08
+Implementation
+[63]",Finite-field cosine transforms,Transferable exact transform,Constant multipliers; 4 transform types,GF(2^8),FPGA SoC; alternative architectures,"MHz, logic elements, registers",Exact field arithmetic
+"D09
+Implementation
+[56]",Approximate multidimensional DCT,Codec; transferable design,Multiplierless approximate transform,Inexact additions and coefficients,FPGA,LUT and PSNR tradeoff,—
+"D10
+Implementation
+[57]",Approximate DCT/IDCT,Codec; transferable design,Shift-add; pipeline,Integer approximation,FPGA; ASIC synthesis,Cycles and area,—
+"D11
+Implementation
+[58]",DCT-II/DCT-VIII/DST-VII,VVC coding; transferable,Shared datapath,Codec transform representation,Reconfigurable hardware,Power and throughput context,—
+"I01
+Application
+[8]",Spectral coefficients,Robust multimedia watermarking,Spread spectrum embedding,Spectral values,—,—,Robustness and perceptual tradeoffs
+"I02
+Application
+[66]",Discrete wavelet transform,Image watermarking,Subband embedding; local masking,Wavelet coefficients,Software algorithm,Image quality,Robustness tests
+"I03
+Application
+[67]",Finite-field cosine/Hartley,Fragile authentication watermark,Algebraic transform embedding,Exact field values,—,—,Fragile watermark tamper detection
+"I04
+Application
+[64]",Finite-field cosine transform,Image encryption,Block transform; keyed permutation,Finite-field data,—,—,Scheme-specific security evidence
+"I05
+Implementation
+[68]",DCT,Robust image watermarking,Midband embedding; Arnold transform,DCT coefficients,Artix-7 FPGA,Hardware timing/resource context,Robustness and image quality
+"I06
+Implementation
+[71]",Haar DWT,Blind video watermarking,Spread-spectrum pipeline,Wavelet coefficients,FPGA HW/SW pipeline; device descriptions conflict (Virtex-7 / Zybo Z7–20).,Frame rate; power; clock,Watermark robustness
+"I07
+Implementation
+[70]",DCT,Blind audio watermarking,CORDIC DCT; parallel projection,Fixed-point coefficients,Artix-7 FPGA,Frame timing; SNR; payload,Watermark extraction; robustness
+"R01
+Implementation
+[19]",Modular arithmetic; CRT/RNS,"RSA, ECC",Parallel modular algorithm mapping,Residue number system,Virtex-4 FPGA; scalable channels,Exponentiation and point-multiplication latency,—
+"R02
+Implementation
+[20]",GF(2^m) multiplication and exponentiation,ECC and field kernels,2D digit-level systolic decomposition,Gaussian normal basis,Systolic architecture; ASIC assessment,Area and delay,Exact field operation
+"R03
+Implementation
+[22]",Finite-field multiplication,PQC Luov case study,CRC-based error checks,Field-specific CRC polynomials,Xilinx FPGA; multiplier checks,Error coverage and overhead,Fault/error detection
+"R04
+Implementation
+[21]",Modular arithmetic; Fourier and polynomial products,Transferable cryptographic kernels,Vectorized modular algorithms,Machine-word modular residues,CPU SIMD; Mathemagix C++,Modular kernel benchmarks,—
+"R05
+Implementation
+[24]",CRT-RSA modular exponentiation,RSA signatures,Protected exponentiation and recombination,Modular integer residues,Algorithmic implementation,Countermeasure cost,Power and fault resistance
+"R06
+Technical survey
+[3]",Finite-field arithmetic,Public-key and pairing-based crypto,"Multiplication, inversion, exponentiation",Field bases and representations,Software/hardware design alternatives,Complexity and area-time tradeoffs,Exact field correctness
+"R07
+Contextual survey
+[39]",Homomorphic arithmetic,HE/FHE,"PHE, SWHE, FHE construction families",Scheme-dependent plaintext/ciphertext rings,Survey of implementations,Implementation cost context,Confidential computation assumptions
+"R08
+Contextual study
+[42]","Lattice, code and isogeny problems",PQC key agreements,Asymptotic and simulation comparison,Security-level-dependent parameters,Simulation,Scheme-level cost,Security-level comparison
+"R09
+Foundation
+[14]",Modular arithmetic in rings,"RSA, DH and related primitives",Modular arithmetic overview,Integer residues,—,—,Mathematical correctness and crypto role
+"R10
+Contextual survey
+[26]",LWE/RLWE arithmetic,Lattice key exchange,Reconciliation mechanism classification,Scheme-dependent rings and moduli,Survey and implementation comparison,Protocol-level performance,Reconciliation and security analysis
+"R11
+Foundation
+Supplementary reference",Homomorphic arithmetic,FHE,Homomorphic scheme construction,Scheme-dependent rings,—,—,Encrypted-computation properties
+"R12
+Contextual survey
+Supplementary reference",ECC field and point operations,Lightweight ECC,Implementation alternatives,Field and coordinate choices,Resource-constrained implementations,Cost and performance context,Security parameters
+"R13
+Technical survey
+[7]",FHE arithmetic,Encrypted computation,Engineering survey of FHE constructions,Scheme-dependent ciphertext representation,Implementation alternatives,Engineering cost context,Homomorphic security context
+"R14
+Technical survey
+[6]",Lattice-based polynomial arithmetic,PQC,Implementation survey of lattice primitives,Ring and coefficient choices,Software and hardware,Cross-study implementation metrics,Security constraints
+"R15
+Contextual survey
+[27]",Lattice arithmetic,Lattice key sharing,Comparison of key-sharing constructions,Scheme-dependent parameters,Implementation context,Scheme-level performance context,Security assumptions
+"R16
+Foundation
+Supplementary reference",Modular rings and finite fields,Arithmetic foundations,Algebraic definitions,"Integers, residues and field elements",—,—,Correctness and mathematical preconditions
+"R17
+Complementary implementation
+[43]",Binary-field and code arithmetic,Classic McEliece,Constant-time implementation,Code-based parameters,ARM Cortex-M4; flash storage,Cycles per KEM operation,Constant-time access; round-3 specification
+"R18
+Complementary implementation
+[44]",Rank-code arithmetic,ROLLO KEM,Hardware design of rank-code primitives,Finite-field data,FPGA,Scheme-level implementation evaluation,NIST PQC Round 2 candidate
+"R19
+Complementary implementation
+[72]",Affine maps; multivariate polynomials,Multivariate cryptography,Constructive affine stream transformations,Finite-field coefficients,Algorithm-level implementation,Scaling/cost of affine composition,—
+"R20
+Complementary security study
+[73]",Invertible binary matrices,White-box crypto,Linear diffusion analysis,Binary matrix entries,Table-based white-box context,—,Statistical leakage and diffusion properties
+"Q01
+Implementation
+[47]",WHT,Transferable transform kernel,Iterative parallel core; Gray-code ordering,16-bit signal in reported comparison,Cyclone II/IV FPGA,Cycles; logic/RAM use; frequency,—
+"Q02
+Application
+[51]",WHT,Medical image encryption,WHT integrated with lightweight encryption,Image data; Hadamard basis,Algorithm-level evaluation,Image statistics NPCR/UACI,Scheme-level security evidence
+"Q03
+Implementation
+[49]",Walsh spectra; Boolean functions,S-box characterization,Parallel algorithms in BooLSPLG,Binary/vectorial Boolean functions,CPU; CUDA GPU,CPU/GPU runtimes for cryptographic characteristics,Nonlinearity and related properties
+"Q04
+Application
+[65]",DCT; homomorphic computation,Private inference,Frequency-domain model reduces costly FHE operations,Frequency-domain image coefficients,96-thread compute context,Inference latency and accuracy,FHE application performance
+"Q05
+Foundation
+[15]","Modular, finite-field and lattice arithmetic",Symmetric and public-key primitives,Cryptographic construction and analysis,Algebraic representation,—,—,Security definitions and correctness
+"U01
+Foundation
+[59]",Reversible integer DCT,Transferable image transform,Direct lifting of DCT/IDCT,Integer-to-integer mapping; side information,Reuse of DCT blocks,Lossless-to-lossy coding evaluation,Exact reconstruction with stated side information
+"U02
+Implementation
+[48]",Fast WHT,Transferable transform kernel,Single-stage 4-point blocks reused via feedback,Add/subtract transform datapath,Artix-7 FPGA; 45 nm synthesis,"Area, power, path and reuse tradeoffs",—
+"U03
+Implementation
+[38]",RNS; NTT/INTT; polynomial multiplication,ML-KEM,Configurable butterfly; table-based RNS,"Residue channels; q=3329, n=256",Artix-7; BRAM tables,Cycles; post-route timing and area,Experimental TVLA under tested conditions
+"U04
+Implementation
+[69]",FWHT,Digital image watermarking,Embedding/extraction in transform domain,Gray-scale/binary watermark,Virtex-7 FPGA; MATLAB algorithm tests,Maximum clock; resource context,Watermark recovery

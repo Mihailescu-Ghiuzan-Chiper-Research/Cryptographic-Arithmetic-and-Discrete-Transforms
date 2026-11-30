@@ -1,0 +1,2106 @@
+[
+  {
+    "id": "M01",
+    "reference": 12,
+    "provenance": "Targeted literature search",
+    "citation": "Page et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 372, n71.",
+    "locator": "10.1136/bmj.n71",
+    "scope": "27-item reporting checklist, study-identification and flow-diagram requirements. Evidence scope: methodological guidance.",
+    "group": "Reporting",
+    "D": [],
+    "C": [],
+    "rationale": "Methodological reporting guidance; outside operator-level relational analysis.",
+    "dimensions": {
+      "M": "—",
+      "F": "Review reporting",
+      "A": "PRISMA 2020",
+      "N": "—",
+      "H": "—",
+      "P": "—",
+      "S": "—"
+    }
+  },
+  {
+    "id": "M02",
+    "reference": 13,
+    "provenance": "Targeted literature search",
+    "citation": "Tricco et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine 169, 467-473.",
+    "locator": "10.7326/m18-0850",
+    "scope": "22 items (20 essential, two optional) for scoping-review reporting. Evidence scope: Reporting guidance for scoping reviews.",
+    "group": "Reporting",
+    "D": [],
+    "C": [],
+    "rationale": "Scoping-review reporting guidance; outside operator-level relational analysis.",
+    "dimensions": {
+      "M": "—",
+      "F": "Scoping-review reporting",
+      "A": "PRISMA-ScR",
+      "N": "—",
+      "H": "—",
+      "P": "—",
+      "S": "—"
+    }
+  },
+  {
+    "id": "S01",
+    "reference": 4,
+    "provenance": "Targeted literature search",
+    "citation": "NIST (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203). NIST FIPS 203.",
+    "locator": "10.6028/nist.fips.203",
+    "scope": "Defines ML-KEM and its polynomial/NTT-based arithmetic context. Evidence scope: normative algorithmic requirements.",
+    "group": "Standard",
+    "D": [
+      "R1"
+    ],
+    "C": [
+      "R6"
+    ],
+    "rationale": "R1: ML-KEM fixes modular polynomial operations and transform-domain representation. R6: standard defines functional correctness criteria.",
+    "dimensions": {
+      "M": "Polynomial ring modulo q",
+      "F": "ML-KEM",
+      "A": "NTT and polynomial products",
+      "N": "Exact modular coefficients",
+      "H": "Implementation-independent",
+      "P": "—",
+      "S": "Normative correctness and parameter sets"
+    }
+  },
+  {
+    "id": "S02",
+    "reference": 25,
+    "provenance": "Targeted literature search",
+    "citation": "NIST (2024). Module-Lattice-Based Digital Signature Standard (FIPS 204). NIST FIPS 204.",
+    "locator": "10.6028/nist.fips.204",
+    "scope": "Defines ML-DSA, providing the standardized counterpart to pre-standardization Dilithium implementations. Evidence scope: Primary algorithmic standard; FIPS 204 parameter sets are distinct from earlier CRYSTALS-Dilithium versions.",
+    "group": "Standard",
+    "D": [
+      "R1"
+    ],
+    "C": [
+      "R6"
+    ],
+    "rationale": "R1: ML-DSA fixes module-lattice arithmetic and parameters. R6: standard defines functional correctness criteria.",
+    "dimensions": {
+      "M": "Module-lattice ring arithmetic",
+      "F": "ML-DSA",
+      "A": "NTT and polynomial products",
+      "N": "Exact modular coefficients",
+      "H": "Implementation-independent",
+      "P": "—",
+      "S": "Normative correctness and parameter sets"
+    }
+  },
+  {
+    "id": "A01",
+    "reference": 1,
+    "provenance": "Targeted literature search",
+    "citation": "Montgomery, P. L. (1985). Modular Multiplication Without Trial Division. Mathematics of Computation 44(170), 519-521.",
+    "locator": "10.1090/s0025-5718-1985-0777282-x",
+    "scope": "Residue representation and REDC modular reduction without division. Evidence scope: foundational modular arithmetic algorithm.",
+    "group": "Arithmetic",
+    "D": [
+      "R1",
+      "R2"
+    ],
+    "C": [],
+    "rationale": "R1/R2: Montgomery residues and REDC preserve the modular result while replacing trial division with radix-dependent arithmetic.",
+    "dimensions": {
+      "M": "Modular products",
+      "F": "Public-key arithmetic",
+      "A": "Montgomery REDC",
+      "N": "Montgomery residues",
+      "H": "—",
+      "P": "Division-free algorithm",
+      "S": "Exact modular result"
+    }
+  },
+  {
+    "id": "A02",
+    "reference": 16,
+    "provenance": "Targeted literature search",
+    "citation": "Koc, C. K.; Acar, T.; Kaliski, B. S. (1996). Analyzing and Comparing Montgomery Multiplication Algorithms. IEEE Micro 16(3), 26-33.",
+    "locator": "10.1109/40.502403",
+    "scope": "Operand-scanning variants and their processor-level space/time trade-offs. Evidence scope: C/assembly measurements on the processor classes evaluated in 1996.",
+    "group": "Arithmetic",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R2/R4: operand-scanning alternatives change intermediate storage and processing schedule; reported space/time trade-offs.",
+    "dimensions": {
+      "M": "Modular products",
+      "F": "Cryptographic arithmetic",
+      "A": "Operand scanning variants",
+      "N": "Montgomery residues",
+      "H": "CPU; operand and memory layout",
+      "P": "Execution time and storage tradeoffs",
+      "S": "—"
+    }
+  },
+  {
+    "id": "A03",
+    "reference": 2,
+    "provenance": "Targeted literature search",
+    "citation": "Canright, D. (2005). A Very Compact S-box for AES. CHES 2005, 441-455.",
+    "locator": "10.1007/11545262_32",
+    "scope": "Composite-field inversion and basis/isomorphism optimization for the AES S-box. Evidence scope: substitution-box gate area.",
+    "group": "Arithmetic",
+    "D": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "C": [],
+    "rationale": "R1/R2/R3: field isomorphism preserves the AES S-box mapping, simplifies inversion and determines the logic decomposition.",
+    "dimensions": {
+      "M": "Composite-field inversion",
+      "F": "AES S-box",
+      "A": "Field isomorphism; inversion simplification",
+      "N": "GF(2^8) composite basis",
+      "H": "ASIC logic",
+      "P": "Gate-area comparison",
+      "S": "Exact S-box mapping"
+    }
+  },
+  {
+    "id": "A04",
+    "reference": 17,
+    "provenance": "Targeted literature search",
+    "citation": "Bernstein, D. J. (2006). Curve25519: New Diffie-Hellman Speed Records. PKC 2006, 207-228.",
+    "locator": "10.1007/11745853_14",
+    "scope": "Prime-field arithmetic and constant-time-oriented software for elliptic-curve Diffie-Hellman. Evidence scope: processor-specific cycle measurements.",
+    "group": "Arithmetic",
+    "D": [
+      "R2"
+    ],
+    "C": [
+      "R6",
+      "R7"
+    ],
+    "rationale": "R2: prime-field arithmetic optimized for Curve25519. R7: constant-time design orientation. R6: timing-oriented assurance context.",
+    "dimensions": {
+      "M": "Prime-field EC operations",
+      "F": "ECDH",
+      "A": "Curve-specific arithmetic",
+      "N": "Prime-field residues",
+      "H": "CPU",
+      "P": "Processor cycle counts",
+      "S": "Constant-time design orientation"
+    }
+  },
+  {
+    "id": "A05",
+    "reference": 23,
+    "provenance": "Targeted literature search",
+    "citation": "Bajard, J.-C.; Eynard, J.; Gandino, F. (2013). Fault Detection in RNS Montgomery Modular Multiplication. 21st IEEE Symposium on Computer Arithmetic, 119-126.",
+    "locator": "10.1109/arith.2013.31",
+    "scope": "Residue-number-system Montgomery multiplication with fault detection. Evidence scope: fault-detection properties and area overhead of the proposed architecture.",
+    "group": "Arithmetic",
+    "D": [
+      "R2",
+      "R7"
+    ],
+    "C": [
+      "R6"
+    ],
+    "rationale": "R2: RNS Montgomery arithmetic restructures modular computation. R7: error checks add protection cost. R6: fault-detection criterion.",
+    "dimensions": {
+      "M": "Modular multiplication",
+      "F": "Cryptographic arithmetic",
+      "A": "RNS Montgomery; fault checks",
+      "N": "Residue number system",
+      "H": "Hardware datapath",
+      "P": "Fault-check overhead",
+      "S": "Fault detection"
+    }
+  },
+  {
+    "id": "A06",
+    "reference": 18,
+    "provenance": "Targeted literature search",
+    "citation": "Gueron, S.; Krasnov, V. (2015). Fast Prime Field Elliptic-Curve Cryptography with 256-Bit Primes. Journal of Cryptographic Engineering 5, 141-151.",
+    "locator": "10.1007/s13389-014-0090-x",
+    "scope": "Efficient software prime-field arithmetic and ECC implementation. Evidence scope: Processor- and representation-specific prime-field implementation evidence.",
+    "group": "Arithmetic",
+    "D": [
+      "R2"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R2: field-specific arithmetic kernels alter the cost of 256-bit prime-field computation. R5: ECC application context; the kernel and complete scheme are distinct evaluation scopes.",
+    "dimensions": {
+      "M": "Prime-field ECC arithmetic",
+      "F": "ECC",
+      "A": "Optimized field kernels",
+      "N": "256-bit prime fields",
+      "H": "CPU",
+      "P": "Software execution time",
+      "S": "—"
+    }
+  },
+  {
+    "id": "A07",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Pusuluri, V. B. et al. (2026). An Area-Efficient and Low-Latency GF(2^m) Multiplier for FPGA Applications. Integration, article 102769.",
+    "locator": "10.1016/j.vlsi.2026.102769",
+    "scope": "Binary extension-field multiplier design and hardware area/latency trade-offs. Evidence scope: Publisher abstract describing FPGA optimization; qualitative area/latency mechanisms.",
+    "group": "Arithmetic",
+    "D": [
+      "R2",
+      "R3"
+    ],
+    "C": [],
+    "rationale": "R2/R3: GF(2^m) multiplier organization targets area and latency through field-specific datapath design.",
+    "dimensions": {
+      "M": "Binary field multiplication",
+      "F": "Transferable crypto kernel",
+      "A": "Multiplier design",
+      "N": "GF(2^m)",
+      "H": "FPGA",
+      "P": "Area and latency",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N01",
+    "reference": 28,
+    "provenance": "Targeted literature search",
+    "citation": "Cooley, J. W.; Tukey, J. W. (1965). An Algorithm for the Machine Calculation of Complex Fourier Series. Mathematics of Computation 19, 297-301.",
+    "locator": "10.1090/s0025-5718-1965-0178586-1",
+    "scope": "FFT factorization as the foundational complexity-reduction pattern. Evidence scope: mathematical and algorithmic complexity.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R3: DFT factorization produces recursively reusable subcomputations; R1: complex-domain transform contract.",
+    "dimensions": {
+      "M": "Complex DFT",
+      "F": "Transferable FFT kernel",
+      "A": "Divide-and-conquer FFT",
+      "N": "Complex coefficients",
+      "H": "—",
+      "P": "Arithmetic operation count",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N02",
+    "reference": 29,
+    "provenance": "Targeted literature search",
+    "citation": "Frigo, M.; Johnson, S. G. (2005). The Design and Implementation of FFTW3. Proceedings of the IEEE 93(2), 216-231.",
+    "locator": "10.1109/jproc.2004.840301",
+    "scope": "Adaptive DFT/FFT software, plan selection, SIMD and memory-aware code generation. Evidence scope: complex-valued DFT implementation in general-purpose computing.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R3/R4: FFTW chooses decompositions and plans matched to SIMD and memory locality; R1: floating-point DFT context.",
+    "dimensions": {
+      "M": "DFT and FFT",
+      "F": "Transferable software kernel",
+      "A": "Adaptive decomposition; planning",
+      "N": "Floating-point coefficients",
+      "H": "CPU; SIMD; memory locality",
+      "P": "Runtime benchmarks",
+      "S": "Numerical accuracy context"
+    }
+  },
+  {
+    "id": "N03",
+    "reference": 40,
+    "provenance": "Targeted literature search",
+    "citation": "Riazi, M. S. et al. (2020). HEAX: An Architecture for Computing on Encrypted Data. ASPLOS 2020.",
+    "locator": "10.1145/3373376.3378523",
+    "scope": "Parallel, FPGA-based FHE arithmetic and NTT architecture. Evidence scope: Speedup is specific to the evaluated FHE parameters, FPGA configuration and comparator.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R2/R4: residue-domain arithmetic and parallel NTT acceleration. R5: FHE workload latency and speedup. R1: FHE arithmetic constraints.",
+    "dimensions": {
+      "M": "Modular polynomial arithmetic",
+      "F": "FHE computation",
+      "A": "Parallel RNS/NTT kernels",
+      "N": "Modular residues",
+      "H": "FPGA accelerator",
+      "P": "Application latency; speedup",
+      "S": "Functional encrypted computation"
+    }
+  },
+  {
+    "id": "N04",
+    "reference": 41,
+    "provenance": "Targeted literature search",
+    "citation": "Feldmann, A.; Samardzic, N.; et al. (2021). F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption. MICRO 2021.",
+    "locator": "10.1145/3466752.3480070",
+    "scope": "Programmable vector acceleration, modular arithmetic, NTT and explicitly managed data movement. Evidence scope: cycle-accurate simulation and RTL synthesis.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4"
+    ],
+    "C": [
+      "R2",
+      "R5"
+    ],
+    "rationale": "R4: programmable vector arithmetic and explicit data movement. R5: FHE program latency in evaluated simulation; R2: residue-domain arithmetic context.",
+    "dimensions": {
+      "M": "Modular vector arithmetic; NTT",
+      "F": "FHE computation",
+      "A": "Programmable vector operations",
+      "N": "Modular residues",
+      "H": "ASIC-oriented synthesis and simulation",
+      "P": "Workload latency; bandwidth",
+      "S": "Functional encrypted computation"
+    }
+  },
+  {
+    "id": "N05",
+    "reference": 30,
+    "provenance": "Targeted literature search",
+    "citation": "Zhang, C.; Liu, D.; Liu, X.; Zou, X.; Niu, G.; Liu, B.; Jiang, Q. (2021). Towards Efficient Hardware Implementation of NTT for Kyber on FPGAs. ISCAS 2021, pp. 1–5.",
+    "locator": "10.1109/iscas51556.2021.9401170",
+    "scope": "Fast modular multiplication and double-bandwidth ping-pong memory. Evidence scope: Artix-7 NTT kernel for pre-standard Kyber. Source: publication metadata and abstract.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [
+      "R3"
+    ],
+    "rationale": "R2: modular multiplier design; R4: ping-pong memory increases available operand supply; R3: butterfly context.",
+    "dimensions": {
+      "M": "NTT over modular ring",
+      "F": "Kyber polynomial products",
+      "A": "Modular butterflies",
+      "N": "Exact modular coefficients",
+      "H": "Artix-7; ping-pong memory",
+      "P": "Cycles; LUT/FF/DSP",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N06",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Wang, T.; Zhang, C.; Cao, P.; Gu, D. (2022). Efficient Implementation of Dilithium Signature Scheme on FPGA SoC Platform. IEEE Transactions on VLSI Systems 30(9), 1158-1171.",
+    "locator": "10.1109/tvlsi.2022.3179459",
+    "scope": "Radix-4 NTT, conflict-free memory mapping, modular multiplication, hash/sampling co-acceleration. Evidence scope: Xilinx Zynq-7000; CRYSTALS-Dilithium Round 3 parameters.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R3/R4: radix-4 decomposition and banked memory mapping; R5: signing and verification scope. R1: pre-standard Dilithium parameters.",
+    "dimensions": {
+      "M": "NTT and polynomial arithmetic",
+      "F": "Dilithium signatures",
+      "A": "Radix-4; unified modules",
+      "N": "Exact modular coefficients",
+      "H": "FPGA SoC; memory banks",
+      "P": "Sign/verify timing and area",
+      "S": "Pre-standard scheme correctness"
+    }
+  },
+  {
+    "id": "N07",
+    "reference": 31,
+    "provenance": "Targeted literature search",
+    "citation": "Guo, W.; Li, S. (2024). Split-Radix Based Compact Hardware Architecture for CRYSTALS-Kyber. IEEE Transactions on Computers 73, 97-108.",
+    "locator": "10.1109/tc.2023.3320040",
+    "scope": "Split-radix factorization and compact NTT-centric architecture. Evidence scope: CRYSTALS-Kyber hardware architecture; qualitative evidence of split-radix factorization.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R3: split-radix factorization leads to a compact NTT realization; R1: Kyber-specific functional domain.",
+    "dimensions": {
+      "M": "NTT",
+      "F": "Kyber",
+      "A": "Split-radix decomposition",
+      "N": "Exact modular coefficients",
+      "H": "Compact hardware",
+      "P": "Resources; cycles",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N08",
+    "reference": 32,
+    "provenance": "Targeted literature search",
+    "citation": "Di Matteo, S.; Sarno, I.; Saponara, S. (2024). CRYPHTOR: A Memory-Unified NTT-Based Hardware Accelerator for Post-Quantum CRYSTALS Algorithms. IEEE Access 12, 25501-25511.",
+    "locator": "10.1109/access.2024.3367109",
+    "scope": "Unified memory and ALUs for NTT/INTT, point-wise multiplication and modular arithmetic. Evidence scope: RISC-V 32-bit and 64-bit SoC contexts; compared to software on host processors.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4"
+    ],
+    "C": [
+      "R2",
+      "R5"
+    ],
+    "rationale": "R4: common ALUs and unified memory serve NTT/INTT and products; R5: host-specific kernel evaluation context; R2: modular arithmetic context.",
+    "dimensions": {
+      "M": "NTT/INTT and pointwise products",
+      "F": "CRYSTALS schemes",
+      "A": "Unified arithmetic units",
+      "N": "Exact modular coefficients",
+      "H": "RISC-V SoC; unified memory",
+      "P": "Kernel versus software speedup",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N09",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Nguyen, T.-H. et al. (2024). High-Speed NTT Accelerator for CRYSTAL-Kyber and CRYSTAL-Dilithium. IEEE Access 12, 34918-34930.",
+    "locator": "10.1109/access.2024.3371581",
+    "scope": "NTT polynomial multiplication with DSP-based modular butterfly and point-wise operations. Evidence scope: FPGA accelerator; resource and latency comparisons are specific to the modulus, transform length and device.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R2",
+      "R3"
+    ],
+    "C": [
+      "R4"
+    ],
+    "rationale": "R2/R3: DSP-based modular butterflies combine arithmetic and structural decomposition; R4: latency/resource evaluation context.",
+    "dimensions": {
+      "M": "NTT polynomial products",
+      "F": "Kyber and Dilithium",
+      "A": "Modular butterflies; DSP",
+      "N": "Exact modular coefficients",
+      "H": "FPGA",
+      "P": "Latency and resources",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N10",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Saoudi, M.; Kermiche, A.; Benhaddad, O. H.; Guetmi, N.; Allailou, B. (2024). Low Latency FPGA Implementation of NTT for Kyber. Microprocessors and Microsystems 107, 105059.",
+    "locator": "10.1016/j.micpro.2024.105059",
+    "scope": "Parallel multipliers and architecture targeting NTT/INTT latency. Evidence scope: Artix-7 transform latency.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4"
+    ],
+    "C": [
+      "R3"
+    ],
+    "rationale": "R4: parallel modular multiplication targets transform latency; R3: NTT/INTT dependency context.",
+    "dimensions": {
+      "M": "NTT/INTT",
+      "F": "Kyber",
+      "A": "Parallel modular multiplication",
+      "N": "Exact modular coefficients",
+      "H": "Artix-7 FPGA",
+      "P": "Transform latency",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N11",
+    "reference": 33,
+    "provenance": "Targeted literature search",
+    "citation": "Huang, J.; Kuo, C.; Liu, S.; Su, T. (2024). An Area-Efficient and Configurable Number Theoretic Transform Accelerator for Homomorphic Encryption. Electronics 13(17), 3382.",
+    "locator": "10.3390/electronics13173382",
+    "scope": "Conflict-free memory patterns, configurable NTT core and twiddle-factor storage reduction. Evidence scope: parameter-dependent RNS/HE core configurations.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [
+      "R2"
+    ],
+    "rationale": "R3/R4: configurable transform, twiddle reuse and conflict-free memory mapping; R2: RNS-dependent moduli.",
+    "dimensions": {
+      "M": "NTT",
+      "F": "Homomorphic encryption",
+      "A": "Configurable transform; twiddle reuse",
+      "N": "RNS-dependent moduli",
+      "H": "Hardware; conflict-free memory",
+      "P": "Area and storage costs",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N12",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Dam, D.-T.; Nguyen, T.-H.; Tran, T.-H.; Le, D.-H.; et al. (2024). High-Efficiency Multi-Standard Polynomial Multiplication Accelerator on RISC-V SoC for Post-Quantum Cryptography. IEEE Access 12, 195015-195031.",
+    "locator": "10.1109/access.2024.3520592",
+    "scope": "Four parallel radix-2 butterflies; configurable reordering, NTT/INTT/PWM for different PQC schemes. Evidence scope: SoC/FPGA; workloads differ across Kyber, Dilithium and FALCON.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R3/R4: configurable reordering and four parallel radix-2 butterflies. R1/R5: scheme-dependent transform parameters and distinct kernel scopes.",
+    "dimensions": {
+      "M": "NTT/INTT/PWM",
+      "F": "Multiple PQC schemes",
+      "A": "Parallel radix-2 butterflies",
+      "N": "Scheme-dependent moduli",
+      "H": "RISC-V SoC; reordering",
+      "P": "Cycles by scheme and kernel",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N13",
+    "reference": 34,
+    "provenance": "Targeted literature search",
+    "citation": "Waris, A.; Aziz, A.; Khan, B. M. (2025). Pipelined and Conflict-Free Number Theoretic Transform Accelerator for CRYSTALS-Kyber on FPGA. PLOS ONE 20(11), e0333301.",
+    "locator": "10.1371/journal.pone.0333301",
+    "scope": "Pipelining, single-path delay feedback, resource sharing, multiplierless reduction. Evidence scope: Artix-7 and Virtex-7 devices; comparisons relative to the reported baselines.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R2: multiplierless reduction; R3/R4: single-path delay feedback, pipeline and conflict-free dataflow; resource sharing affects area-time.",
+    "dimensions": {
+      "M": "NTT",
+      "F": "Kyber",
+      "A": "Pipeline; resource sharing; reduction",
+      "N": "Exact modular coefficients",
+      "H": "FPGA; conflict-free dataflow",
+      "P": "Resources; area-time",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N14",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Jung, H.; Truong, Q. D.; Lee, H. (2025). Highly-Efficient Hardware Architecture for ML-KEM PQC Standard. IEEE Open Journal of Circuits and Systems 6, 356-369.",
+    "locator": "10.1109/ojcas.2025.3591136",
+    "scope": "Unified polynomial arithmetic and memory management for ML-KEM; FPGA and ASIC evaluation. Evidence scope: Artix-7 FPGA; separate Synopsys 14 nm ASIC implementation.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R4: shared polynomial arithmetic and memory management; R5: architecture for the ML-KEM workload. R1: standard compatibility.",
+    "dimensions": {
+      "M": "Polynomial arithmetic",
+      "F": "ML-KEM",
+      "A": "Unified polynomial operations",
+      "N": "Exact modular coefficients",
+      "H": "FPGA and ASIC (separate)",
+      "P": "Resources; frequency",
+      "S": "Standard algorithm compatibility"
+    }
+  },
+  {
+    "id": "N15",
+    "reference": 35,
+    "provenance": "Targeted literature search",
+    "citation": "Gao, X.; Li, Y.; Li, T.; Li, X.; Wang, J. (2025). A High-Throughput, BRAM-Efficient NTT/INTT Accelerator for ML-KEM. Electronics 14(24), 4868.",
+    "locator": "10.3390/electronics14244868",
+    "scope": "Parallel Montgomery multipliers and hybrid LUTRAM/BRAM storage. Evidence scope: Zynq-7000 xc7z020clg400-1; reported eight-stage 256-point NTT. FIPS 203 Algorithm 9 specifies seven stages. Source: publisher results and architecture description.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [
+      "R3"
+    ],
+    "rationale": "R2: Montgomery arithmetic; R4: parallel products and hybrid LUTRAM/BRAM storage determine implementation costs; R3: butterfly context.",
+    "dimensions": {
+      "M": "NTT/INTT",
+      "F": "ML-KEM",
+      "A": "Parallel Montgomery products; source reports eight stages (FIPS 203 uses seven).",
+      "N": "256-point modular NTT",
+      "H": "Zynq FPGA; LUTRAM/BRAM",
+      "P": "Cycles; LUT/FF/DSP/BRAM",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N16",
+    "reference": 5,
+    "provenance": "Targeted literature search",
+    "citation": "Tsai, Y.-C.; Lin, Y.-H.; Hwang, W.-J. (2026). An Open Hardware ML-KEM Polynomial Ring Accelerator on Chipyard RISC-V SoC: System-Level Integration and Evaluation. Electronics 15(12), 2511.",
+    "locator": "10.3390/electronics15122511",
+    "scope": "Open-IP NTT datapath, scratchpad data reuse and MMIO SoC integration. Evidence scope: Kintex-7 kernel and system-level cycle counts (source Tables 5–6).",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4",
+      "R5"
+    ],
+    "C": [],
+    "rationale": "R4: scratchpad reuse and host transfers determine service cost. R5: separate kernel and full-system speedup.",
+    "dimensions": {
+      "M": "Polynomial ring arithmetic",
+      "F": "ML-KEM",
+      "A": "NTT core; intermediate reuse",
+      "N": "Exact modular coefficients",
+      "H": "Chipyard RISC-V; Kintex-7",
+      "P": "Kernel and system speedup",
+      "S": "Standard algorithm compatibility"
+    }
+  },
+  {
+    "id": "N17",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Various authors (2026). A Dependency-Aware BRAM-Free NTT Engine With Interstage Overlap for Low-Latency ML-KEM Acceleration. IEEE Transactions on VLSI Systems 34(9), 2846-2858.",
+    "locator": "10.1109/tvlsi.2026.3703196",
+    "scope": "Dependency-aware interstage overlap using FIFO registers, no BRAM. Evidence scope: Artix-7, ML-KEM 256-point transform; latency distinct from sustained initiation interval.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R3/R4: dependency-aware overlap and FIFO-based staging change latency and initiation interval.",
+    "dimensions": {
+      "M": "NTT",
+      "F": "ML-KEM",
+      "A": "Stage overlap; dependency handling",
+      "N": "256-point modular NTT",
+      "H": "Artix-7; FIFO; no BRAM",
+      "P": "Latency; initiation interval",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N18",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Abdullah, M.; Raza, A.; Ahmad, W.; et al. (2026). RV-KEM: A RISC-V ISE-Accelerator for ML-KEM on Lightweight IoT Cores. IEEE Embedded Systems Letters, early access.",
+    "locator": "10.1109/les.2026.3724700",
+    "scope": "Custom instructions for Montgomery/Barrett/NTT and paired 16-bit coefficient packing. Evidence scope: Ibex RISC-V, Artix-7 implementation; processor integration measured.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R2: packed coefficients and modular instructions; R4: reduced memory transactions; R5: processor-integrated acceleration scope.",
+    "dimensions": {
+      "M": "Modular reduction and NTT",
+      "F": "ML-KEM on IoT cores",
+      "A": "Custom arithmetic instructions",
+      "N": "Packed coefficients",
+      "H": "RISC-V; Artix-7",
+      "P": "Memory traffic; cycle speedup",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N19",
+    "reference": 37,
+    "provenance": "Targeted literature search",
+    "citation": "Wu, Y.; Zhang, N.; Chen, Q.; Liang, J.; Chen, Z.; Zhou, S.; Ruan, C. (2026). MANTA: A Memory-Access-Optimized Fused Polynomial Multiplication Architecture for ML-KEM on Resource-Constrained FPGAs. IEICE Electronics Express, advance online publication, 23.20260461.",
+    "locator": "10.1587/elex.23.20260461",
+    "scope": "Fused NTT/point-wise multiplication/INTT stage, local intermediate reuse. Evidence scope: Artix-7; publisher reports acceptance Oct 2026, online Nov 21 2026. Advance-publication abstract and bibliographic metadata.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "C": [],
+    "rationale": "R3/R4: fused NTT/product/INTT stages reuse intermediates and reduce logical accesses; R5: complete polynomial-product cost.",
+    "dimensions": {
+      "M": "Polynomial multiplication",
+      "F": "ML-KEM",
+      "A": "Fused NTT/PWM/INTT",
+      "N": "Exact modular coefficients",
+      "H": "Artix-7; local intermediate reuse",
+      "P": "Cycles; logical memory accesses",
+      "S": "—"
+    }
+  },
+  {
+    "id": "N20",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "(2026). A Balanced FPGA Implementation of ML-KEM: A Resource-Optimized Architecture with High-Throughput NTT and Unified Controller. ICCEA 2026.",
+    "locator": "10.1109/iccea69962.2026.11743548",
+    "scope": "Conflict-free four-parallel memory access and resource-shared modular arithmetic. Evidence scope: Virtex-7; complete ML-KEM KEM latency. Source: conference publication metadata and abstract.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R4: parallel memory access and shared arithmetic; R5: complete KEM timing. R1: ML-KEM context.",
+    "dimensions": {
+      "M": "NTT and polynomial arithmetic",
+      "F": "ML-KEM",
+      "A": "Parallel access; shared arithmetic",
+      "N": "Exact modular coefficients",
+      "H": "Virtex-7 FPGA",
+      "P": "KEM timing and LUT/DSP",
+      "S": "Standard algorithm compatibility"
+    }
+  },
+  {
+    "id": "N21",
+    "reference": 36,
+    "provenance": "Targeted literature search",
+    "citation": "Dam, D.-T.; Nguyen, K.-D.; Le, D.-H.; Pham, C.-K. (2026). Accelerating Post-Quantum Cryptography: A High-Efficiency NTT for ML-KEM on RISC-V. Electronics 15(1), 100.",
+    "locator": "10.3390/electronics15010100",
+    "scope": "NTT/INTT co-processor and physical RISC-V SoC realization. Evidence scope: 180 nm CMOS fabricated SoC with RoCC interface; different technology from FPGA.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R4"
+    ],
+    "C": [
+      "R3",
+      "R5"
+    ],
+    "rationale": "R4: dedicated coprocessor and host interface; R5: kernel speedup in RISC-V system context; R3: NTT/INTT dataflow context.",
+    "dimensions": {
+      "M": "NTT/INTT",
+      "F": "ML-KEM",
+      "A": "Dedicated coprocessor",
+      "N": "Exact modular coefficients",
+      "H": "RISC-V SoC; 180 nm",
+      "P": "Kernel speedup; gate equivalents",
+      "S": "—"
+    }
+  },
+  {
+    "id": "W01",
+    "reference": 45,
+    "provenance": "Targeted literature search",
+    "citation": "Carlet, C. (2021). Boolean Functions for Cryptography and Coding Theory. Cambridge University Press.",
+    "locator": "10.1017/9781108606806",
+    "scope": "Reference for Walsh spectra, Boolean nonlinearity and correlation immunity. Evidence scope: mathematical foundations.",
+    "group": "WHT",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R6: Walsh spectra characterize Boolean nonlinearity and correlation properties; R1: Boolean-function domain and analysis role.",
+    "dimensions": {
+      "M": "Boolean functions; Walsh spectra",
+      "F": "Boolean cryptographic analysis",
+      "A": "Spectral characterization",
+      "N": "Binary inputs; signed spectra",
+      "H": "—",
+      "P": "—",
+      "S": "Nonlinearity and correlation properties"
+    }
+  },
+  {
+    "id": "W02",
+    "reference": 46,
+    "provenance": "Targeted literature search",
+    "citation": "Amira, A.; Bouridane, A.; Milligan, P.; Roula, M. A. (2001). An FPGA Implementation of Walsh-Hadamard Transforms for Signal Processing. ICASSP 2001, 1105-1108.",
+    "locator": "10.1109/icassp.2001.941114",
+    "scope": "Systolic and distributed-arithmetic Walsh–Hadamard FPGA realizations. Evidence scope: Xilinx FPGA digital signal-processing architectures and transferable implementation mechanisms.",
+    "group": "WHT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R3/R4: systolic and distributed-arithmetic WHT realizations organize structured dependencies and compare resource/time cost.",
+    "dimensions": {
+      "M": "Walsh-Hadamard transform",
+      "F": "Transferable DSP kernel",
+      "A": "Systolic / distributed arithmetic",
+      "N": "Signed additions/subtractions",
+      "H": "FPGA",
+      "P": "Resources and timing",
+      "S": "—"
+    }
+  },
+  {
+    "id": "W03",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Zhdanov, O. N.; Sokolov, A. V. (2019). Spectral and Nonlinear Properties of the Sum of Boolean Functions. Journal of Telecommunication, Electronic and Computer Engineering 11(2), 31-35.",
+    "locator": "10.54554/jtec.2019.11.02.005",
+    "scope": "Walsh spectrum and nonlinearity of Boolean functions. Evidence scope: mathematical property analysis.",
+    "group": "WHT",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R6: spectral properties support nonlinearity analysis; R1: Boolean-function domain.",
+    "dimensions": {
+      "M": "Walsh spectra of Boolean sums",
+      "F": "S-box and Boolean analysis",
+      "A": "Spectral properties",
+      "N": "Binary functions",
+      "H": "—",
+      "P": "—",
+      "S": "Nonlinearity"
+    }
+  },
+  {
+    "id": "W04",
+    "reference": null,
+    "provenance": "Targeted literature search",
+    "citation": "Mazumder, P. et al. (2022). Parallel Hardware Implementation of Walsh Hadamard Transform. Journal of Scientific and Industrial Research 81(7), 748-753.",
+    "locator": "https://nopr.niscpr.res.in/handle/123456789/60056",
+    "scope": "Kronecker-product fast transform and parallel systolic hardware. Evidence scope: FPGA simulation and design; source description.",
+    "group": "WHT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R3/R4: Kronecker decomposition and parallel systolic realization of WHT; coded evidence is hardware cost/timing context.",
+    "dimensions": {
+      "M": "WHT",
+      "F": "Transferable transform kernel",
+      "A": "Kronecker/parallel fast transform",
+      "N": "Add/subtract datapath",
+      "H": "FPGA-oriented",
+      "P": "Hardware cost; timing",
+      "S": "—"
+    }
+  },
+  {
+    "id": "W05",
+    "reference": 50,
+    "provenance": "Targeted literature search",
+    "citation": "Tariq, O.; Dastagir, M. B. A.; Han, D. (2024). Compact Walsh-Hadamard Transform-Driven S-Box Design for ASIC Implementations. Electronics 13(16), 3148.",
+    "locator": "10.3390/electronics13163148",
+    "scope": "WHT-assisted S-box characterization and 65 nm ASIC optimization. Evidence scope: design-time characterization and evaluation of the substitution box.",
+    "group": "WHT",
+    "D": [
+      "R2",
+      "R5",
+      "R6"
+    ],
+    "C": [],
+    "rationale": "R2: compact S-box logic; R5/R6: WHT-assisted design-time characterization and runtime S-box cost are separate functional objects; nonlinearity concerns the S-box.",
+    "dimensions": {
+      "M": "Walsh-based Boolean analysis",
+      "F": "S-box design",
+      "A": "Spectral design and compact logic",
+      "N": "Binary S-box",
+      "H": "65 nm ASIC evaluation",
+      "P": "Area, delay, power of S-box",
+      "S": "Boolean nonlinearity; distinct from runtime WHT"
+    }
+  },
+  {
+    "id": "D01",
+    "reference": 52,
+    "provenance": "Targeted literature search",
+    "citation": "Chen, W.-H.; Smith, C.; Fralick, S. (1977). A Fast Computational Algorithm for the Discrete Cosine Transform. IEEE Transactions on Communications 25(9), 1004-1009.",
+    "locator": "10.1109/tcom.1977.1093941",
+    "scope": "Foundational DCT factorization and arithmetic-operation reduction. Evidence scope: algorithmic complexity and transferable factorization.",
+    "group": "Cosine",
+    "D": [
+      "R3"
+    ],
+    "C": [],
+    "rationale": "R3: fast cosine-transform factorization changes the arithmetic dependency structure and operation count.",
+    "dimensions": {
+      "M": "Real DCT",
+      "F": "Transferable DCT kernel",
+      "A": "Fast factorization",
+      "N": "Real coefficients",
+      "H": "—",
+      "P": "Operation count",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D02",
+    "reference": 55,
+    "provenance": "Targeted literature search",
+    "citation": "Arai, Y.; Agui, T.; Nakajima, M. (1988). A Fast DCT-SQ Scheme for Images. IEICE Transactions E71-E(11), 1095-1097.",
+    "locator": "https://globals.ieice.org/en_transactions/transactions/10.1587/e71-e_11_1095/_p",
+    "scope": "Scaled DCT fused with quantization. Evidence scope: five multiplications for the scaled DCT in its quantization context.",
+    "group": "Cosine",
+    "D": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "C": [],
+    "rationale": "R1: scaled DCT is admissible within the stated quantization contract; R2/R5: scaling work is absorbed by the adjacent quantization stage.",
+    "dimensions": {
+      "M": "Scaled DCT",
+      "F": "Image compression; transferable",
+      "A": "Fused quantization and scaling",
+      "N": "Scaled coefficients",
+      "H": "—",
+      "P": "Multiplication count",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D03",
+    "reference": 53,
+    "provenance": "Targeted literature search",
+    "citation": "Loeffler, C.; Ligtenberg, A.; Moschytz, G. S. (1989). Practical Fast 1-D DCT Algorithms with 11 Multiplications. ICASSP 1989, 988-991.",
+    "locator": "10.1109/icassp.1989.266596",
+    "scope": "Practical 8-point DCT butterfly factorization. Evidence scope: arithmetic complexity.",
+    "group": "Cosine",
+    "D": [
+      "R3"
+    ],
+    "C": [
+      "R2"
+    ],
+    "rationale": "R3: 8-point DCT butterfly factorization; R2: arithmetic-operation count.",
+    "dimensions": {
+      "M": "8-point DCT",
+      "F": "Transferable DCT kernel",
+      "A": "Butterfly factorization",
+      "N": "Real/scaled coefficients",
+      "H": "—",
+      "P": "Multiplications and additions",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D04",
+    "reference": 54,
+    "provenance": "Targeted literature search",
+    "citation": "Feig, E.; Winograd, S. (1992). Fast Algorithms for the Discrete Cosine Transform. IEEE Transactions on Signal Processing 40(9), 2174-2193.",
+    "locator": "10.1109/78.157218",
+    "scope": "Fast, scaled and multidimensional DCT/IDCT algorithms. Evidence scope: Software and hardware applicability is specific to the factorization and numerical representation.",
+    "group": "Cosine",
+    "D": [
+      "R3"
+    ],
+    "C": [
+      "R2"
+    ],
+    "rationale": "R3: multidimensional DCT and inverse-transform factorization; R2: arithmetic-count context.",
+    "dimensions": {
+      "M": "DCT and inverse DCT",
+      "F": "Transferable transform kernel",
+      "A": "Fast multidimensional algorithms",
+      "N": "Real coefficients",
+      "H": "—",
+      "P": "Arithmetic complexity",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D05",
+    "reference": 60,
+    "provenance": "Targeted literature search",
+    "citation": "Campello de Souza, M.M.; de Oliveira, H.M.; Campello de Souza, R.M.; Vasconcelos, M.M. (2004). The Discrete Cosine Transform over Prime Finite Fields. ICT 2004, LNCS 3124, 482–487.",
+    "locator": "10.1007/978-3-540-27824-5_65",
+    "scope": "Construction of finite-field cosine transform over GF(p), algebraic transform properties. Evidence scope: mathematical foundations. Source: proceedings contents and author-copy metadata.",
+    "group": "Cosine",
+    "D": [
+      "R1"
+    ],
+    "C": [],
+    "rationale": "R1: construction of the cosine transform over a prime finite field fixes the algebraic domain and admissible exact operation.",
+    "dimensions": {
+      "M": "Cosine transform over prime fields",
+      "F": "Transferable exact transform",
+      "A": "Algebraic transform construction",
+      "N": "GF(p)",
+      "H": "—",
+      "P": "—",
+      "S": "Algebraic transform properties"
+    }
+  },
+  {
+    "id": "D06",
+    "reference": 61,
+    "provenance": "Targeted literature search",
+    "citation": "Lima, J. B. (2015). Fast Algorithm for Computing Cosine Number Transform. Electronics Letters 51, 1570-1572.",
+    "locator": "10.1049/el.2015.0905",
+    "scope": "Recursive radix factorization of cosine-like number-theoretic transform. Evidence scope: algorithmic and VLSI-oriented design.",
+    "group": "Cosine",
+    "D": [
+      "R3"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R3: recursive radix factorization of a cosine number transform; R1: field-specific domain.",
+    "dimensions": {
+      "M": "Cosine number transform",
+      "F": "Transferable exact transform",
+      "A": "Recursive radix factorization",
+      "N": "Finite-field coefficients",
+      "H": "VLSI-oriented",
+      "P": "Arithmetic operation reduction",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D07",
+    "reference": 62,
+    "provenance": "Targeted literature search",
+    "citation": "Vilardy, J. M.; Barba, L.; Torres, C. O. (2019). Design and Implementation in VHDL Code of the Discrete Cosine Transform over Finite Fields for Symmetric Convolution Operation. Journal of Physics: Conference Series 1219, 012020.",
+    "locator": "10.1088/1742-6596/1219/1/012020",
+    "scope": "GF(127) finite-field DCT and symmetric convolution in VHDL. Evidence scope: Convolution implementation; cryptographic application is a prospective use discussed by the source.",
+    "group": "Cosine",
+    "D": [
+      "R1"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R1: exact finite-field transform for symmetric convolution; R5: convolution workload cost.",
+    "dimensions": {
+      "M": "Finite-field DCT",
+      "F": "Symmetric convolution",
+      "A": "Algebraic convolution",
+      "N": "GF(127)",
+      "H": "VHDL hardware",
+      "P": "Convolution timing",
+      "S": "Exact finite-field convolution"
+    }
+  },
+  {
+    "id": "D08",
+    "reference": 63,
+    "provenance": "Targeted literature search",
+    "citation": "Oliveira Neto, J. R. de; Coutinho, V. A. (2024). Hardware Architectures for Computing the Cosine Transforms over the Finite Field F_(2^8). Electronics Letters 60(22), e70097.",
+    "locator": "10.1049/ell2.70097",
+    "scope": "Four finite-field cosine-transform types, optimized constant multipliers and three hardware organizations. Evidence scope: FPGA SoC, 8-point transform; FF2CT-I configuration (source Tables 1–2).",
+    "group": "Cosine",
+    "D": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R1: exact GF(2^8) transform definition; R2/R3: constant field multipliers and decomposition; R4: alternative architectures trade logic, registers and frequency.",
+    "dimensions": {
+      "M": "Finite-field cosine transforms",
+      "F": "Transferable exact transform",
+      "A": "Constant multipliers; 4 transform types",
+      "N": "GF(2^8)",
+      "H": "FPGA SoC; alternative architectures",
+      "P": "MHz, logic elements, registers",
+      "S": "Exact field arithmetic"
+    }
+  },
+  {
+    "id": "D09",
+    "reference": 56,
+    "provenance": "Targeted literature search",
+    "citation": "Nanthakumar, P.; Wijenayake, C.; Edussooriya, C.U.S.; Madanayake, A.; Cintra, R.J. (2025). Area-Efficient FPGA Architectures for Multidimensional DCT Using Approximate Transforms and Computing. ISCAS 2025, pp. 1–5.",
+    "locator": "10.1109/iscas56072.2025.11043316",
+    "scope": "Approximate multiplierless DCT and inexact adders. Evidence scope: image/video coding hardware. Source: publisher abstract and university publication metadata.",
+    "group": "Cosine",
+    "D": [
+      "R1",
+      "R2"
+    ],
+    "C": [],
+    "rationale": "R1: image-compression distortion budget admits approximate arithmetic; R2: multiplierless approximate transform and inexact adders trade LUT use against PSNR.",
+    "dimensions": {
+      "M": "Approximate multidimensional DCT",
+      "F": "Codec; transferable design",
+      "A": "Multiplierless approximate transform",
+      "N": "Inexact additions and coefficients",
+      "H": "FPGA",
+      "P": "LUT and PSNR tradeoff",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D10",
+    "reference": 57,
+    "provenance": "Targeted literature search",
+    "citation": "Nguyen, H.; Le, P.; Tran, L. (2026). An Area-Efficient Multiplier-Less 8-Point Approximate DCT/IDCT Architecture. Integration, article 102846.",
+    "locator": "10.1016/j.vlsi.2026.102846",
+    "scope": "Shift/add transform approximation and pipelined 2D-DCT/IDCT. Evidence scope: compression accuracy and PSNR. Source: publisher abstract and metadata.",
+    "group": "Cosine",
+    "D": [
+      "R2",
+      "R3"
+    ],
+    "C": [
+      "R4"
+    ],
+    "rationale": "R2/R3: shift/add approximation and pipelined 2D-DCT/IDCT; R4: reported area/latency context.",
+    "dimensions": {
+      "M": "Approximate DCT/IDCT",
+      "F": "Codec; transferable design",
+      "A": "Shift-add; pipeline",
+      "N": "Integer approximation",
+      "H": "FPGA; ASIC synthesis",
+      "P": "Cycles and area",
+      "S": "—"
+    }
+  },
+  {
+    "id": "D11",
+    "reference": 58,
+    "provenance": "Targeted literature search",
+    "citation": "Palagani, M. B.; Nalluri, P. (2026). Power-Efficient Hardware Architecture for 2-D Multiple Transforms in VVC. Scientific Reports 16, 9908.",
+    "locator": "10.1038/s41598-026-40519-1",
+    "scope": "Reconfigurable DCT-II/DCT-VIII/DST-VII, shared datapath and power gating. Evidence scope: codec architecture; reported energy of 369.9 pJ/sample, also derived from source values. Source: publisher results and architecture description.",
+    "group": "Cosine",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R3/R4: reusable datapath across VVC transform types and corresponding throughput/power context; R5: codec workload boundary.",
+    "dimensions": {
+      "M": "DCT-II/DCT-VIII/DST-VII",
+      "F": "VVC coding; transferable",
+      "A": "Shared datapath",
+      "N": "Codec transform representation",
+      "H": "Reconfigurable hardware",
+      "P": "Power and throughput context",
+      "S": "—"
+    }
+  },
+  {
+    "id": "I01",
+    "reference": 8,
+    "provenance": "Targeted literature search",
+    "citation": "Cox, I. J.; Kilian, J.; Leighton, F. T.; Shamoon, T. (1997). Secure Spread Spectrum Watermarking for Multimedia. IEEE Transactions on Image Processing 6(12), 1673-1687.",
+    "locator": "10.1109/83.650120",
+    "scope": "Transform-domain spectral-coefficient watermarking. Evidence scope: robustness under specified attack and distortion conditions.",
+    "group": "Protection",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R6: spread-spectrum watermark robustness and perceptual quality specify the protection assessment; R1: spectral embedding contract.",
+    "dimensions": {
+      "M": "Spectral coefficients",
+      "F": "Robust multimedia watermarking",
+      "A": "Spread spectrum embedding",
+      "N": "Spectral values",
+      "H": "—",
+      "P": "—",
+      "S": "Robustness and perceptual tradeoffs"
+    }
+  },
+  {
+    "id": "I02",
+    "reference": 66,
+    "provenance": "Targeted literature search",
+    "citation": "Barni, M.; Bartolini, F.; Piva, A. (2001). Improved Wavelet-Based Watermarking through Pixel-Wise Masking. IEEE Transactions on Image Processing 10(5), 783-791.",
+    "locator": "10.1109/83.918570",
+    "scope": "Wavelet sub-band watermarking with pixel-wise perceptual masking. Evidence scope: algorithmic robustness and visual-quality evaluation.",
+    "group": "Protection",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R1"
+    ],
+    "rationale": "R6: local masking and wavelet subband embedding evaluated through robustness and image quality; R1: subband embedding context.",
+    "dimensions": {
+      "M": "Discrete wavelet transform",
+      "F": "Image watermarking",
+      "A": "Subband embedding; local masking",
+      "N": "Wavelet coefficients",
+      "H": "Software algorithm",
+      "P": "Image quality",
+      "S": "Robustness tests"
+    }
+  },
+  {
+    "id": "I03",
+    "reference": 67,
+    "provenance": "Targeted literature search",
+    "citation": "Cintra, R. J.; Dimitrov, V. S.; de Oliveira, H. M.; Campello de Souza, R. M. (2009). Fragile Watermarking Using Finite Field Trigonometrical Transforms. Signal Processing: Image Communication 24(7), 587-597.",
+    "locator": "10.1016/j.image.2009.04.003",
+    "scope": "Finite-field cosine and Hartley transforms for fragile authentication watermarking. Evidence scope: Fragile watermark detects tampering; robustness target differs from copyright robust watermarking.",
+    "group": "Protection",
+    "D": [
+      "R1",
+      "R6"
+    ],
+    "C": [],
+    "rationale": "R1: exact finite-field trigonometric transforms in fragile watermarking; R6: tamper detection is the assessment objective.",
+    "dimensions": {
+      "M": "Finite-field cosine/Hartley",
+      "F": "Fragile authentication watermark",
+      "A": "Algebraic transform embedding",
+      "N": "Exact field values",
+      "H": "—",
+      "P": "—",
+      "S": "Fragile watermark tamper detection"
+    }
+  },
+  {
+    "id": "I04",
+    "reference": 64,
+    "provenance": "Targeted literature search",
+    "citation": "Lima, J. B.; Lima, E. A. O.; Madeiro, F. (2013). Image Encryption Based on the Finite Field Cosine Transform. Signal Processing: Image Communication 28(10), 1537-1547.",
+    "locator": "10.1016/j.image.2013.05.008",
+    "scope": "Finite-field cosine transforms, block transformations and keyed permutation. Evidence scope: the proposed image-encryption construction.",
+    "group": "Protection",
+    "D": [
+      "R1",
+      "R6"
+    ],
+    "C": [],
+    "rationale": "R1: exact field block transforms and keyed permutation in image encryption; R6: protection must be assessed at the scheme boundary.",
+    "dimensions": {
+      "M": "Finite-field cosine transform",
+      "F": "Image encryption",
+      "A": "Block transform; keyed permutation",
+      "N": "Finite-field data",
+      "H": "—",
+      "P": "—",
+      "S": "Scheme-specific security evidence"
+    }
+  },
+  {
+    "id": "I05",
+    "reference": 68,
+    "provenance": "Targeted literature search",
+    "citation": "Patil, A. N.; Ingale, V. V.; Dalal, F. A.; Agarwal, V. (2024). Implementation of Robust and Secure Watermarking Algorithm on FPGA Using DCT. WSEAS Transactions on Signal Processing 20, 54-59.",
+    "locator": "10.37394/232014.2024.20.6",
+    "scope": "DCT midband embedding with FPGA realization and Arnold transform. Evidence scope: Artix-7 watermarking implementation; source-level architecture description.",
+    "group": "Protection",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R3",
+      "R5"
+    ],
+    "rationale": "R5/R6: hardware implementation of transform-domain embedding, assessed with timing/resource and watermark robustness/quality; R3: DCT context.",
+    "dimensions": {
+      "M": "DCT",
+      "F": "Robust image watermarking",
+      "A": "Midband embedding; Arnold transform",
+      "N": "DCT coefficients",
+      "H": "Artix-7 FPGA",
+      "P": "Hardware timing/resource context",
+      "S": "Robustness and image quality"
+    }
+  },
+  {
+    "id": "I06",
+    "reference": 71,
+    "provenance": "Targeted literature search",
+    "citation": "Aissaoui, N. E.; Azzaz, M. S.; Kaibou, R. (2026). FPGA Implementation of a Real-Time Spread Spectrum-Based Video Watermarking System Using Chaotic PRNG. Integration 109, 102735.",
+    "locator": "10.1016/j.vlsi.2026.102735",
+    "scope": "Haar DWT, blind video watermark extraction and FPGA/embedded pipeline. Evidence scope: video frame-rate, image quality and power. The abstract identifies Virtex-7; the performance section identifies Zybo Z7–20 (xc7z020clg400). System-level values characterize the reported video workload. Source: abstract and performance-section excerpt.",
+    "group": "Protection",
+    "D": [
+      "R4",
+      "R6"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R4: Haar-DWT spread-spectrum video pipeline; R5: video frame-rate/power workload; R6: watermark robustness criterion.",
+    "dimensions": {
+      "M": "Haar DWT",
+      "F": "Blind video watermarking",
+      "A": "Spread-spectrum pipeline",
+      "N": "Wavelet coefficients",
+      "H": "FPGA HW/SW pipeline; device descriptions conflict (Virtex-7 / Zybo Z7–20).",
+      "P": "Frame rate; power; clock",
+      "S": "Watermark robustness"
+    }
+  },
+  {
+    "id": "I07",
+    "reference": 70,
+    "provenance": "Targeted literature search",
+    "citation": "Merdaci, W.; Azzaz, M.S.; Kifouche, A.; Kaibou, R.; Bouhdjeur, A. (2026). Real-Time FPGA Implementation of a Blind Audio Watermarking Scheme Based on Discrete Cosine Transform and Improved Spread Spectrum. Integration 109, 102743.",
+    "locator": "10.1016/j.vlsi.2026.102743",
+    "scope": "Fixed-point CORDIC-DCT, parallel spread-spectrum projection and blind audio embedding/extraction. Evidence scope: Artix-7 XC7A100T, 44.1 kHz audio in 256-sample frames. Source: publisher abstract and publication metadata.",
+    "group": "Protection",
+    "D": [
+      "R2",
+      "R4",
+      "R6"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R2: fixed-point CORDIC-DCT; R4: parallel projection; R5: audio frame timing; R6: recovery, payload and robustness/quality criteria.",
+    "dimensions": {
+      "M": "DCT",
+      "F": "Blind audio watermarking",
+      "A": "CORDIC DCT; parallel projection",
+      "N": "Fixed-point coefficients",
+      "H": "Artix-7 FPGA",
+      "P": "Frame timing; SNR; payload",
+      "S": "Watermark extraction; robustness"
+    }
+  },
+  {
+    "id": "R01",
+    "reference": 19,
+    "provenance": "Prior research bibliography: I:11",
+    "citation": "Antão, S.; Sousa, L. An RNS-based architecture targeting hardware accelerators for modular arithmetic. ICASSP 2013, 2572–2576.",
+    "locator": "10.1109/icassp.2013.6638120",
+    "scope": "Source: institutional publication abstract and metadata.",
+    "group": "Arithmetic",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R2/R4: RNS channels reorganize modular arithmetic and expose parallel mapping; R5: exponentiation/ECC workload context.",
+    "dimensions": {
+      "M": "Modular arithmetic; CRT/RNS",
+      "F": "RSA, ECC",
+      "A": "Parallel modular algorithm mapping",
+      "N": "Residue number system",
+      "H": "Virtex-4 FPGA; scalable channels",
+      "P": "Exponentiation and point-multiplication latency",
+      "S": "—"
+    }
+  },
+  {
+    "id": "R02",
+    "reference": 20,
+    "provenance": "Prior research bibliography: I:17",
+    "citation": "Azarderakhsh, R.; Mozaffari-Kermani, M. High-Performance Two-Dimensional Finite Field Multiplication and Exponentiation for Cryptographic Applications. IEEE Trans. CAD Integr. Circuits Syst. 2015, 34, 1569–1576.",
+    "locator": "10.1109/tcad.2015.2424928",
+    "scope": "Source: author repository abstract and publication metadata.",
+    "group": "Arithmetic",
+    "D": [
+      "R2",
+      "R3"
+    ],
+    "C": [
+      "R4"
+    ],
+    "rationale": "R2/R3: Gaussian normal basis and digit-level two-dimensional systolic decomposition; R4: area/delay context.",
+    "dimensions": {
+      "M": "GF(2^m) multiplication and exponentiation",
+      "F": "ECC and field kernels",
+      "A": "2D digit-level systolic decomposition",
+      "N": "Gaussian normal basis",
+      "H": "Systolic architecture; ASIC assessment",
+      "P": "Area and delay",
+      "S": "Exact field operation"
+    }
+  },
+  {
+    "id": "R03",
+    "reference": 22,
+    "provenance": "Prior research bibliography: I:35; II:11",
+    "citation": "Canto, A.; Mozaffari-Kermani, M.; Azarderakhsh, R. Reliable CRC-Based Error Detection Constructions for Finite Field Multipliers With Applications in Cryptography. IEEE Trans. VLSI Syst. 2021, 29, 232–236.",
+    "locator": "10.1109/tvlsi.2020.3031170",
+    "scope": "Source: publisher abstract.",
+    "group": "Arithmetic",
+    "D": [
+      "R7"
+    ],
+    "C": [
+      "R6"
+    ],
+    "rationale": "R7: CRC-based finite-field multiplier checks modify the datapath and introduce error-coverage/overhead considerations; R6: fault-detection criterion.",
+    "dimensions": {
+      "M": "Finite-field multiplication",
+      "F": "PQC Luov case study",
+      "A": "CRC-based error checks",
+      "N": "Field-specific CRC polynomials",
+      "H": "Xilinx FPGA; multiplier checks",
+      "P": "Error coverage and overhead",
+      "S": "Fault/error detection"
+    }
+  },
+  {
+    "id": "R04",
+    "reference": 21,
+    "provenance": "Prior research bibliography: I:80",
+    "citation": "Van der Hoeven, J.; Lecerf, G.; Quintin, G. Modular SIMD Arithmetic in Mathemagix. ACM Trans. Math. Softw. 2016, 43(1), Article 5.",
+    "locator": "10.1145/2876503",
+    "scope": "Source: author preprint and institutional publication metadata; year of journal publication.",
+    "group": "Arithmetic",
+    "D": [
+      "R2",
+      "R4"
+    ],
+    "C": [
+      "R3"
+    ],
+    "rationale": "R2/R4: word-size modular residues and SIMD map modular operations to vector lanes; R3: Fourier/polynomial dependency context.",
+    "dimensions": {
+      "M": "Modular arithmetic; Fourier and polynomial products",
+      "F": "Transferable cryptographic kernels",
+      "A": "Vectorized modular algorithms",
+      "N": "Machine-word modular residues",
+      "H": "CPU SIMD; Mathemagix C++",
+      "P": "Modular kernel benchmarks",
+      "S": "—"
+    }
+  },
+  {
+    "id": "R05",
+    "reference": 24,
+    "provenance": "Prior research bibliography: I:94",
+    "citation": "Kim, S.; Kim, T.; Han, D.; Hong, S. An efficient CRT-RSA algorithm secure against power and fault attacks. J. Syst. Softw. 2011, 84, 1660–1669.",
+    "locator": "10.1016/j.jss.2011.04.026",
+    "scope": "Source: publisher abstract. Evidence scope: security properties of the proposed algorithms.",
+    "group": "Arithmetic",
+    "D": [
+      "R7"
+    ],
+    "C": [
+      "R6"
+    ],
+    "rationale": "R7: power/fault countermeasures change CRT-RSA exponentiation and recombination; R6: attack model and resistance criterion.",
+    "dimensions": {
+      "M": "CRT-RSA modular exponentiation",
+      "F": "RSA signatures",
+      "A": "Protected exponentiation and recombination",
+      "N": "Modular integer residues",
+      "H": "Algorithmic implementation",
+      "P": "Countermeasure cost",
+      "S": "Power and fault resistance"
+    }
+  },
+  {
+    "id": "R06",
+    "reference": 3,
+    "provenance": "Prior research bibliography: I:142",
+    "citation": "Savaş, E.; Koç, Ç. K. Finite Field Arithmetic for Cryptography. IEEE Circuits Syst. Mag. 2010, 10(2), 40–56.",
+    "locator": "10.1109/mcas.2010.936785",
+    "scope": "Source: author copy and bibliographic metadata. Evidence scope: survey of finite-field arithmetic.",
+    "group": "Arithmetic",
+    "D": [],
+    "C": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "rationale": "Survey of field representation, multiplication/inversion, architecture and area-time relationships.",
+    "dimensions": {
+      "M": "Finite-field arithmetic",
+      "F": "Public-key and pairing-based crypto",
+      "A": "Multiplication, inversion, exponentiation",
+      "N": "Field bases and representations",
+      "H": "Software/hardware design alternatives",
+      "P": "Complexity and area-time tradeoffs",
+      "S": "Exact field correctness"
+    }
+  },
+  {
+    "id": "R07",
+    "reference": 39,
+    "provenance": "Prior research bibliography: I:2",
+    "citation": "Acar, A.; Aksu, H.; Uluagac, A. S.; Conti, M. A Survey on Homomorphic Encryption Schemes: Theory and Implementation. ACM Comput. Surv. 2018, 51.",
+    "locator": "10.1145/3214303",
+    "scope": "Source: author preprint abstract and publication DOI.",
+    "group": "Fourier/NTT",
+    "D": [],
+    "C": [
+      "R1",
+      "R5",
+      "R6"
+    ],
+    "rationale": "Survey contextualizes HE scheme families, computation boundaries, security and implementation cost; secondary evidence.",
+    "dimensions": {
+      "M": "Homomorphic arithmetic",
+      "F": "HE/FHE",
+      "A": "PHE, SWHE, FHE construction families",
+      "N": "Scheme-dependent plaintext/ciphertext rings",
+      "H": "Survey of implementations",
+      "P": "Implementation cost context",
+      "S": "Confidential computation assumptions"
+    }
+  },
+  {
+    "id": "R08",
+    "reference": 42,
+    "provenance": "Prior research bibliography: I:28; II:5",
+    "citation": "Borges, F.; Reis, P. R.; Pereira, D. A Comparison of Security and Its Performance for Key Agreements in Post-Quantum Cryptography. IEEE Access 2020, 8, 142413–142422.",
+    "locator": "10.1109/access.2020.3013250",
+    "scope": "Source: published-paper copy and abstract; historical Round 2 comparison.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R5"
+    ],
+    "rationale": "R5/R6: key-agreement comparison at scheme/security-level scope; simulation and asymptotic costs are tied to candidate families and parameters.",
+    "dimensions": {
+      "M": "Lattice, code and isogeny problems",
+      "F": "PQC key agreements",
+      "A": "Asymptotic and simulation comparison",
+      "N": "Security-level-dependent parameters",
+      "H": "Simulation",
+      "P": "Scheme-level cost",
+      "S": "Security-level comparison"
+    }
+  },
+  {
+    "id": "R09",
+    "reference": 14,
+    "provenance": "Prior research bibliography: I:48; II:19",
+    "citation": "Contini, S.; Koç, Ç. K.; Walter, C. D. Modular Arithmetic. In Encyclopedia of Cryptography and Security; Springer, 2005; pp. 391–394.",
+    "locator": "10.1007/0-387-23483-7_259",
+    "scope": "Source: publisher bibliographic entry.",
+    "group": "Arithmetic",
+    "D": [],
+    "C": [
+      "R1",
+      "R2"
+    ],
+    "rationale": "Modular-arithmetic foundation defines rings and residue operations; conceptual basis for admissibility and representation.",
+    "dimensions": {
+      "M": "Modular arithmetic in rings",
+      "F": "RSA, DH and related primitives",
+      "A": "Modular arithmetic overview",
+      "N": "Integer residues",
+      "H": "—",
+      "P": "—",
+      "S": "Mathematical correctness and crypto role"
+    }
+  },
+  {
+    "id": "R10",
+    "reference": 26,
+    "provenance": "Prior research bibliography: I:50; II:20",
+    "citation": "Dabra, V.; Bala, A.; Kumari, S. Reconciliation based key exchange schemes using lattices: a review. Telecommun. Syst. 2021, 77, 413–434.",
+    "locator": "10.1007/s11235-021-00759-0",
+    "scope": "Source: bibliographic-index abstract. Evidence scope: protocol-level evidence.",
+    "group": "Fourier/NTT",
+    "D": [],
+    "C": [
+      "R1",
+      "R5",
+      "R6"
+    ],
+    "rationale": "Reconciliation survey connects lattice protocol context, performance and security; secondary evidence.",
+    "dimensions": {
+      "M": "LWE/RLWE arithmetic",
+      "F": "Lattice key exchange",
+      "A": "Reconciliation mechanism classification",
+      "N": "Scheme-dependent rings and moduli",
+      "H": "Survey and implementation comparison",
+      "P": "Protocol-level performance",
+      "S": "Reconciliation and security analysis"
+    }
+  },
+  {
+    "id": "R11",
+    "reference": null,
+    "provenance": "Prior research bibliography: I:75",
+    "citation": "Halevi, S. Homomorphic Encryption. In Tutorials on the Foundations of Cryptography; Lindell, Y., Ed.; Springer, 2017; pp. 219–276.",
+    "locator": "10.1007/978-3-319-57048-8_5",
+    "scope": "Foundational FHE tutorial covering construction and algebraic context. Source: publisher book contents and chapter abstract.",
+    "group": "Fourier/NTT",
+    "D": [],
+    "C": [],
+    "rationale": "Foundational tutorial on FHE constructions and algebraic properties.",
+    "dimensions": {
+      "M": "Homomorphic arithmetic",
+      "F": "FHE",
+      "A": "Homomorphic scheme construction",
+      "N": "Scheme-dependent rings",
+      "H": "—",
+      "P": "—",
+      "S": "Encrypted-computation properties"
+    }
+  },
+  {
+    "id": "R12",
+    "reference": null,
+    "provenance": "Prior research bibliography: I:99; II:42",
+    "citation": "Lara-Nino, C.A.; Díaz-Pérez, A.; Morales-Sandoval, M. Elliptic Curve Lightweight Cryptography: A Survey. IEEE Access 2018, 6, 72514–72550.",
+    "locator": "10.1109/access.2018.2881444",
+    "scope": "Survey of lightweight ECC, arithmetic, implementation strategies and attack models. Source: article abstract and author-accessible publication.",
+    "group": "Arithmetic",
+    "D": [],
+    "C": [],
+    "rationale": "Broad secondary background; the analytical matrix uses the selected operator-specific primary evidence for mechanism associations.",
+    "dimensions": {
+      "M": "ECC field and point operations",
+      "F": "Lightweight ECC",
+      "A": "Implementation alternatives",
+      "N": "Field and coordinate choices",
+      "H": "Resource-constrained implementations",
+      "P": "Cost and performance context",
+      "S": "Security parameters"
+    }
+  },
+  {
+    "id": "R13",
+    "reference": 7,
+    "provenance": "Prior research bibliography: I:113",
+    "citation": "Martins, P.; Sousa, L.; Mariano, A. A Survey on Fully Homomorphic Encryption: An Engineering Perspective. ACM Comput. Surv. 2017, 50(6), Article 83.",
+    "locator": "10.1145/3124441",
+    "scope": "Source: institutional publication record.",
+    "group": "Fourier/NTT",
+    "D": [],
+    "C": [
+      "R1",
+      "R2",
+      "R5",
+      "R6"
+    ],
+    "rationale": "FHE engineering survey relates schemes, arithmetic, implementation costs and security; secondary synthesis.",
+    "dimensions": {
+      "M": "FHE arithmetic",
+      "F": "Encrypted computation",
+      "A": "Engineering survey of FHE constructions",
+      "N": "Scheme-dependent ciphertext representation",
+      "H": "Implementation alternatives",
+      "P": "Engineering cost context",
+      "S": "Homomorphic security context"
+    }
+  },
+  {
+    "id": "R14",
+    "reference": 6,
+    "provenance": "Prior research bibliography: I:122; II:52",
+    "citation": "Nejatollahi, H.; Dutt, N.; Ray, S.; Regazzoni, F.; Banerjee, I.; Cammarota, R. Post-Quantum Lattice-Based Cryptography Implementations: A Survey. ACM Comput. Surv. 2019, 51(6), Article 129.",
+    "locator": "10.1145/3292548",
+    "scope": "Source: publisher metadata. Evidence scope: implementation survey.",
+    "group": "Fourier/NTT",
+    "D": [],
+    "C": [
+      "R1",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "rationale": "Lattice implementation survey relates scheme mathematics, computation and hardware/software trade-offs; secondary synthesis.",
+    "dimensions": {
+      "M": "Lattice-based polynomial arithmetic",
+      "F": "PQC",
+      "A": "Implementation survey of lattice primitives",
+      "N": "Ring and coefficient choices",
+      "H": "Software and hardware",
+      "P": "Cross-study implementation metrics",
+      "S": "Security constraints"
+    }
+  },
+  {
+    "id": "R15",
+    "reference": 27,
+    "provenance": "Prior research bibliography: I:132; II:56",
+    "citation": "Ravi, P.; Howe, J.; Chattopadhyay, A.; Bhasin, S. Lattice-Based Key Sharing Schemes: A Survey. ACM Comput. Surv. 2021, 54.",
+    "locator": "10.1145/3422178",
+    "scope": "Source: author preprint and publication DOI.",
+    "group": "Fourier/NTT",
+    "D": [],
+    "C": [
+      "R1",
+      "R5",
+      "R6"
+    ],
+    "rationale": "Key-sharing survey provides scheme, cost and security context; secondary synthesis.",
+    "dimensions": {
+      "M": "Lattice arithmetic",
+      "F": "Lattice key sharing",
+      "A": "Comparison of key-sharing constructions",
+      "N": "Scheme-dependent parameters",
+      "H": "Implementation context",
+      "P": "Scheme-level performance context",
+      "S": "Security assumptions"
+    }
+  },
+  {
+    "id": "R16",
+    "reference": null,
+    "provenance": "Prior research bibliography: I:156",
+    "citation": "Smart, N.P. Modular Arithmetic, Groups, Finite Fields and Probability. In Cryptography Made Simple; Springer, 2016; pp. 3–25.",
+    "locator": "10.1007/978-3-319-21936-3_1",
+    "scope": "Textbook chapter on modular arithmetic, finite fields and basic algorithms. Source: publisher table of contents and chapter material.",
+    "group": "Arithmetic",
+    "D": [],
+    "C": [],
+    "rationale": "Mathematical foundations of modular arithmetic and finite fields.",
+    "dimensions": {
+      "M": "Modular rings and finite fields",
+      "F": "Arithmetic foundations",
+      "A": "Algebraic definitions",
+      "N": "Integers, residues and field elements",
+      "H": "—",
+      "P": "—",
+      "S": "Correctness and mathematical preconditions"
+    }
+  },
+  {
+    "id": "R17",
+    "reference": 43,
+    "provenance": "Prior research bibliography: I:43; II:16",
+    "citation": "Chen, M.-S.; Chou, T. Classic McEliece on the ARM Cortex-M4. IACR Trans. Cryptogr. Hardw. Embed. Syst. 2021(3), 125–148.",
+    "locator": "10.46586/tches.v2021.i3.125-148",
+    "scope": "Source: institutional abstract and NIST presentation. Evidence scope: scheme-level timing.",
+    "group": "Complementary",
+    "D": [
+      "R7"
+    ],
+    "C": [
+      "R5",
+      "R6"
+    ],
+    "rationale": "R5: complete KEM operation scope on Cortex-M4; R7: constant-time implementation constrains access and computation. R6: specified assurance objective.",
+    "dimensions": {
+      "M": "Binary-field and code arithmetic",
+      "F": "Classic McEliece",
+      "A": "Constant-time implementation",
+      "N": "Code-based parameters",
+      "H": "ARM Cortex-M4; flash storage",
+      "P": "Cycles per KEM operation",
+      "S": "Constant-time access; round-3 specification"
+    }
+  },
+  {
+    "id": "R18",
+    "reference": 44,
+    "provenance": "Prior research bibliography: I:82; II:34",
+    "citation": "Hu, J.; Wang, W.; Gaj, K.; Wang, L.; Wang, H. Engineering Practical Rank-Code-Based Cryptographic Schemes on Embedded Hardware. A Case Study on ROLLO. IEEE Trans. Comput. 2023, 72(7), 2094–2110.",
+    "locator": "10.1109/tc.2022.3225080",
+    "scope": "Source: DBLP metadata and abstract. Evidence scope: complementary rank-code comparison.",
+    "group": "Complementary",
+    "D": [],
+    "C": [
+      "R1",
+      "R5",
+      "R6"
+    ],
+    "rationale": "R5: ROLLO implementation evaluated at scheme-level scope; R1/R6: historical candidate parameters and correctness/security context.",
+    "dimensions": {
+      "M": "Rank-code arithmetic",
+      "F": "ROLLO KEM",
+      "A": "Hardware design of rank-code primitives",
+      "N": "Finite-field data",
+      "H": "FPGA",
+      "P": "Scheme-level implementation evaluation",
+      "S": "NIST PQC Round 2 candidate"
+    }
+  },
+  {
+    "id": "R19",
+    "reference": 72,
+    "provenance": "Prior research bibliography: I:36; II:12",
+    "citation": "Carenzo, M.; Polak, M. Accelerating Multivariate Cryptography with Constructive Affine Stream Transformations. FedCSIS 2019, 221–225.",
+    "locator": "10.15439/2019f277",
+    "scope": "Source: proceedings publisher abstract. Evidence scope: complementary cryptographic technique.",
+    "group": "Complementary",
+    "D": [
+      "R2"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R2/R5: constructive affine stream transformations change composition cost and scaling in multivariate computation; R1: finite-field functional context.",
+    "dimensions": {
+      "M": "Affine maps; multivariate polynomials",
+      "F": "Multivariate cryptography",
+      "A": "Constructive affine stream transformations",
+      "N": "Finite-field coefficients",
+      "H": "Algorithm-level implementation",
+      "P": "Scaling/cost of affine composition",
+      "S": "—"
+    }
+  },
+  {
+    "id": "R20",
+    "reference": 73,
+    "provenance": "Prior research bibliography: I:100; II:43",
+    "citation": "Lee, S.; Jho, N.-S.; Kim, M. On the Linear Transformation in White-Box Cryptography. IEEE Access 2020, 8, 51684–51691.",
+    "locator": "10.1109/access.2020.2980594",
+    "scope": "Source: institutional author copy and abstract. Evidence scope: security properties of linear maps.",
+    "group": "Complementary",
+    "D": [
+      "R6"
+    ],
+    "C": [],
+    "rationale": "R6: linear diffusion and statistical leakage in white-box cryptography are evaluated at the enclosing construction.",
+    "dimensions": {
+      "M": "Invertible binary matrices",
+      "F": "White-box crypto",
+      "A": "Linear diffusion analysis",
+      "N": "Binary matrix entries",
+      "H": "Table-based white-box context",
+      "P": "—",
+      "S": "Statistical leakage and diffusion properties"
+    }
+  },
+  {
+    "id": "Q01",
+    "reference": 47,
+    "provenance": "Prior research citations (II), WHT comparison",
+    "citation": "Reynoso-Godinez, R.; Rodriguez-Donate, C.; Lopez-Ramirez, M.; Garcia-Guevara, F. M. FPGA-based parallel process for Walsh–Hadamard transform. Electron. Lett. 2020, 56(20), 1039–1041.",
+    "locator": "10.1049/el.2020.1773",
+    "scope": "Source: publisher full text, Table 2 and Results.",
+    "group": "WHT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R3/R4: iterative WHT and Gray-code ordering map stages to parallel cores; resource/time trade-offs depend on reuse and signal size.",
+    "dimensions": {
+      "M": "WHT",
+      "F": "Transferable transform kernel",
+      "A": "Iterative parallel core; Gray-code ordering",
+      "N": "16-bit signal in reported comparison",
+      "H": "Cyclone II/IV FPGA",
+      "P": "Cycles; logic/RAM use; frequency",
+      "S": "—"
+    }
+  },
+  {
+    "id": "Q02",
+    "reference": 51,
+    "provenance": "Prior research citations (II), WHT applications",
+    "citation": "Kasim, Ö. Secure medical image encryption with Walsh-Hadamard transform and lightweight cryptography algorithm. Med. Biol. Eng. Comput. 2022, 60, 1585–1594.",
+    "locator": "10.1007/s11517-022-02565-5",
+    "scope": "Source: PubMed abstract and publication metadata.",
+    "group": "Protection",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R1",
+      "R5"
+    ],
+    "rationale": "R6: medical image encryption evaluated using image statistics; R1/R5: WHT forms one part of the enclosing encryption workload.",
+    "dimensions": {
+      "M": "WHT",
+      "F": "Medical image encryption",
+      "A": "WHT integrated with lightweight encryption",
+      "N": "Image data; Hadamard basis",
+      "H": "Algorithm-level evaluation",
+      "P": "Image statistics NPCR/UACI",
+      "S": "Scheme-level security evidence"
+    }
+  },
+  {
+    "id": "Q03",
+    "reference": 49,
+    "provenance": "Prior research citations (II), BooLSPLG mention",
+    "citation": "Bikov, D.; Bouyukliev, I.; Dzhumalieva-Stoeva, M. BooLSPLG: A Library with Parallel Algorithms for Boolean Functions and S-Boxes for GPU. Mathematics 2023, 11, 1864.",
+    "locator": "10.3390/math11081864",
+    "scope": "Source: publisher article and CPU/GPU performance tables.",
+    "group": "WHT",
+    "D": [
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "C": [],
+    "rationale": "R4: CPU/GPU parallel Boolean-function analysis varies with workload size; R5/R6: computed nonlinearity/spectral properties and analysis latency concern the characterized function.",
+    "dimensions": {
+      "M": "Walsh spectra; Boolean functions",
+      "F": "S-box characterization",
+      "A": "Parallel algorithms in BooLSPLG",
+      "N": "Binary/vectorial Boolean functions",
+      "H": "CPU; CUDA GPU",
+      "P": "CPU/GPU runtimes for cryptographic characteristics",
+      "S": "Nonlinearity and related properties"
+    }
+  },
+  {
+    "id": "Q04",
+    "reference": 65,
+    "provenance": "Prior research citations (II), DCT-CryptoNets mention",
+    "citation": "Roy, A.; Roy, K. DCT-CryptoNets: Scaling Private Inference in the Frequency Domain. ICLR 2025.",
+    "locator": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html",
+    "scope": "Source: official conference abstract (2024 preprint). Evidence scope: end-to-end private inference; ImageNet inference times of 12.5 and 2.5 h.",
+    "group": "Cosine",
+    "D": [
+      "R1",
+      "R2",
+      "R5"
+    ],
+    "C": [
+      "R6"
+    ],
+    "rationale": "R1: application contract permits frequency-domain inference; R2/R5: reformulation reduces costly homomorphic operations and changes whole-inference time; R6: HE context and model accuracy.",
+    "dimensions": {
+      "M": "DCT; homomorphic computation",
+      "F": "Private inference",
+      "A": "Frequency-domain model reduces costly FHE operations",
+      "N": "Frequency-domain image coefficients",
+      "H": "96-thread compute context",
+      "P": "Inference latency and accuracy",
+      "S": "FHE application performance"
+    }
+  },
+  {
+    "id": "Q05",
+    "reference": 15,
+    "provenance": "Prior research citations (I), mathematical foundations",
+    "citation": "Boneh, D.; Shoup, V. A Graduate Course in Applied Cryptography. Version 0.6, 2023.",
+    "locator": "https://crypto.stanford.edu/~dabo/cryptobook/",
+    "scope": "Source: author-hosted book and table of contents.",
+    "group": "Arithmetic",
+    "D": [],
+    "C": [
+      "R1",
+      "R6"
+    ],
+    "rationale": "Cryptographic mathematical foundations, correctness and security definitions; conceptual context.",
+    "dimensions": {
+      "M": "Modular, finite-field and lattice arithmetic",
+      "F": "Symmetric and public-key primitives",
+      "A": "Cryptographic construction and analysis",
+      "N": "Algebraic representation",
+      "H": "—",
+      "P": "—",
+      "S": "Security definitions and correctness"
+    }
+  },
+  {
+    "id": "U01",
+    "reference": 59,
+    "provenance": "Focused search: reversible integer DCT",
+    "citation": "Suzuki, T.; Ikehara, M. Integer DCT based on direct-lifting of DCT-IDCT for lossless-to-lossy image coding. IEEE Trans. Image Process. 2010, 19, 2958–2965.",
+    "locator": "10.1109/tip.2010.2051867",
+    "scope": "Source: PubMed abstract. Evidence scope: foundational reversible-integer transform technique.",
+    "group": "Cosine",
+    "D": [
+      "R1",
+      "R2"
+    ],
+    "C": [
+      "R3"
+    ],
+    "rationale": "R1/R2: direct lifting gives integer-to-integer mapping and reconstruction with stated side information; R3: reuse of DCT/IDCT blocks.",
+    "dimensions": {
+      "M": "Reversible integer DCT",
+      "F": "Transferable image transform",
+      "A": "Direct lifting of DCT/IDCT",
+      "N": "Integer-to-integer mapping; side information",
+      "H": "Reuse of DCT blocks",
+      "P": "Lossless-to-lossy coding evaluation",
+      "S": "Exact reconstruction with stated side information"
+    }
+  },
+  {
+    "id": "U02",
+    "reference": 48,
+    "provenance": "Focused search: WHT architectures, 2026",
+    "citation": "Mazumder, P.; Bhattacharyya, K.; Das, A.; Biswas, R. N.; Naskar, M. K. A Scalable Parallel Architecture for Fast Walsh Hadamard Transform. Circuits Syst. Signal Process. 2026.",
+    "locator": "10.1007/s00034-026-03592-5",
+    "scope": "Source: publisher abstract (21 April 2026). Evidence scope: scalable transform architecture.",
+    "group": "WHT",
+    "D": [
+      "R3",
+      "R4"
+    ],
+    "C": [],
+    "rationale": "R3/R4: smaller WHT blocks reused with feedback, with area, power and critical-path trade-offs.",
+    "dimensions": {
+      "M": "Fast WHT",
+      "F": "Transferable transform kernel",
+      "A": "Single-stage 4-point blocks reused via feedback",
+      "N": "Add/subtract transform datapath",
+      "H": "Artix-7 FPGA; 45 nm synthesis",
+      "P": "Area, power, path and reuse tradeoffs",
+      "S": "—"
+    }
+  },
+  {
+    "id": "U03",
+    "reference": 38,
+    "provenance": "Focused search: RNS, NTT and security, 2026",
+    "citation": "Alhassani, A.; Benaissa, M. ML-KEM (CRYSTALS-Kyber) on FPGA Using the Residue Number System. Cryptography 2026, 10, 47.",
+    "locator": "10.3390/cryptography10040047",
+    "scope": "Source: publisher full text, Section 4 and Table 4. Evidence scope: post-route timing and experimental TVLA; leakage-test conditions in Section 4.2.",
+    "group": "Fourier/NTT",
+    "D": [
+      "R1",
+      "R2",
+      "R4",
+      "R7"
+    ],
+    "C": [
+      "R5",
+      "R6"
+    ],
+    "rationale": "R1: ML-KEM product over specified ring; R2/R4: residue tables and configurable butterflies alter arithmetic/storage costs; R5: complete product cost; R7: protection-specific implementation and experimental TVLA; R6: tested leakage criterion.",
+    "dimensions": {
+      "M": "RNS; NTT/INTT; polynomial multiplication",
+      "F": "ML-KEM",
+      "A": "Configurable butterfly; table-based RNS",
+      "N": "Residue channels; q=3329, n=256",
+      "H": "Artix-7; BRAM tables",
+      "P": "Cycles; post-route timing and area",
+      "S": "Experimental TVLA under tested conditions"
+    }
+  },
+  {
+    "id": "U04",
+    "reference": 69,
+    "provenance": "Focused search: WHT watermarking hardware",
+    "citation": "Ghosh, S.; Biswas, A.; Maity, S. P.; Rahaman, H. Design of a Low Complexity and Fast Hardware Architecture for Digital Image Watermarking in FWHT Domain on FPGA. ISED 2014, 68–72.",
+    "locator": "10.1109/ised.2014.22",
+    "scope": "Source: bibliographic record and author-posted abstract. Evidence scope: reported implementation frequency.",
+    "group": "Protection",
+    "D": [
+      "R6"
+    ],
+    "C": [
+      "R3",
+      "R5"
+    ],
+    "rationale": "R5/R6: FWHT-based watermark hardware evaluated with timing and recovery at application boundary; R3: FWHT dependency context.",
+    "dimensions": {
+      "M": "FWHT",
+      "F": "Digital image watermarking",
+      "A": "Embedding/extraction in transform domain",
+      "N": "Gray-scale/binary watermark",
+      "H": "Virtex-7 FPGA; MATLAB algorithm tests",
+      "P": "Maximum clock; resource context",
+      "S": "Watermark recovery"
+    }
+  }
+]

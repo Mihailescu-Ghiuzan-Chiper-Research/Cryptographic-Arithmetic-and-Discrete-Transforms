@@ -1,0 +1,83 @@
+{
+  "C01": {
+    "LE_reduction_at_max_percent": 83.72093023255813,
+    "LE_reduction_at_min_percent": 95.34883720930233,
+    "minimum_frequency_change_percent": 30.397612116298788
+  },
+  "C02": {
+    "combinational": [
+      -49.04153354632588,
+      -78.94736842105263,
+      -29.543477265442554
+    ],
+    "sequential": [
+      -44.56869009584664,
+      -51.809210526315795,
+      -15.96684829891477
+    ]
+  },
+  "C03": {
+    "LUT_reduction_percent": 20,
+    "MSE_ratio": 1.1481536214968828
+  },
+  "C04": {
+    "core_factor": 4.0,
+    "cyclone_II_frequency_change_percent": -21.985764090644977,
+    "cyclone_IV_frequency_change_percent": -20.899428510388297,
+    "cyclone_IV_resource_change_pp": 48
+  },
+  "C05": {
+    "pascal_ms": [
+      3.8699551569506725,
+      49.85849056603774,
+      1.0887150731194444
+    ],
+    "kepler_ms": [
+      6.019810267857143,
+      13.856843209229154,
+      0.9492083333333334
+    ]
+  },
+  "C06": {
+    "transfer_cycles": 4931,
+    "transfer_percent": 89.93251869414554,
+    "arithmetic_only_speedup_bound": 1.1119448387750963
+  },
+  "C07": {
+    "addition_cycle_reduction_percent": 38.75550386308881,
+    "matrix_speedup": 40.21771568095497,
+    "decapsulation_speedup": 2.1067786320916566
+  },
+  "C08": {
+    "cycle_ratio": 0.885,
+    "access_ratio": 0.735,
+    "speedup": 1.1299435028248588,
+    "accesses_per_cycle_ratio": 0.8305084745762712,
+    "accesses_per_cycle_change_percent": -16.94915254237288
+  },
+  "C09": {
+    "earlier_us": 4.976608187134503,
+    "protected_us": 7.211864406779661,
+    "time_ratio": 1.4491525423728813,
+    "BRAM_ratio": 2.533333333333333,
+    "LUT_change_percent": -3.220338983050852,
+    "FF_change_percent": -27.719821162444113
+  },
+  "C10": {
+    "speedup": 5.0,
+    "time_reduction_percent": 80.0
+  },
+  "C11": {
+    "energy_pJ_per_sample": 369.94551190134786
+  },
+  "C12": {
+    "frame_ms": 5.804988662131519,
+    "insertion_fraction_percent": 24.1171875,
+    "extraction_fraction_percent": 12.05859375,
+    "insertion_margin_ms": 4.404988662131519,
+    "extraction_margin_ms": 5.104988662131519
+  },
+  "C13": {
+    "energy_mJ_per_frame": 14.633333333333333
+  }
+}

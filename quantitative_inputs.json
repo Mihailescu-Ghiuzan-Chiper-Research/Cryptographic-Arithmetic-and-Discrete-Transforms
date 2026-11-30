@@ -1,0 +1,118 @@
+{
+  "C01": {
+    "general_LE": 43,
+    "fixed_LE_min": 2,
+    "fixed_LE_max": 7,
+    "general_MHz": 271.37,
+    "fixed_min_MHz": 353.86
+  },
+  "C02": {
+    "pipeline": [
+      626,
+      608,
+      218.39
+    ],
+    "combinational": [
+      319,
+      128,
+      153.87
+    ],
+    "sequential": [
+      347,
+      293,
+      183.52
+    ]
+  },
+  "C03": {
+    "LUT_reduction_percent": 20,
+    "PSNR_loss_dB": 0.6
+  },
+  "C04": {
+    "cores": [
+      4,
+      16
+    ],
+    "cyclone_II_MHz": [
+      137.68,
+      107.41
+    ],
+    "cyclone_IV_MHz": [
+      187.23,
+      148.1
+    ],
+    "cyclone_IV_resource_percent": [
+      17,
+      65
+    ]
+  },
+  "C05": {
+    "sizes": [
+      256,
+      1024,
+      2048
+    ],
+    "cpu_ms": [
+      0.863,
+      15.855,
+      68.343
+    ],
+    "pascal_ms": [
+      0.223,
+      0.318,
+      62.774
+    ],
+    "kepler_ms": [
+      0.14336,
+      1.1442,
+      72
+    ]
+  },
+  "C06": {
+    "total_cycles": 5483,
+    "load_cycles": 2967,
+    "store_cycles": 1964,
+    "arithmetic_cycles": 552
+  },
+  "C07": {
+    "matrix_software": 296485,
+    "matrix_pointwise": 12037,
+    "matrix_addition": 7372,
+    "decapsulation": [
+      1037658,
+      492533
+    ]
+  },
+  "C08": {
+    "cycle_reduction_percent": 11.5,
+    "access_reduction_percent": 26.5
+  },
+  "C09": {
+    "cycles": 1702,
+    "earlier_MHz": 342,
+    "protected_MHz": 236,
+    "earlier_BRAM": 7.5,
+    "protected_BRAM": 19,
+    "earlier_LUT": 590,
+    "protected_LUT": 571,
+    "earlier_FF": 671,
+    "protected_FF": 485
+  },
+  "C10": {
+    "baseline_h": 12.5,
+    "alternative_h": 2.5
+  },
+  "C11": {
+    "power_mW": 129,
+    "rate_Msamples_s": 348.7
+  },
+  "C12": {
+    "samples": 256,
+    "sampling_Hz": 44100,
+    "insert_ms": 1.4,
+    "extract_ms": 0.7
+  },
+  "C13": {
+    "power_W": 0.439,
+    "frames_s": 30
+  }
+}

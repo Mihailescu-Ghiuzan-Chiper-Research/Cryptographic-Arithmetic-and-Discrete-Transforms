@@ -1,0 +1,23 @@
+Item,Reporting element,Reporting in this review,Location / reporting basis
+1,Review identification,Review identification,Title: comprehensive technical review.
+2,Summary,Narrative abstract,"Abstract: aim, identification, charting, results and interpretation."
+3,Rationale,Reported,"Sections 1, 2.1 and 4.1: rationale and review design."
+4,Objectives,Reported,Section 1 (objectives and contributions; RQ1–RQ4).
+5,Protocol / registration,Design described,Sections 2.1–2.3; Table S3. Registration not documented.
+6,Eligibility,Described,Section 2.1; Table S3(b): scope and eligibility criteria.
+7,Information sources,Reported for literature routes,"Section 2.2; Tables S1 and S3(a,d–f): bibliographic provenance, dated indexed search, exact expressions, domain restrictions, result-page reconciliation and source assessment."
+8,Reproducible electronic search,Targeted search documented,"Table 1; Tables S3(a,d–f) and electronic register: exact indexed-search expressions, requested domains, retrieved result pages and source-level decisions. Persistent identifiers and titles link the analytical corpus to the original publications."
+9,Source selection,Reported for review design,"Section 2.2; Figure 1; Tables S3(b,e,f), S9(b): eligibility rules, analytical corpus composition and separate coverage assessment."
+10,Charting procedure,Extraction procedure described (partial),Section 2.3 and Tables S1–S5: classification and extraction.
+11,Charted variables,Reported,"Table 2, Tables S2 and S5; units, assumptions and relation codes in Section 2.3."
+12,Critical appraisal methods (optional),Outside design,Section 2.3: source type and comparability.
+13,Synthesis methods,Reported,"Sections 2.1, 2.3 and 3.3–3.6; Tables S4–S8."
+14,Selection counts / exclusions,Reported for review design,"Section 2.2; Figure 1; Tables S9(b), S3(e,f): bibliographic composition and observed retrieval dispositions."
+15,Source characteristics,Described,Table 3; Tables S1–S2 and S3(f): bibliographic/technical characteristics and complementary coverage evidence.
+16,Critical appraisal results (optional),Outside design,Source-specific evidential scope.
+17,Individual-source results,Described,"Sections 3.2–3.3 and 3.5; Tables S1–S2, S3(f), S5."
+18,Synthesis results,Reported,"Sections 3.3–3.6, Tables 5–11, Figures 2–6 and Tables S4–S8."
+19,Evidence summary,Reported,"Section 4.1 links relations, application conditions and research questions."
+20,Review limitations,Reported,"Section 4.2: evidence, selection and comparability."
+21,Interpretation,Reported,Sections 4–5; implications and research gaps.
+22,Funding,Author declaration,Manuscript: Funding.

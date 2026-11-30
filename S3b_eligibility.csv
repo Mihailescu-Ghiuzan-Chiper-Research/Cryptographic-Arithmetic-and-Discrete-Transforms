@@ -1,0 +1,10 @@
+Code,Criterion,Operational decision
+I1,Relevant mathematical operator,"Source derives, implements or quantitatively analyzes a modular/finite-field operator, polynomial arithmetic, NTT/FFT, WHT, DCT (including finite-field/integer variants), or applicable DWT."
+I2,Relevant domain or transferable implementation,"Direct cryptographic/data-security use, Boolean-function analysis, watermarking, or transferable hardware/software kernel whose relation is explicitly distinguished."
+I3,Traceable publication,"Journal, conference, scholarly monograph or authoritative standard with DOI or identifiable publisher/archive landing page."
+I4,Implementation evidence,"For comparative performance claims: platform, workload/baseline and at least one actual cost/performance measurement or precisely stated analytic bound."
+I5,Temporal scope,Foundational contributions have no lower publication-year limit. Implementation studies published in 2019–2026 receive priority; publication dates and persistent locators identify recent records.
+E1,Out of scope,"General cybersecurity surveys, security protocols without analyzed operator kernels, derivative technology descriptions without technical properties."
+E2,Noncomparable quantitative results,"Quantitative comparisons require the comparator, hardware configuration, parameters and measurement methodology."
+E3,Peripheral transform uses,Codec DCT and generic DSP WHT studies contribute transferable algorithmic and architectural techniques within their evaluated application conditions.
+E4,Unsupported provenance,"Evidence appraisal distinguishes published measurements, preliminary results and source descriptions according to their verification basis."

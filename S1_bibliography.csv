@@ -1,0 +1,169 @@
+ID / ref.,Literature source,Bibliographic record,Persistent locator,Evidence scope and source basis
+"M01
+[12]",Targeted literature search,"Page et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 372, n71.",10.1136/bmj.n71,"27-item reporting checklist, study-identification and flow-diagram requirements. Evidence scope: methodological guidance."
+"M02
+[13]",Targeted literature search,"Tricco et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine 169, 467-473.",10.7326/m18-0850,"22 items (20 essential, two optional) for scoping-review reporting. Evidence scope: Reporting guidance for scoping reviews."
+"S01
+[4]",Targeted literature search,NIST (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203). NIST FIPS 203.,10.6028/nist.fips.203,Defines ML-KEM and its polynomial/NTT-based arithmetic context. Evidence scope: normative algorithmic requirements.
+"S02
+[25]",Targeted literature search,NIST (2024). Module-Lattice-Based Digital Signature Standard (FIPS 204). NIST FIPS 204.,10.6028/nist.fips.204,"Defines ML-DSA, providing the standardized counterpart to pre-standardization Dilithium implementations. Evidence scope: Primary algorithmic standard; FIPS 204 parameter sets are distinct from earlier CRYSTALS-Dilithium versions."
+"A01
+[1]",Targeted literature search,"Montgomery, P. L. (1985). Modular Multiplication Without Trial Division. Mathematics of Computation 44(170), 519-521.",10.1090/s0025-5718-1985-0777282-x,Residue representation and REDC modular reduction without division. Evidence scope: foundational modular arithmetic algorithm.
+"A02
+[16]",Targeted literature search,"Koc, C. K.; Acar, T.; Kaliski, B. S. (1996). Analyzing and Comparing Montgomery Multiplication Algorithms. IEEE Micro 16(3), 26-33.",10.1109/40.502403,Operand-scanning variants and their processor-level space/time trade-offs. Evidence scope: C/assembly measurements on the processor classes evaluated in 1996.
+"A03
+[2]",Targeted literature search,"Canright, D. (2005). A Very Compact S-box for AES. CHES 2005, 441-455.",10.1007/11545262_32,Composite-field inversion and basis/isomorphism optimization for the AES S-box. Evidence scope: substitution-box gate area.
+"A04
+[17]",Targeted literature search,"Bernstein, D. J. (2006). Curve25519: New Diffie-Hellman Speed Records. PKC 2006, 207-228.",10.1007/11745853_14,Prime-field arithmetic and constant-time-oriented software for elliptic-curve Diffie-Hellman. Evidence scope: processor-specific cycle measurements.
+"A05
+[23]",Targeted literature search,"Bajard, J.-C.; Eynard, J.; Gandino, F. (2013). Fault Detection in RNS Montgomery Modular Multiplication. 21st IEEE Symposium on Computer Arithmetic, 119-126.",10.1109/arith.2013.31,Residue-number-system Montgomery multiplication with fault detection. Evidence scope: fault-detection properties and area overhead of the proposed architecture.
+"A06
+[18]",Targeted literature search,"Gueron, S.; Krasnov, V. (2015). Fast Prime Field Elliptic-Curve Cryptography with 256-Bit Primes. Journal of Cryptographic Engineering 5, 141-151.",10.1007/s13389-014-0090-x,"Efficient software prime-field arithmetic and ECC implementation. Evidence scope: Processor- and representation-specific prime-field implementation evidence."
+"A07
+—",Targeted literature search,"Pusuluri, V. B. et al. (2026). An Area-Efficient and Low-Latency GF(2^m) Multiplier for FPGA Applications. Integration, article 102769.",10.1016/j.vlsi.2026.102769,Binary extension-field multiplier design and hardware area/latency trade-offs. Evidence scope: Publisher abstract describing FPGA optimization; qualitative area/latency mechanisms.
+"N01
+[28]",Targeted literature search,"Cooley, J. W.; Tukey, J. W. (1965). An Algorithm for the Machine Calculation of Complex Fourier Series. Mathematics of Computation 19, 297-301.",10.1090/s0025-5718-1965-0178586-1,FFT factorization as the foundational complexity-reduction pattern. Evidence scope: mathematical and algorithmic complexity.
+"N02
+[29]",Targeted literature search,"Frigo, M.; Johnson, S. G. (2005). The Design and Implementation of FFTW3. Proceedings of the IEEE 93(2), 216-231.",10.1109/jproc.2004.840301,"Adaptive DFT/FFT software, plan selection, SIMD and memory-aware code generation. Evidence scope: complex-valued DFT implementation in general-purpose computing."
+"N03
+[40]",Targeted literature search,"Riazi, M. S. et al. (2020). HEAX: An Architecture for Computing on Encrypted Data. ASPLOS 2020.",10.1145/3373376.3378523,"Parallel, FPGA-based FHE arithmetic and NTT architecture. Evidence scope: Speedup is specific to the evaluated FHE parameters, FPGA configuration and comparator."
+"N04
+[41]",Targeted literature search,"Feldmann, A.; Samardzic, N.; et al. (2021). F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption. MICRO 2021.",10.1145/3466752.3480070,"Programmable vector acceleration, modular arithmetic, NTT and explicitly managed data movement. Evidence scope: cycle-accurate simulation and RTL synthesis."
+"N05
+[30]",Targeted literature search,"Zhang, C.; Liu, D.; Liu, X.; Zou, X.; Niu, G.; Liu, B.; Jiang, Q. (2021). Towards Efficient Hardware Implementation of NTT for Kyber on FPGAs. ISCAS 2021, pp. 1–5.",10.1109/iscas51556.2021.9401170,Fast modular multiplication and double-bandwidth ping-pong memory. Evidence scope: Artix-7 NTT kernel for pre-standard Kyber. Source: publication metadata and abstract.
+"N06
+—",Targeted literature search,"Wang, T.; Zhang, C.; Cao, P.; Gu, D. (2022). Efficient Implementation of Dilithium Signature Scheme on FPGA SoC Platform. IEEE Transactions on VLSI Systems 30(9), 1158-1171.",10.1109/tvlsi.2022.3179459,"Radix-4 NTT, conflict-free memory mapping, modular multiplication, hash/sampling co-acceleration. Evidence scope: Xilinx Zynq-7000; CRYSTALS-Dilithium Round 3 parameters."
+"N07
+[31]",Targeted literature search,"Guo, W.; Li, S. (2024). Split-Radix Based Compact Hardware Architecture for CRYSTALS-Kyber. IEEE Transactions on Computers 73, 97-108.",10.1109/tc.2023.3320040,Split-radix factorization and compact NTT-centric architecture. Evidence scope: CRYSTALS-Kyber hardware architecture; qualitative evidence of split-radix factorization.
+"N08
+[32]",Targeted literature search,"Di Matteo, S.; Sarno, I.; Saponara, S. (2024). CRYPHTOR: A Memory-Unified NTT-Based Hardware Accelerator for Post-Quantum CRYSTALS Algorithms. IEEE Access 12, 25501-25511.",10.1109/access.2024.3367109,"Unified memory and ALUs for NTT/INTT, point-wise multiplication and modular arithmetic. Evidence scope: RISC-V 32-bit and 64-bit SoC contexts; compared to software on host processors."
+"N09
+—",Targeted literature search,"Nguyen, T.-H. et al. (2024). High-Speed NTT Accelerator for CRYSTAL-Kyber and CRYSTAL-Dilithium. IEEE Access 12, 34918-34930.",10.1109/access.2024.3371581,"NTT polynomial multiplication with DSP-based modular butterfly and point-wise operations. Evidence scope: FPGA accelerator; resource and latency comparisons are specific to the modulus, transform length and device."
+"N10
+—",Targeted literature search,"Saoudi, M.; Kermiche, A.; Benhaddad, O. H.; Guetmi, N.; Allailou, B. (2024). Low Latency FPGA Implementation of NTT for Kyber. Microprocessors and Microsystems 107, 105059.",10.1016/j.micpro.2024.105059,Parallel multipliers and architecture targeting NTT/INTT latency. Evidence scope: Artix-7 transform latency.
+"N11
+[33]",Targeted literature search,"Huang, J.; Kuo, C.; Liu, S.; Su, T. (2024). An Area-Efficient and Configurable Number Theoretic Transform Accelerator for Homomorphic Encryption. Electronics 13(17), 3382.",10.3390/electronics13173382,"Conflict-free memory patterns, configurable NTT core and twiddle-factor storage reduction. Evidence scope: parameter-dependent RNS/HE core configurations."
+"N12
+—",Targeted literature search,"Dam, D.-T.; Nguyen, T.-H.; Tran, T.-H.; Le, D.-H.; et al. (2024). High-Efficiency Multi-Standard Polynomial Multiplication Accelerator on RISC-V SoC for Post-Quantum Cryptography. IEEE Access 12, 195015-195031.",10.1109/access.2024.3520592,"Four parallel radix-2 butterflies; configurable reordering, NTT/INTT/PWM for different PQC schemes. Evidence scope: SoC/FPGA; workloads differ across Kyber, Dilithium and FALCON."
+"N13
+[34]",Targeted literature search,"Waris, A.; Aziz, A.; Khan, B. M. (2025). Pipelined and Conflict-Free Number Theoretic Transform Accelerator for CRYSTALS-Kyber on FPGA. PLOS ONE 20(11), e0333301.",10.1371/journal.pone.0333301,"Pipelining, single-path delay feedback, resource sharing, multiplierless reduction. Evidence scope: Artix-7 and Virtex-7 devices; comparisons relative to the reported baselines."
+"N14
+—",Targeted literature search,"Jung, H.; Truong, Q. D.; Lee, H. (2025). Highly-Efficient Hardware Architecture for ML-KEM PQC Standard. IEEE Open Journal of Circuits and Systems 6, 356-369.",10.1109/ojcas.2025.3591136,Unified polynomial arithmetic and memory management for ML-KEM; FPGA and ASIC evaluation. Evidence scope: Artix-7 FPGA; separate Synopsys 14 nm ASIC implementation.
+"N15
+[35]",Targeted literature search,"Gao, X.; Li, Y.; Li, T.; Li, X.; Wang, J. (2025). A High-Throughput, BRAM-Efficient NTT/INTT Accelerator for ML-KEM. Electronics 14(24), 4868.",10.3390/electronics14244868,Parallel Montgomery multipliers and hybrid LUTRAM/BRAM storage. Evidence scope: Zynq-7000 xc7z020clg400-1; reported eight-stage 256-point NTT. FIPS 203 Algorithm 9 specifies seven stages. Source: publisher results and architecture description.
+"N16
+[5]",Targeted literature search,"Tsai, Y.-C.; Lin, Y.-H.; Hwang, W.-J. (2026). An Open Hardware ML-KEM Polynomial Ring Accelerator on Chipyard RISC-V SoC: System-Level Integration and Evaluation. Electronics 15(12), 2511.",10.3390/electronics15122511,"Open-IP NTT datapath, scratchpad data reuse and MMIO SoC integration. Evidence scope: Kintex-7 kernel and system-level cycle counts (source Tables 5–6)."
+"N17
+—",Targeted literature search,"Various authors (2026). A Dependency-Aware BRAM-Free NTT Engine With Interstage Overlap for Low-Latency ML-KEM Acceleration. IEEE Transactions on VLSI Systems 34(9), 2846-2858.",10.1109/tvlsi.2026.3703196,"Dependency-aware interstage overlap using FIFO registers, no BRAM. Evidence scope: Artix-7, ML-KEM 256-point transform; latency distinct from sustained initiation interval."
+"N18
+—",Targeted literature search,"Abdullah, M.; Raza, A.; Ahmad, W.; et al. (2026). RV-KEM: A RISC-V ISE-Accelerator for ML-KEM on Lightweight IoT Cores. IEEE Embedded Systems Letters, early access.",10.1109/les.2026.3724700,"Custom instructions for Montgomery/Barrett/NTT and paired 16-bit coefficient packing. Evidence scope: Ibex RISC-V, Artix-7 implementation; processor integration measured."
+"N19
+[37]",Targeted literature search,"Wu, Y.; Zhang, N.; Chen, Q.; Liang, J.; Chen, Z.; Zhou, S.; Ruan, C. (2026). MANTA: A Memory-Access-Optimized Fused Polynomial Multiplication Architecture for ML-KEM on Resource-Constrained FPGAs. IEICE Electronics Express, advance online publication, 23.20260461.",10.1587/elex.23.20260461,"Fused NTT/point-wise multiplication/INTT stage, local intermediate reuse. Evidence scope: Artix-7; publisher reports acceptance Oct 2026, online Nov 21 2026. Advance-publication abstract and bibliographic metadata."
+"N20
+—",Targeted literature search,(2026). A Balanced FPGA Implementation of ML-KEM: A Resource-Optimized Architecture with High-Throughput NTT and Unified Controller. ICCEA 2026.,10.1109/iccea69962.2026.11743548,Conflict-free four-parallel memory access and resource-shared modular arithmetic. Evidence scope: Virtex-7; complete ML-KEM KEM latency. Source: conference publication metadata and abstract.
+"N21
+[36]",Targeted literature search,"Dam, D.-T.; Nguyen, K.-D.; Le, D.-H.; Pham, C.-K. (2026). Accelerating Post-Quantum Cryptography: A High-Efficiency NTT for ML-KEM on RISC-V. Electronics 15(1), 100.",10.3390/electronics15010100,NTT/INTT co-processor and physical RISC-V SoC realization. Evidence scope: 180 nm CMOS fabricated SoC with RoCC interface; different technology from FPGA.
+"W01
+[45]",Targeted literature search,"Carlet, C. (2021). Boolean Functions for Cryptography and Coding Theory. Cambridge University Press.",10.1017/9781108606806,"Reference for Walsh spectra, Boolean nonlinearity and correlation immunity. Evidence scope: mathematical foundations."
+"W02
+[46]",Targeted literature search,"Amira, A.; Bouridane, A.; Milligan, P.; Roula, M. A. (2001). An FPGA Implementation of Walsh-Hadamard Transforms for Signal Processing. ICASSP 2001, 1105-1108.",10.1109/icassp.2001.941114,Systolic and distributed-arithmetic Walsh–Hadamard FPGA realizations. Evidence scope: Xilinx FPGA digital signal-processing architectures and transferable implementation mechanisms.
+"W03
+—",Targeted literature search,"Zhdanov, O. N.; Sokolov, A. V. (2019). Spectral and Nonlinear Properties of the Sum of Boolean Functions. Journal of Telecommunication, Electronic and Computer Engineering 11(2), 31-35.",10.54554/jtec.2019.11.02.005,Walsh spectrum and nonlinearity of Boolean functions. Evidence scope: mathematical property analysis.
+"W04
+—",Targeted literature search,"Mazumder, P. et al. (2022). Parallel Hardware Implementation of Walsh Hadamard Transform. Journal of Scientific and Industrial Research 81(7), 748-753.",https://nopr.niscpr.res.in/handle/123456789/60056,Kronecker-product fast transform and parallel systolic hardware. Evidence scope: FPGA simulation and design; source description.
+"W05
+[50]",Targeted literature search,"Tariq, O.; Dastagir, M. B. A.; Han, D. (2024). Compact Walsh-Hadamard Transform-Driven S-Box Design for ASIC Implementations. Electronics 13(16), 3148.",10.3390/electronics13163148,WHT-assisted S-box characterization and 65 nm ASIC optimization. Evidence scope: design-time characterization and evaluation of the substitution box.
+"D01
+[52]",Targeted literature search,"Chen, W.-H.; Smith, C.; Fralick, S. (1977). A Fast Computational Algorithm for the Discrete Cosine Transform. IEEE Transactions on Communications 25(9), 1004-1009.",10.1109/tcom.1977.1093941,Foundational DCT factorization and arithmetic-operation reduction. Evidence scope: algorithmic complexity and transferable factorization.
+"D02
+[55]",Targeted literature search,"Arai, Y.; Agui, T.; Nakajima, M. (1988). A Fast DCT-SQ Scheme for Images. IEICE Transactions E71-E(11), 1095-1097.",https://globals.ieice.org/en_transactions/transactions/10.1587/e71-e_11_1095/_p,Scaled DCT fused with quantization. Evidence scope: five multiplications for the scaled DCT in its quantization context.
+"D03
+[53]",Targeted literature search,"Loeffler, C.; Ligtenberg, A.; Moschytz, G. S. (1989). Practical Fast 1-D DCT Algorithms with 11 Multiplications. ICASSP 1989, 988-991.",10.1109/icassp.1989.266596,Practical 8-point DCT butterfly factorization. Evidence scope: arithmetic complexity.
+"D04
+[54]",Targeted literature search,"Feig, E.; Winograd, S. (1992). Fast Algorithms for the Discrete Cosine Transform. IEEE Transactions on Signal Processing 40(9), 2174-2193.",10.1109/78.157218,"Fast, scaled and multidimensional DCT/IDCT algorithms. Evidence scope: Software and hardware applicability is specific to the factorization and numerical representation."
+"D05
+[60]",Targeted literature search,"Campello de Souza, M.M.; de Oliveira, H.M.; Campello de Souza, R.M.; Vasconcelos, M.M. (2004). The Discrete Cosine Transform over Prime Finite Fields. ICT 2004, LNCS 3124, 482–487.",10.1007/978-3-540-27824-5_65,"Construction of finite-field cosine transform over GF(p), algebraic transform properties. Evidence scope: mathematical foundations. Source: proceedings contents and author-copy metadata."
+"D06
+[61]",Targeted literature search,"Lima, J. B. (2015). Fast Algorithm for Computing Cosine Number Transform. Electronics Letters 51, 1570-1572.",10.1049/el.2015.0905,Recursive radix factorization of cosine-like number-theoretic transform. Evidence scope: algorithmic and VLSI-oriented design.
+"D07
+[62]",Targeted literature search,"Vilardy, J. M.; Barba, L.; Torres, C. O. (2019). Design and Implementation in VHDL Code of the Discrete Cosine Transform over Finite Fields for Symmetric Convolution Operation. Journal of Physics: Conference Series 1219, 012020.",10.1088/1742-6596/1219/1/012020,GF(127) finite-field DCT and symmetric convolution in VHDL. Evidence scope: Convolution implementation; cryptographic application is a prospective use discussed by the source.
+"D08
+[63]",Targeted literature search,"Oliveira Neto, J. R. de; Coutinho, V. A. (2024). Hardware Architectures for Computing the Cosine Transforms over the Finite Field F_(2^8). Electronics Letters 60(22), e70097.",10.1049/ell2.70097,"Four finite-field cosine-transform types, optimized constant multipliers and three hardware organizations. Evidence scope: FPGA SoC, 8-point transform; FF2CT-I configuration (source Tables 1–2)."
+"D09
+[56]",Targeted literature search,"Nanthakumar, P.; Wijenayake, C.; Edussooriya, C.U.S.; Madanayake, A.; Cintra, R.J. (2025). Area-Efficient FPGA Architectures for Multidimensional DCT Using Approximate Transforms and Computing. ISCAS 2025, pp. 1–5.",10.1109/iscas56072.2025.11043316,Approximate multiplierless DCT and inexact adders. Evidence scope: image/video coding hardware. Source: publisher abstract and university publication metadata.
+"D10
+[57]",Targeted literature search,"Nguyen, H.; Le, P.; Tran, L. (2026). An Area-Efficient Multiplier-Less 8-Point Approximate DCT/IDCT Architecture. Integration, article 102846.",10.1016/j.vlsi.2026.102846,Shift/add transform approximation and pipelined 2D-DCT/IDCT. Evidence scope: compression accuracy and PSNR. Source: publisher abstract and metadata.
+"D11
+[58]",Targeted literature search,"Palagani, M. B.; Nalluri, P. (2026). Power-Efficient Hardware Architecture for 2-D Multiple Transforms in VVC. Scientific Reports 16, 9908.",10.1038/s41598-026-40519-1,"Reconfigurable DCT-II/DCT-VIII/DST-VII, shared datapath and power gating. Evidence scope: codec architecture; reported energy of 369.9 pJ/sample, also derived from source values. Source: publisher results and architecture description."
+"I01
+[8]",Targeted literature search,"Cox, I. J.; Kilian, J.; Leighton, F. T.; Shamoon, T. (1997). Secure Spread Spectrum Watermarking for Multimedia. IEEE Transactions on Image Processing 6(12), 1673-1687.",10.1109/83.650120,Transform-domain spectral-coefficient watermarking. Evidence scope: robustness under specified attack and distortion conditions.
+"I02
+[66]",Targeted literature search,"Barni, M.; Bartolini, F.; Piva, A. (2001). Improved Wavelet-Based Watermarking through Pixel-Wise Masking. IEEE Transactions on Image Processing 10(5), 783-791.",10.1109/83.918570,Wavelet sub-band watermarking with pixel-wise perceptual masking. Evidence scope: algorithmic robustness and visual-quality evaluation.
+"I03
+[67]",Targeted literature search,"Cintra, R. J.; Dimitrov, V. S.; de Oliveira, H. M.; Campello de Souza, R. M. (2009). Fragile Watermarking Using Finite Field Trigonometrical Transforms. Signal Processing: Image Communication 24(7), 587-597.",10.1016/j.image.2009.04.003,Finite-field cosine and Hartley transforms for fragile authentication watermarking. Evidence scope: Fragile watermark detects tampering; robustness target differs from copyright robust watermarking.
+"I04
+[64]",Targeted literature search,"Lima, J. B.; Lima, E. A. O.; Madeiro, F. (2013). Image Encryption Based on the Finite Field Cosine Transform. Signal Processing: Image Communication 28(10), 1537-1547.",10.1016/j.image.2013.05.008,"Finite-field cosine transforms, block transformations and keyed permutation. Evidence scope: the proposed image-encryption construction."
+"I05
+[68]",Targeted literature search,"Patil, A. N.; Ingale, V. V.; Dalal, F. A.; Agarwal, V. (2024). Implementation of Robust and Secure Watermarking Algorithm on FPGA Using DCT. WSEAS Transactions on Signal Processing 20, 54-59.",10.37394/232014.2024.20.6,DCT midband embedding with FPGA realization and Arnold transform. Evidence scope: Artix-7 watermarking implementation; source-level architecture description.
+"I06
+[71]",Targeted literature search,"Aissaoui, N. E.; Azzaz, M. S.; Kaibou, R. (2026). FPGA Implementation of a Real-Time Spread Spectrum-Based Video Watermarking System Using Chaotic PRNG. Integration 109, 102735.",10.1016/j.vlsi.2026.102735,"Haar DWT, blind video watermark extraction and FPGA/embedded pipeline. Evidence scope: video frame-rate, image quality and power. The abstract identifies Virtex-7; the performance section identifies Zybo Z7–20 (xc7z020clg400). System-level values characterize the reported video workload. Source: abstract and performance-section excerpt."
+"I07
+[70]",Targeted literature search,"Merdaci, W.; Azzaz, M.S.; Kifouche, A.; Kaibou, R.; Bouhdjeur, A. (2026). Real-Time FPGA Implementation of a Blind Audio Watermarking Scheme Based on Discrete Cosine Transform and Improved Spread Spectrum. Integration 109, 102743.",10.1016/j.vlsi.2026.102743,"Fixed-point CORDIC-DCT, parallel spread-spectrum projection and blind audio embedding/extraction. Evidence scope: Artix-7 XC7A100T, 44.1 kHz audio in 256-sample frames. Source: publisher abstract and publication metadata."
+"R01
+[19]",Prior research bibliography: I:11,"Antão, S.; Sousa, L. An RNS-based architecture targeting hardware accelerators for modular arithmetic. ICASSP 2013, 2572–2576.",10.1109/icassp.2013.6638120,Source: institutional publication abstract and metadata.
+"R02
+[20]",Prior research bibliography: I:17,"Azarderakhsh, R.; Mozaffari-Kermani, M. High-Performance Two-Dimensional Finite Field Multiplication and Exponentiation for Cryptographic Applications. IEEE Trans. CAD Integr. Circuits Syst. 2015, 34, 1569–1576.",10.1109/tcad.2015.2424928,Source: author repository abstract and publication metadata.
+"R03
+[22]",Prior research bibliography: I:35; II:11,"Canto, A.; Mozaffari-Kermani, M.; Azarderakhsh, R. Reliable CRC-Based Error Detection Constructions for Finite Field Multipliers With Applications in Cryptography. IEEE Trans. VLSI Syst. 2021, 29, 232–236.",10.1109/tvlsi.2020.3031170,Source: publisher abstract.
+"R04
+[21]",Prior research bibliography: I:80,"Van der Hoeven, J.; Lecerf, G.; Quintin, G. Modular SIMD Arithmetic in Mathemagix. ACM Trans. Math. Softw. 2016, 43(1), Article 5.",10.1145/2876503,Source: author preprint and institutional publication metadata; year of journal publication.
+"R05
+[24]",Prior research bibliography: I:94,"Kim, S.; Kim, T.; Han, D.; Hong, S. An efficient CRT-RSA algorithm secure against power and fault attacks. J. Syst. Softw. 2011, 84, 1660–1669.",10.1016/j.jss.2011.04.026,Source: publisher abstract. Evidence scope: security properties of the proposed algorithms.
+"R06
+[3]",Prior research bibliography: I:142,"Savaş, E.; Koç, Ç. K. Finite Field Arithmetic for Cryptography. IEEE Circuits Syst. Mag. 2010, 10(2), 40–56.",10.1109/mcas.2010.936785,Source: author copy and bibliographic metadata. Evidence scope: survey of finite-field arithmetic.
+"R07
+[39]",Prior research bibliography: I:2,"Acar, A.; Aksu, H.; Uluagac, A. S.; Conti, M. A Survey on Homomorphic Encryption Schemes: Theory and Implementation. ACM Comput. Surv. 2018, 51.",10.1145/3214303,Source: author preprint abstract and publication DOI.
+"R08
+[42]",Prior research bibliography: I:28; II:5,"Borges, F.; Reis, P. R.; Pereira, D. A Comparison of Security and Its Performance for Key Agreements in Post-Quantum Cryptography. IEEE Access 2020, 8, 142413–142422.",10.1109/access.2020.3013250,Source: published-paper copy and abstract; historical Round 2 comparison.
+"R09
+[14]",Prior research bibliography: I:48; II:19,"Contini, S.; Koç, Ç. K.; Walter, C. D. Modular Arithmetic. In Encyclopedia of Cryptography and Security; Springer, 2005; pp. 391–394.",10.1007/0-387-23483-7_259,Source: publisher bibliographic entry.
+"R10
+[26]",Prior research bibliography: I:50; II:20,"Dabra, V.; Bala, A.; Kumari, S. Reconciliation based key exchange schemes using lattices: a review. Telecommun. Syst. 2021, 77, 413–434.",10.1007/s11235-021-00759-0,Source: bibliographic-index abstract. Evidence scope: protocol-level evidence.
+"R11
+—",Prior research bibliography: I:75,"Halevi, S. Homomorphic Encryption. In Tutorials on the Foundations of Cryptography; Lindell, Y., Ed.; Springer, 2017; pp. 219–276.",10.1007/978-3-319-57048-8_5,Foundational FHE tutorial covering construction and algebraic context. Source: publisher book contents and chapter abstract.
+"R12
+—",Prior research bibliography: I:99; II:42,"Lara-Nino, C.A.; Díaz-Pérez, A.; Morales-Sandoval, M. Elliptic Curve Lightweight Cryptography: A Survey. IEEE Access 2018, 6, 72514–72550.",10.1109/access.2018.2881444,"Survey of lightweight ECC, arithmetic, implementation strategies and attack models. Source: article abstract and author-accessible publication."
+"R13
+[7]",Prior research bibliography: I:113,"Martins, P.; Sousa, L.; Mariano, A. A Survey on Fully Homomorphic Encryption: An Engineering Perspective. ACM Comput. Surv. 2017, 50(6), Article 83.",10.1145/3124441,Source: institutional publication record.
+"R14
+[6]",Prior research bibliography: I:122; II:52,"Nejatollahi, H.; Dutt, N.; Ray, S.; Regazzoni, F.; Banerjee, I.; Cammarota, R. Post-Quantum Lattice-Based Cryptography Implementations: A Survey. ACM Comput. Surv. 2019, 51(6), Article 129.",10.1145/3292548,Source: publisher metadata. Evidence scope: implementation survey.
+"R15
+[27]",Prior research bibliography: I:132; II:56,"Ravi, P.; Howe, J.; Chattopadhyay, A.; Bhasin, S. Lattice-Based Key Sharing Schemes: A Survey. ACM Comput. Surv. 2021, 54.",10.1145/3422178,Source: author preprint and publication DOI.
+"R16
+—",Prior research bibliography: I:156,"Smart, N.P. Modular Arithmetic, Groups, Finite Fields and Probability. In Cryptography Made Simple; Springer, 2016; pp. 3–25.",10.1007/978-3-319-21936-3_1,"Textbook chapter on modular arithmetic, finite fields and basic algorithms. Source: publisher table of contents and chapter material."
+"R17
+[43]",Prior research bibliography: I:43; II:16,"Chen, M.-S.; Chou, T. Classic McEliece on the ARM Cortex-M4. IACR Trans. Cryptogr. Hardw. Embed. Syst. 2021(3), 125–148.",10.46586/tches.v2021.i3.125-148,Source: institutional abstract and NIST presentation. Evidence scope: scheme-level timing.
+"R18
+[44]",Prior research bibliography: I:82; II:34,"Hu, J.; Wang, W.; Gaj, K.; Wang, L.; Wang, H. Engineering Practical Rank-Code-Based Cryptographic Schemes on Embedded Hardware. A Case Study on ROLLO. IEEE Trans. Comput. 2023, 72(7), 2094–2110.",10.1109/tc.2022.3225080,Source: DBLP metadata and abstract. Evidence scope: complementary rank-code comparison.
+"R19
+[72]",Prior research bibliography: I:36; II:12,"Carenzo, M.; Polak, M. Accelerating Multivariate Cryptography with Constructive Affine Stream Transformations. FedCSIS 2019, 221–225.",10.15439/2019f277,Source: proceedings publisher abstract. Evidence scope: complementary cryptographic technique.
+"R20
+[73]",Prior research bibliography: I:100; II:43,"Lee, S.; Jho, N.-S.; Kim, M. On the Linear Transformation in White-Box Cryptography. IEEE Access 2020, 8, 51684–51691.",10.1109/access.2020.2980594,Source: institutional author copy and abstract. Evidence scope: security properties of linear maps.
+"Q01
+[47]","Prior research citations (II), WHT comparison","Reynoso-Godinez, R.; Rodriguez-Donate, C.; Lopez-Ramirez, M.; Garcia-Guevara, F. M. FPGA-based parallel process for Walsh–Hadamard transform. Electron. Lett. 2020, 56(20), 1039–1041.",10.1049/el.2020.1773,"Source: publisher full text, Table 2 and Results."
+"Q02
+[51]","Prior research citations (II), WHT applications","Kasim, Ö. Secure medical image encryption with Walsh-Hadamard transform and lightweight cryptography algorithm. Med. Biol. Eng. Comput. 2022, 60, 1585–1594.",10.1007/s11517-022-02565-5,Source: PubMed abstract and publication metadata.
+"Q03
+[49]","Prior research citations (II), BooLSPLG mention","Bikov, D.; Bouyukliev, I.; Dzhumalieva-Stoeva, M. BooLSPLG: A Library with Parallel Algorithms for Boolean Functions and S-Boxes for GPU. Mathematics 2023, 11, 1864.",10.3390/math11081864,Source: publisher article and CPU/GPU performance tables.
+"Q04
+[65]","Prior research citations (II), DCT-CryptoNets mention","Roy, A.; Roy, K. DCT-CryptoNets: Scaling Private Inference in the Frequency Domain. ICLR 2025.",https://proceedings.iclr.cc/paper_files/paper/2025/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html,Source: official conference abstract (2024 preprint). Evidence scope: end-to-end private inference; ImageNet inference times of 12.5 and 2.5 h.
+"Q05
+[15]","Prior research citations (I), mathematical foundations","Boneh, D.; Shoup, V. A Graduate Course in Applied Cryptography. Version 0.6, 2023.",https://crypto.stanford.edu/~dabo/cryptobook/,Source: author-hosted book and table of contents.
+"U01
+[59]",Focused search: reversible integer DCT,"Suzuki, T.; Ikehara, M. Integer DCT based on direct-lifting of DCT-IDCT for lossless-to-lossy image coding. IEEE Trans. Image Process. 2010, 19, 2958–2965.",10.1109/tip.2010.2051867,Source: PubMed abstract. Evidence scope: foundational reversible-integer transform technique.
+"U02
+[48]","Focused search: WHT architectures, 2026","Mazumder, P.; Bhattacharyya, K.; Das, A.; Biswas, R. N.; Naskar, M. K. A Scalable Parallel Architecture for Fast Walsh Hadamard Transform. Circuits Syst. Signal Process. 2026.",10.1007/s00034-026-03592-5,Source: publisher abstract (21 April 2026). Evidence scope: scalable transform architecture.
+"U03
+[38]","Focused search: RNS, NTT and security, 2026","Alhassani, A.; Benaissa, M. ML-KEM (CRYSTALS-Kyber) on FPGA Using the Residue Number System. Cryptography 2026, 10, 47.",10.3390/cryptography10040047,"Source: publisher full text, Section 4 and Table 4. Evidence scope: post-route timing and experimental TVLA; leakage-test conditions in Section 4.2."
+"U04
+[69]",Focused search: WHT watermarking hardware,"Ghosh, S.; Biswas, A.; Maity, S. P.; Rahaman, H. Design of a Low Complexity and Fast Hardware Architecture for Digital Image Watermarking in FWHT Domain on FPGA. ISED 2014, 68–72.",10.1109/ised.2014.22,Source: bibliographic record and author-posted abstract. Evidence scope: reported implementation frequency.

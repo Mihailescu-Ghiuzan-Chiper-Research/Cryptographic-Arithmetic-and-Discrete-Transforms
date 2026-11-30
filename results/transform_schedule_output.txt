@@ -1,0 +1,16 @@
+stride 1 batches 16 mod16 conflicts 0 xor conflicts 0
+stride 2 batches 16 mod16 conflicts 0 xor conflicts 0
+stride 4 batches 16 mod16 conflicts 0 xor conflicts 0
+stride 8 batches 16 mod16 conflicts 0 xor conflicts 0
+stride 16 batches 16 mod16 conflicts 128 xor conflicts 0
+stride 32 batches 16 mod16 conflicts 128 xor conflicts 0
+stride 64 batches 16 mod16 conflicts 128 xor conflicts 0
+stride 128 batches 16 mod16 conflicts 128 xor conflicts 0
+WHT 256 basis vectors match exactly
+NTT 256 basis vectors match exactly
+WHT and NTT issue cycles, lanes 4,7,8,16 with 8-bank-pair cap:
+4 256 224
+7 152 133
+8 128 112
+16 128 112
+C: f8 212.75 f6 283.6666666666667 Tprot 7.211864406779661 Told 4.976608187134503 slack 0.7881355932203391

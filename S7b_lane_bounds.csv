@@ -1,0 +1,5 @@
+Allocated butterfly lanes,WHT and NTT issue-cycle bounds,Decision under the stated NTT target
+4,256 WHT; 224 NTT,Issue budget exceeded.
+7,152 WHT; 133 NTT,Issue budget exceeded.
+8,128 WHT; 112 NTT,Meets issue budget; uses all 16 banks per full round.
+16,128 WHT; 112 NTT,Eight lanes can be supplied concurrently; additional lanes provide no issue-cycle gain with the fixed bank capacity.

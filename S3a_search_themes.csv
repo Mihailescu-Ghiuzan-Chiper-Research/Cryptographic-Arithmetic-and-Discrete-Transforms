@@ -1,0 +1,12 @@
+ID,Search formulation / conceptual query family,Analytical purpose
+T01,modular arithmetic cryptography Montgomery multiplication FPGA ASIC implementation,"modular multiplication, field representation, arithmetic security"
+T02,GF(2^m) multiplier FPGA AES composite field S-box hardware,"finite-field arithmetic, AES"
+T03,NTT FPGA Kyber ML-KEM number theoretic transform accelerator,PQC NTT/INTT kernels and complete KEM
+T04,Dilithium ML-DSA polynomial NTT FPGA memory architecture,"signature acceleration, pre/post standardization"
+T05,homomorphic encryption NTT FPGA ASIC accelerator HEAX F1,FHE arithmetic architectures
+T06,conflict free memory NTT FPGA pipelined multi butterfly,memory organization and dataflow
+T07,Walsh Hadamard FPGA ASIC Boolean S-box spectral cryptography,"Boolean-function analysis, WHT architectures"
+T08,DCT fast algorithm Loeffler Arai Chen FPGA multiplierless,transform algorithms and factorization
+T09,finite field cosine transform FFT VHDL GF(2^8) hardware,algebraic cosine transforms
+T10,DCT DWT watermarking FPGA real time audio video,digital-information protection accelerators
+T11,PRISMA 2020 PRISMA ScR checklist systematic scoping review,methodological reporting standards

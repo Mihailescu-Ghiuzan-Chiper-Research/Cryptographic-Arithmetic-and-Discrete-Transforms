@@ -1,0 +1,4 @@
+Alternative,Reported resources and maximum frequency,"Feasibility at 350 LE, 300 registers, 170 MHz",Derived gates
+Parallel-pipelined,626 LE; 608 registers; 218.39 MHz,Resource budget exceeded by 276 LE and 308 registers.,626 > 350; 608 > 300; 218.39 ≥ 170
+Parallel-combinational,319 LE; 128 registers; 153.87 MHz,Clock requirement exceeds the reported maximum by 16.13 MHz.,319 ≤ 350; 128 ≤ 300; 153.87 < 170
+Sequential,347 LE; 293 registers; 183.52 MHz,"Feasible: 3 LE, 7 registers and 13.52 MHz of reported headroom.",347 ≤ 350; 293 ≤ 300; 183.52 ≥ 170

@@ -1,0 +1,5 @@
+Parameter,Value or rule,Role
+Functional and numerical contract,Exact eight-point FF2CT-I over GF(2⁸),"R1: maintain operator, field and output."
+Architecture resource budgets,LE ≤ 350; registers ≤ 300,R3–R4: separate native resource gates.
+Clock requirement,f_max ≥ 170 MHz,R4: timing feasibility; distinct from completed-transform throughput.
+Objective,Minimize both LE and registers among feasible alternatives.,Compare the resource vectors for the same operator.

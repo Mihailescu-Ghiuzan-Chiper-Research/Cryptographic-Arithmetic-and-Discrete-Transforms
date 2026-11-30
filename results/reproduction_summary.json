@@ -1,0 +1,40 @@
+{
+  "bibliographic_records": 84,
+  "manuscript_references": 73,
+  "cited_corpus_records": 70,
+  "design_methodology_references": 3,
+  "mechanism_records": 70,
+  "context_only_records": 9,
+  "D_associations": 121,
+  "C_associations": 92,
+  "D_per_relation": [
+    14,
+    26,
+    24,
+    31,
+    6,
+    15,
+    5
+  ],
+  "C_per_relation": [
+    24,
+    8,
+    10,
+    5,
+    28,
+    16,
+    1
+  ],
+  "dimension_coverage": {
+    "M": 82,
+    "F": 82,
+    "A": 82,
+    "N": 82,
+    "H": 66,
+    "P": 69,
+    "S": 50
+  },
+  "quantitative_comparisons": 13,
+  "transform_basis_comparisons": 512,
+  "scenario_A_feasible": "sequential"
+}

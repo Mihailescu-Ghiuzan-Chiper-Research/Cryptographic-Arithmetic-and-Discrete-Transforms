@@ -1,0 +1,13 @@
+Bibliographic source / measure,Records,Definition
+Prior research bibliographies,188 (I); 79 (II),Entries in the two antecedent bibliographic inventories (I and II); all 79 entries in II occur in I.
+Distinct records in prior bibliographies,184,Four repeated entries within inventory I; 20 distinct records contribute to the analytical corpus.
+Targeted literature search,55,Distinct records identified through thematic discovery.
+Prior research bibliographies,20,Distinct records selected for operator-level or contextual relevance.
+Citations in prior research,5,Additional bibliographic records identified in prior analytical text.
+Focused thematic searches,4,"Records addressing reversible integer DCT, WHT architecture, WHT watermarking and RNS implementation security."
+Distinct bibliographic records,84,55 + 20 + 5 + 4.
+Reporting guides / technical and normative records,2 / 82,Distinct evidence categories.
+Citation coverage within corpus,70 / 14,Cited corpus records / other corpus records.
+Design references / total references,3 / 73,"Snyder [9], Torraco [10] and Templier and Paré [11] are outside the corpus; 70 corpus citations plus three design references."
+Additional coverage assessment,26,Distinct eligible publication records evaluated separately from the 84-record analytical corpus (Table S3(f)).
+Observed result pages,49,Targeted coverage search: reconciled dispositions in Table S3(e).

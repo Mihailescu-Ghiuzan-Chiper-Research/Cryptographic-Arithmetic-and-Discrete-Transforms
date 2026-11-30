@@ -1,0 +1,9 @@
+Parameter,Specification,Verification or analytical consequence
+Transform length and domains,N = 256; WHT exact integer arithmetic; ML-KEM forward NTT modulo q = 3329.,WHT is unnormalized; NTT uses the FIPS 203 Algorithm 9 stage and twiddle order.
+Stage distances,"WHT: 1, 2, 4, 8, 16, 32, 64, 128; NTT: 128, 64, 32, 16, 8, 4, 2.",128 butterfly pairs per stage; 1024 WHT and 896 NTT butterflies.
+Index pairing,"(i, i XOR s) for indices whose stage bit is zero.",Every index appears once per stage.
+Bank and local address,b(i) = (i mod 16) XOR floor(i/16); a(i) = floor(i/16).,"All 256 (bank, address) pairs distinct. For each stage, 8 disjoint bank pairs each contain 16 butterflies."
+Memory service and arithmetic,"16 banks in read set and 16 banks in write set, or equivalent simultaneous per-bank read/write capacity. Up to 8 butterfly lanes per cycle. NTT requires matching twiddle and modular-product supply.",One butterfly from each bank-pair group can be issued in every round. Each round uses 16 distinct banks.
+Stage ordering,Complete one stage before the next; within each stage order pairs by lower index in each group.,16 full rounds per stage. Pipeline fill/drain and stage transition are separate latency costs.
+Basis-vector verification,All 256 coordinate unit vectors for each transform; compare the outputs of conventional and reordered stage schedules.,512 exact output comparisons; 1024 WHT and 896 NTT pairs enumerated.
+Issue-cycle bound,"For L allocated lanes, effective capacity min(L, 8); per-stage lower bound ceil(128/min(L,8)).",NTT target ≤128 issue cycles: L=7 requires 133; L=8 requires 112. The full eight-lane schedule was enumerated explicitly.

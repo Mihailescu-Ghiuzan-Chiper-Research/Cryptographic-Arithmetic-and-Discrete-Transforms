@@ -1,0 +1,23 @@
+[
+  {
+    "id": "DM01",
+    "reference": 9,
+    "citation": "Snyder, H. Literature review as a research methodology: An overview and guidelines. J. Bus. Res. 2019, 104, 333–339. https://doi.org/10.1016/j.jbusres.2019.07.039",
+    "locator": "10.1016/j.jbusres.2019.07.039",
+    "role": "Integrative review design and methodological guidance"
+  },
+  {
+    "id": "DM02",
+    "reference": 10,
+    "citation": "Torraco, R.J. Writing integrative literature reviews: Using the past and present to explore the future. Hum. Resour. Dev. Rev. 2016, 15, 404–428. https://doi.org/10.1177/1534484316671606",
+    "locator": "10.1177/1534484316671606",
+    "role": "Integrative synthesis and conceptual framework development"
+  },
+  {
+    "id": "DM03",
+    "reference": 11,
+    "citation": "Templier, M.; Paré, G. A framework for guiding and evaluating literature reviews. Commun. Assoc. Inf. Syst. 2015, 37, 112–137. https://doi.org/10.17705/1CAIS.03706",
+    "locator": "10.17705/1CAIS.03706",
+    "role": "General methodological framework for literature reviews"
+  }
+]

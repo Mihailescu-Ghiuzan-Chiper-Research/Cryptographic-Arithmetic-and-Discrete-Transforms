@@ -1,0 +1,210 @@
+[
+  {
+    "id": "B01",
+    "title": "A Systematic Review of Montgomery Multiplication Techniques for Cryptographic Hardware Acceleration",
+    "persistent_locator": "https://doi.org/10.1016/j.procs.2026.05.185",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"A Systematic Review of Montgomery Multiplication Techniques for Cryptographic Hardware Acceleration\"",
+    "verified_source_pages": "https://www.sciencedirect.com/science/article/pii/S1877050926015395"
+  },
+  {
+    "id": "B02",
+    "title": "A Configurable ML-KEM/Kyber Key-Encapsulation Hardware Accelerator Architecture",
+    "persistent_locator": "https://doi.org/10.1109/TCSII.2024.3442228",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"A Configurable ML-KEM/Kyber Key-Encapsulation Hardware Accelerator Architecture\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/document/10634219/"
+  },
+  {
+    "id": "B03",
+    "title": "Sparse-Aware Hardware Acceleration for CRYSTALS-Dilithium: Exploiting Challenge Polynomial Sparsity",
+    "persistent_locator": "https://doi.org/10.1109/TVLSI.2026.3713689",
+    "source_basis": "Publisher abstract and article introduction",
+    "executed_verification_expression": "\"Sparse-Aware Hardware Acceleration for CRYSTALS-Dilithium\"",
+    "verified_source_pages": "https://xplorestaging.ieee.org/document/11615213/"
+  },
+  {
+    "id": "B06",
+    "title": "DAHE: Parameter-Adaptive and Memory Efficient FPGA Acceleration of Homomorphic Encryption",
+    "persistent_locator": "https://doi.org/10.1109/TC.2025.3569159",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"DAHE: Parameter-Adaptive and Memory Efficient FPGA Acceleration of Homomorphic Encryption\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/document/11008860/"
+  },
+  {
+    "id": "B07",
+    "title": "High-performance unified modular multiplication algorithm and hardware architecture over G(2^m)",
+    "persistent_locator": "https://doi.org/10.1016/j.vlsi.2023.102124",
+    "source_basis": "Publisher abstract and highlights",
+    "executed_verification_expression": "\"High-performance unified modular multiplication algorithm and hardware architecture\"",
+    "verified_source_pages": "https://www.sciencedirect.com/science/article/pii/S0167926023001669"
+  },
+  {
+    "id": "B08",
+    "title": "The Design of a High-Throughput Hardware Architecture for the AES-GCM Algorithm",
+    "persistent_locator": "https://doi.org/10.1109/TCE.2023.3332872",
+    "source_basis": "Publisher abstract; DBLP metadata",
+    "executed_verification_expression": "\"The Design of a High-Throughput Hardware Architecture for the AES-GCM Algorithm\" DOI",
+    "verified_source_pages": "https://ieeexplore.ieee.org/abstract/document/10318194; https://dblp.uni-trier.de/rec/journals/tce/LinC24.html"
+  },
+  {
+    "id": "B09",
+    "title": "Exploring a Resource-Efficient NTT FPGA Accelerator for Fully Homomorphic Encryption",
+    "persistent_locator": "https://doi.org/10.23919/DATE69613.2026.11539423",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"Exploring a Resource-Efficient NTT FPGA Accelerator for Fully Homomorphic Encryption\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/abstract/document/11539423"
+  },
+  {
+    "id": "B10",
+    "title": "NTT Architecture for a Linux-Ready RISC-V Fully-Homomorphic Encryption Accelerator",
+    "persistent_locator": "https://doi.org/10.1109/TCSI.2022.3166550",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"NTT Architecture for a Linux-Ready RISC-V Fully-Homomorphic Encryption Accelerator\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/document/9763876/"
+  },
+  {
+    "id": "B11",
+    "title": "Area–Power–Performance Trade-Offs in Lightweight Non-Pipelined and Pipelined NTT Accelerators for CRYSTALS-Dilithium",
+    "persistent_locator": "https://doi.org/10.3390/electronics15143072",
+    "source_basis": "Publisher article: Abstract, design, evaluation and Conclusions",
+    "executed_verification_expression": "\"Area Power Performance Trade-Offs in Lightweight Non-Pipelined and Pipelined NTT Accelerators\"",
+    "verified_source_pages": "https://www.mdpi.com/2079-9292/15/14/3072"
+  },
+  {
+    "id": "B12",
+    "title": "Systematic HLS Co-Design: Achieving Scalable and Fully-Pipelined NTT Acceleration on FPGAs",
+    "persistent_locator": "https://doi.org/10.3390/electronics14193922",
+    "source_basis": "Publisher article: Abstract and pipeline optimization",
+    "executed_verification_expression": "\"Systematic HLS Co-Design\" \"NTT Acceleration\"",
+    "verified_source_pages": "https://www.mdpi.com/2079-9292/14/19/3922"
+  },
+  {
+    "id": "B13",
+    "title": "Scalable and Conflict-Free NTT Hardware Accelerator Design: Methodology, Proof, and Implementation",
+    "persistent_locator": "https://doi.org/10.1109/TCAD.2022.3205552",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"Scalable and Conflict-Free NTT Hardware Accelerator Design\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/document/9882331/"
+  },
+  {
+    "id": "B14",
+    "title": "Configurable Memory-Based NTT Architecture for Homomorphic Encryption",
+    "persistent_locator": "https://doi.org/10.1109/TCSII.2023.3289489",
+    "source_basis": "Publisher abstract; author ORCID/Crossref metadata",
+    "executed_verification_expression": "\"Configurable Memory-Based NTT Architecture for Homomorphic Encryption\" DOI",
+    "verified_source_pages": "https://ieeexplore.ieee.org/abstract/document/10163901/; https://orcid.org/0000-0001-8815-1927"
+  },
+  {
+    "id": "B15",
+    "title": "Scalable and Low-Cost NTT Architecture With Conflict-Free Memory Access Scheme",
+    "persistent_locator": "https://doi.org/10.1109/TVLSI.2025.3526261",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"Scalable and Low-Cost NTT Architecture With Conflict-Free Memory Access Scheme\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/document/10843144/"
+  },
+  {
+    "id": "B17",
+    "title": "A survey of metaheuristic algorithms for the design of cryptographic Boolean functions",
+    "persistent_locator": "https://doi.org/10.1007/s12095-023-00662-2",
+    "source_basis": "Publisher article: Abstract and design of Boolean functions",
+    "executed_verification_expression": "\"A survey of metaheuristic algorithms for the design of cryptographic Boolean functions\"",
+    "verified_source_pages": "https://link.springer.com/article/10.1007/s12095-023-00662-2"
+  },
+  {
+    "id": "B18",
+    "title": "Area and power efficient DCT architecture for image compression",
+    "persistent_locator": "https://doi.org/10.1186/1687-6180-2014-180",
+    "source_basis": "Publisher article: Abstract and implementation context",
+    "executed_verification_expression": "\"Area and power efficient DCT architecture for image compression\"",
+    "verified_source_pages": "https://link.springer.com/article/10.1186/1687-6180-2014-180"
+  },
+  {
+    "id": "B19",
+    "title": "DCT approximations based on Chen’s factorization",
+    "persistent_locator": "https://doi.org/10.1016/j.image.2017.06.014",
+    "source_basis": "Publisher article: Abstract, factorization and experimental scope; DOI metadata",
+    "executed_verification_expression": "\"DCT approximations based on Chen’s factorization\" DOI Tablada; \"DCT approximations based on Chen's factorization\" \"10.1016\"",
+    "verified_source_pages": "https://www.sciencedirect.com/science/article/abs/pii/S0923596517301212; https://www.researchgate.net/publication/318164863_DCT_approximations_based_on_Chen%27s_factorization"
+  },
+  {
+    "id": "B20",
+    "title": "Low-cost compression architecture based on extended DCT algorithm",
+    "persistent_locator": "https://doi.org/10.1016/j.vlsi.2025.102568",
+    "source_basis": "Publisher article: Abstract, algorithm and experimental results",
+    "executed_verification_expression": "\"Low-cost compression architecture based on extended DCT algorithm\"",
+    "verified_source_pages": "https://www.sciencedirect.com/science/article/abs/pii/S0167926025002251"
+  },
+  {
+    "id": "B21",
+    "title": "Cosine transforms over fields of characteristic 2",
+    "persistent_locator": "https://doi.org/10.1016/j.ffa.2015.10.005",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"Cosine transforms over fields of characteristic 2\"",
+    "verified_source_pages": "https://www.sciencedirect.com/science/article/pii/S1071579715001069"
+  },
+  {
+    "id": "B28",
+    "title": "A Survey on Pipelined FFT Hardware Architectures",
+    "persistent_locator": "https://doi.org/10.1007/s11265-021-01655-1",
+    "source_basis": "Publisher article: Sections 2–7",
+    "executed_verification_expression": "\"A Survey on Pipelined FFT Hardware Architectures\"",
+    "verified_source_pages": "https://link.springer.com/article/10.1007/s11265-021-01655-1"
+  },
+  {
+    "id": "B29",
+    "title": "Efficient Privacy-Preserving DCT Computation using Fully Homomorphic Encryption",
+    "persistent_locator": "https://doi.org/10.1109/IAECST68792.2025.11414923",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"Efficient Privacy-Preserving DCT Computation using Fully Homomorphic Encryption\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/abstract/document/11414923"
+  },
+  {
+    "id": "B30",
+    "title": "Dual Mode VLSI Architecture for Spread Spectrum Image Watermarking using Binary Watermark",
+    "persistent_locator": "https://doi.org/10.1016/j.protcy.2012.10.095",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"Dual Mode VLSI Architecture for Spread Spectrum Image Watermarking using Binary Watermark\"",
+    "verified_source_pages": "https://www.sciencedirect.com/science/article/pii/S2212017312006408"
+  },
+  {
+    "id": "B32",
+    "title": "High-Speed Polynomials Multiplication HW Accelerator for CRYSTALS-Kyber",
+    "persistent_locator": "https://doi.org/10.1109/TCSI.2024.3427011",
+    "source_basis": "Publisher abstract",
+    "executed_verification_expression": "\"High-Speed Polynomials Multiplication HW Accelerator for CRYSTALS-Kyber\"",
+    "verified_source_pages": "https://ieeexplore.ieee.org/document/10601522/"
+  },
+  {
+    "id": "B33",
+    "title": "A Framework for designing High-Order Side-Channel Protected Hardware Implementations of ML-KEM",
+    "persistent_locator": "https://doi.org/10.46586/tches.v2026.i2.272-295",
+    "source_basis": "Institutional publication record and author abstract",
+    "executed_verification_expression": "\"A Framework for designing High-Order Side-Channel Protected Hardware Implementations of ML-KEM\"",
+    "verified_source_pages": "https://researchportal.tuni.fi/en/publications/a-framework-for-designing-high-order-side-channel-protected-hardw/"
+  },
+  {
+    "id": "B34",
+    "title": "Comparative Deep Learning-Based Side-Channel Analysis of an FPGA-Based CRYSTALS-Kyber NTT Accelerator",
+    "persistent_locator": "https://doi.org/10.3390/cryptography9040064",
+    "source_basis": "Publisher article: Abstract and Conclusions",
+    "executed_verification_expression": "\"Comparative Deep Learning-Based Side-Channel Analysis of an FPGA-Based CRYSTALS-Kyber NTT Accelerator\"",
+    "verified_source_pages": "https://www.mdpi.com/2410-387X/9/4/64"
+  },
+  {
+    "id": "B38",
+    "title": "Compact and Low-Latency FPGA-Based Number Theoretic Transform Architecture for CRYSTALS Kyber Postquantum Cryptography Scheme",
+    "persistent_locator": "https://doi.org/10.3390/info15070400",
+    "source_basis": "Publisher article: Abstract, contributions and Conclusions",
+    "executed_verification_expression": "\"Compact and Low-Latency FPGA-Based Number Theoretic Transform Architecture\" \"Kyber\" 10.3390",
+    "verified_source_pages": "https://www.mdpi.com/2078-2489/15/7/400"
+  },
+  {
+    "id": "B47",
+    "title": "Efficient Number Theoretic Transform Architecture for CRYSTALS-Kyber",
+    "persistent_locator": "https://doi.org/10.1109/TCSII.2024.3465273",
+    "source_basis": "DBLP/institutional metadata and author abstract",
+    "executed_verification_expression": "\"Efficient Number Theoretic Transform Architecture for CRYSTALS-Kyber\" \"10.1109/TCSII.2024.3465273\"",
+    "verified_source_pages": "https://dblp.org/rec/journals/tcasII/JaveedG25.html; https://www.researchgate.net/publication/384198742_Efficient_Number_Theoretic_Transform_Architecture_for_CRYSTALS-Kyber"
+  }
+]

@@ -1,0 +1,7 @@
+Query / operation,Executable expression (corpus.json fields),Result
+Q1 — corpus identity,"SELECT id, locator FROM corpus ORDER BY id",84 distinct records
+Q2 — citations,"SELECT id, reference FROM corpus WHERE reference IS NOT NULL ORDER BY reference",70 cited corpus records; three separate design-methodology references
+Q3 — thematic retrieval,"SELECT id, citation FROM corpus WHERE thematic_group = :group ORDER BY id",8 primary groups; S4(c) counts
+Q4 — provenance,"SELECT provenance, COUNT(*) FROM corpus GROUP BY provenance ORDER BY provenance",Bibliographic provenance in S1
+Q5 — relation retrieval,"SELECT record_id, relation, kind FROM associations WHERE relation = :relation AND kind = :kind ORDER BY record_id",121 D and 92 C associations
+Q6 — identifier retrieval,Resolve each DOI as https://doi.org/{locator}; retain the publisher or archive URL for non-DOI records.,84 persistent locators

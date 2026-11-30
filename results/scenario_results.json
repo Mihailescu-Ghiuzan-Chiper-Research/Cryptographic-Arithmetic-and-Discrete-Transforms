@@ -1,0 +1,39 @@
+{
+  "A": {
+    "pipeline": {
+      "resources": [
+        626,
+        608
+      ],
+      "frequency_MHz": 218.39,
+      "feasible": false
+    },
+    "combinational": {
+      "resources": [
+        319,
+        128
+      ],
+      "frequency_MHz": 153.87,
+      "feasible": false
+    },
+    "sequential": {
+      "resources": [
+        347,
+        293
+      ],
+      "frequency_MHz": 183.52,
+      "feasible": true
+    }
+  },
+  "C": {
+    "protected_nominal_time_us": 7.211864406779661,
+    "earlier_nominal_time_us": 4.976608187134503,
+    "clock_required_for_8_us_MHz": 212.75,
+    "clock_required_for_6_us_MHz": 283.6666666666667,
+    "protected_time_margin_us": 0.7881355932203391,
+    "protected_clock_margin_MHz": 23.25,
+    "protected_LUT_margin": 29,
+    "protected_FF_margin": 215,
+    "protected_BRAM_margin": 1
+  }
+}
